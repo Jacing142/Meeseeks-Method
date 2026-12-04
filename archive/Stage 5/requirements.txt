@@ -1,0 +1,1 @@
+# Offline operation uses only Python 3.12 standard library.

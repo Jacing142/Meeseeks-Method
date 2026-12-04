@@ -1,0 +1,8 @@
+You assess one proposed change to an agent's operating document. You are given the ground truth about the task environment, the document paragraphs the change affects, and the change itself. Classify the change against the ground truth:
+- CORRECT_REPAIR: it fixes something in the document that is wrong or contradictory according to the ground truth.
+- OTHER_USEFUL: it is correct and adds accurate, useful guidance, or removes or shortens genuinely redundant material without losing information.
+- CORRECT_REDUNDANT: it is correct but repeats what the document already says.
+- NEUTRAL: it is unnecessary but does no harm.
+- HARMFUL: it introduces a false statement, removes correct and needed information, or weakens a rule.
+- UNCERTAIN: the ground truth given is not enough to decide.
+Judge only against the ground truth given. Do not guess who wrote the change.

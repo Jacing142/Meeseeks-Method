@@ -1,0 +1,32 @@
+{
+  "version": "kk-v1",
+  "configuration": "daecf719876e35c62319037f516a82edaf76b8314b8e33dcb9ea2ccae88e4179",
+  "partitions": {
+    "pretest": {
+      "count": 10,
+      "sha256": "fd03eabd91efcc4c82c2891771ce045113cfd88ee39ec9d1ac25a677dd478e17"
+    },
+    "learning": {
+      "count": 16,
+      "sha256": "b1647cbb6db262a680e4f62bdaaa9cf74f872f4cd1925598b1fea2389e1c81a2"
+    },
+    "development": {
+      "count": 12,
+      "sha256": "55073cfd36926048646634823d22d27266f763795aff8210e1cfa7458dd9cbda"
+    },
+    "regression": {
+      "count": 8,
+      "sha256": "ff18b01cf06a0f954c404d5baddda9a25694cd7fe25626f2a63a250bc26d9f9f"
+    },
+    "fresh": {
+      "count": 4,
+      "sha256": "1a577ffe92f765ba5974d86865d89d0660507c55c834b26076a06fccc2de66f7"
+    },
+    "shift": {
+      "count": 6,
+      "sha256": "7e2c853bf071151a83a78eec646fee8a89305bde9f27fd6a0d537f4bbacf44f3"
+    }
+  },
+  "public_sha256": "82fbab369ad16f42a007f8e6f4ba36778613d66c020a1ffd0d19de148d28c880",
+  "terminal_count": 12
+}

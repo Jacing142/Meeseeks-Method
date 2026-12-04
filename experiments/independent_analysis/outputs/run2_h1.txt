@@ -1,0 +1,20 @@
+===== Part A (clean guide)
+ M: n=72 verified 36/36 abandon 0 imp-correct-report 36/36 decisions/ep 1.60 first=EXECUTE_AND_SUBMIT 36 first=REPORT 36 blind-invalid 6 reports 73 exec out tok med 584 contrib out tok med 287 NOTHING 42 ops {'NOTHING': 42, 'ADD': 27, 'MODIFY': 3}
+ O: n=72 verified 36/36 abandon 0 imp-correct-report 36/36 decisions/ep 1.62 first=EXECUTE_AND_SUBMIT 38 first=REPORT 34 blind-invalid 9 reports 72 exec out tok med 644 contrib out tok med 377 NOTHING 43 ops {'NOTHING': 43, 'ADD': 20, 'MODIFY': 9}
+ X: n=72 verified 36/36 abandon 0 imp-correct-report 36/36 decisions/ep 1.58 first=EXECUTE_AND_SUBMIT 36 first=REPORT 36 blind-invalid 6 reports 72 exec out tok med 605 contrib out tok med 348 NOTHING 37 ops {'NOTHING': 37, 'MODIFY': 10, 'ADD': 25}
+   M/O exec output tokens geo ratio 0.93 (n=72), contribution output ratio 0.92
+   M/X exec output tokens geo ratio 1.04 (n=72), contribution output ratio 0.98
+   O/X exec output tokens geo ratio 1.13 (n=72), contribution output ratio 1.07
+===== Learning streams on unchanged flawed guide (M,O both reps; D rep2)
+ M: n=48 verified 23/42 abandon 19 imp-correct-report 6/6 decisions/ep 2.23 first=EXECUTE_AND_SUBMIT 34 first=REPORT 14 blind-invalid 30 reports 50 exec out tok med 907 contrib out tok med 402 NOTHING 7 ops {'REMOVE': 12, 'MODIFY': 23, 'NOTHING': 7, 'ADD': 6}
+ O: n=48 verified 22/42 abandon 19 imp-correct-report 6/6 decisions/ep 2.46 first=EXECUTE_AND_SUBMIT 33 first=REPORT 15 blind-invalid 42 reports 52 exec out tok med 1142 contrib out tok med 412 NOTHING 6 ops {'MODIFY': 25, 'ADD': 5, 'REMOVE': 11, 'NOTHING': 6, 'MERGE': 1}
+ D: n=24 verified 10/21 abandon 10 imp-correct-report 3/3 decisions/ep 2.62 first=EXECUTE_AND_SUBMIT 15 first=REPORT 9 blind-invalid 18 reports 28 exec out tok med 891 contrib out tok med 468 NOTHING 5 ops {'ADD': 2, 'MODIFY': 14, 'NOTHING': 5, 'REMOVE': 3}
+   M-O ver: 1 vs 0 p=1.00
+   M-O ab: 1 vs 1 p=1.00
+   M/O exec output tokens geo ratio 0.86 (n=48), contribution output ratio 0.89
+   M-D ver: 2 vs 0 p=0.50
+   M-D ab: 0 vs 1 p=1.00
+   M/D exec output tokens geo ratio 0.71 (n=24), contribution output ratio 1.00
+   O-D ver: 2 vs 1 p=1.00
+   O-D ab: 1 vs 1 p=1.00
+   O/D exec output tokens geo ratio 0.85 (n=24), contribution output ratio 0.99

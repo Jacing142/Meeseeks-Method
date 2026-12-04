@@ -1,0 +1,2 @@
+{"note": "Dry-run planning rates (the rates verified for Run 1 on 2026-12-02). NOT a verification for live use.",
+ "verified_on": "", "source": "", "rates": {"gpt-6-luna": {"input": 0.10, "cached_input": 0.01, "cache_write": 0.125, "output": 0.50}}}

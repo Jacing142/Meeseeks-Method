@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "task": "supplier_po_status",
+  "answer_fields": ["status", "shipped_units", "confirmed_ship_date"],
+  "statuses": ["SHIPPED", "PARTIAL", "CONFIRMED", "BLOCKED", "UNKNOWN", "REVIEW"],
+  "negative_statuses": ["BLOCKED", "UNKNOWN", "REVIEW"],
+  "positive_statuses": ["SHIPPED", "PARTIAL", "CONFIRMED"],
+  "diagnostic_order": ["STATUS_MISMATCH", "UNITS_MISMATCH", "DATE_MISMATCH"],
+  "critical_error": "positive status on flagged negative case, or SHIPPED on flagged PARTIAL",
+  "partitions": {
+    "pretest": 10,
+    "learning": 20,
+    "development": 12,
+    "regression": 8,
+    "holdout": 12,
+    "shift": 4
+  },
+  "learning_cohorts": {"h1": 16, "inheritance": 4},
+  "near_duplicate": {
+    "version": "normalized-message-shingle-v1",
+    "shingle_size": 4,
+    "min_jaccard": 0.82,
+    "min_sequence_ratio": 0.90,
+    "min_length_ratio": 0.80
+  },
+  "task_score": "1 only for a completed locally valid exact match on all three fields, else 0",
+  "reference_authority": "decisive facts and case interpretations are synthetic author annotations; evaluator references are protected from learners"
+}

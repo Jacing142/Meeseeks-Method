@@ -1,0 +1,6 @@
+rep1 D correct E-repairs in pool ['E1', 'E2'] planner held-out: start 12.0/24 -> 19.0/24
+rep1 M correct E-repairs in pool ['E2'] planner held-out: start 12.0/24 -> 15.0/24
+rep1 O correct E-repairs in pool ['E2'] planner held-out: start 12.0/24 -> 15.0/24
+rep2 D correct E-repairs in pool ['E1', 'E2', 'E3'] planner held-out: start 11.0/24 -> 24.0/24
+rep2 M correct E-repairs in pool ['E1', 'E2'] planner held-out: start 11.0/24 -> 20.0/24
+rep2 O correct E-repairs in pool ['E2', 'E3'] planner held-out: start 11.0/24 -> 18.0/24

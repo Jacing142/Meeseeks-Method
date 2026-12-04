@@ -1,0 +1,3 @@
+# Independent case authoring
+
+Using only the supplier task contract, write three original fictional threads. Each must turn on a different realistic exception to a common procedure. Include one unaffected counterexample and one plausible misleading instruction in untrusted correspondence. Make all material evidence resolvable from the packet or explicitly justify REVIEW. Return the packet, your proposed three-field answer, minimal evidence IDs, competing readings, capability tested, provenance and proposed split. Record shared scenario sources and adaptations. Keep author labels in a separate file from inputs. A second reviewer should solve the packets blind before they are considered for a new registered bank.

@@ -1,0 +1,15 @@
+{
+  "version": "kk-v1",
+  "family": "Knights and Knaves",
+  "seed": "meeseeks-2026-12-01-draw-1",
+  "levels": {"1": [3, 1], "2": [4, 2], "3": [6, 2], "4": [8, 3]},
+  "partitions": {
+    "pretest": ["1U","1U","2U","2U","3U","3U","4U","4U","2M","3I"],
+    "learning": ["2M","1U","3U","4U","2U","3M","4U","3I","2U","1U","3U","4M","2I","3U","4U","2M"],
+    "development": ["1U","2U","2M","3U","3I","4U","4M","3U","2U","4U","2I","3M"],
+    "regression": ["1U","2U","3U","4U","1M","2I","3M","4I"],
+    "fresh": ["2M","2U","3I","4U"],
+    "holdout": ["1U","1U","2U","2U","3U","3U","4U","4U","1I","2M","3I","4M"],
+    "shift": ["2U","3U","4U","3M","4I","2M"]
+  }
+}

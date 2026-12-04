@@ -1,0 +1,11 @@
+M batches 0-5: 17/24 vs expected 16.2; batches 6-11: 17/24 vs expected 16.8
+O batches 0-5: 19/24 vs expected 16.2; batches 6-11: 18/24 vs expected 16.8
+P batches 0-5: 15/24 vs expected 16.2; batches 6-11: 13/24 vs expected 16.8
+P minus mean(M,O) first-attempt pass, batches 0-5 -0.12 per puzzle | P mean input tokens 12988
+P minus mean(M,O) first-attempt pass, batches 6-11 -0.19 per puzzle | P mean input tokens 36430
+truncated: P stream s11-b6774fb6 speakers 16 attempt 1
+truncated: P stream s37-d36f3ec9 speakers 20 attempt 1
+truncated: P stream s37-d36f3ec9 speakers 20 attempt 2
+truncated: P stream s43-2993e586 speakers 16 attempt 1
+truncated: P stream s44-274d50bf speakers 12 attempt 1
+truncated: P final:P-final f14-489b50d4 speakers 20 attempt 2

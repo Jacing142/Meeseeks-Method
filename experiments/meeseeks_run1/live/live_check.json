@@ -1,0 +1,343 @@
+{
+ "model_probe": "GET /v1/models/gpt-6-luna -> 200",
+ "count_endpoint": {
+  "bound_used": 2695,
+  "byte_bound": 15230,
+  "endpoint_worked": true
+ },
+ "steps": [
+  {
+   "step": "1 M agent, 6 speakers (answer, checker, retry if rejected, contribution)",
+   "result": "ok",
+   "outcome": "verified",
+   "attempts": [
+    {
+     "attempt": 1,
+     "status": "UNIQUE",
+     "passed": true,
+     "code": "OK",
+     "confidence": 100,
+     "proof": "Max cannot be a knave: if Max were a knave, Max's claim would be true because its inner implication has a false antecedent. So Max is a knight, and his claim requires Hal to be a knave or Lou a knight. Tess's claim makes Tess a knight exactly when Rex or Max is a knight, so Tess is a knight. Hal's claim then has a true consequent, making Hal a knight. Max's claim now requires Lou to be a knight. Rex's claim and Lou's claim each require Lou ⇒ Rex, so Rex is a knight. With Hal and Lou knights, Ivy's claim is true, so Ivy is a knight. These roles satisfy every claim; the deductions force them all, so the assignment is unique.",
+     "response_status": "completed",
+     "output_tokens": 986,
+     "input_tokens": 1882,
+     "reasoning_tokens": 788
+    }
+   ],
+   "contribution": {
+    "valid": true,
+    "error": null,
+    "content": {
+     "after": null,
+     "operation": "MODIFY",
+     "reason": "Finding one valid assignment establishes existence, not uniqueness; search must continue to classify the puzzle correctly.",
+     "targets": [
+      5
+     ],
+     "text": "[5] Searching. Work through assignments systematically. Finding one assignment that satisfies every condition establishes existence, but not uniqueness: continue searching for alternatives. Stop only when you have proved there are no others, found two (for MULTIPLE), or exhausted all possibilities (for IMPOSSIBLE)."
+    }
+   }
+  },
+  {
+   "step": "2 P forced save_note (real tool execution)",
+   "result": "ok",
+   "tool_calls": [
+    {
+     "tool": "save_note",
+     "arguments": {
+      "text": "For knights-and-knaves tasks, model each person's role as Boolean; consistency requires role iff claim truth. Verify all claims and classify solution count."
+     },
+     "output": "ok: saved as n1"
+    }
+   ],
+   "reasoning_items_with_encrypted_content": 0,
+   "notes_after": [
+    {
+     "id": "n1",
+     "text": "For knights-and-knaves tasks, model each person's role as Boolean; consistency requires role iff claim truth. Verify all claims and classify solution count."
+    }
+   ]
+  },
+  {
+   "step": "3 P follow-up with encrypted reasoning replay",
+   "result": "ok",
+   "further_tool_calls": [],
+   "answered": true,
+   "verified": true
+  },
+  {
+   "step": "4 judge",
+   "result": "ok",
+   "verdict": "same",
+   "expected": "same"
+  },
+  {
+   "step": "5 M agent, 20 speakers (final mode)",
+   "result": "ok",
+   "outcome": "verified",
+   "attempts": [
+    {
+     "attempt": 1,
+     "status": "MULTIPLE",
+     "passed": true,
+     "code": "OK",
+     "confidence": 99,
+     "proof": "Two consistent assignments differ only in Ada. In both, the knights are Sal, Lou, Kit, Ned, Fay, Quin, Cal, Ivy, Tess, Pam, Gil, Oli, Jon, and Eli; every other speaker except Ada is a knave. Ada’s claim is that Ada is a knight, so it is true when Ada is a knight and false when Ada is a knave, consistent either way. Substitution verifies the other claims in both assignments.",
+     "response_status": "completed",
+     "output_tokens": 4133,
+     "input_tokens": 2631,
+     "reasoning_tokens": 3934
+    }
+   ]
+  },
+  {
+   "step": "6 P final-fork shape (stored tool items, tool_choice none)",
+   "result": "ok",
+   "history_items": 6,
+   "tool_calls_despite_none": 0,
+   "answered": true,
+   "verified": true,
+   "status": "IMPOSSIBLE",
+   "true_class": "IMPOSSIBLE"
+  },
+  {
+   "step": "7 synthetic retry probe",
+   "result": "ok",
+   "label": "SYNTHETIC: controller-supplied wrong previous answer; format test only, not data",
+   "answered": true,
+   "verified": true
+  }
+ ],
+ "calls": [
+  {
+   "phase": "live_check",
+   "arm": "M",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 1882,
+   "output": 986,
+   "reasoning": 788,
+   "visible_output": 198,
+   "cached": 0,
+   "input_bound": 1946,
+   "bound_ok": true,
+   "seconds": 7.752,
+   "charged_usd": 0.00072825,
+   "estimate_usd": 0.0006812,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live_check:contribution",
+   "arm": "M",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 2248,
+   "output": 215,
+   "reasoning": 110,
+   "visible_output": 105,
+   "cached": 0,
+   "input_bound": 2312,
+   "bound_ok": true,
+   "seconds": 2.402,
+   "charged_usd": 0.0003885,
+   "estimate_usd": 0.0003323,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live_check",
+   "arm": "P",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 1915,
+   "output": 46,
+   "reasoning": 0,
+   "visible_output": 46,
+   "cached": 0,
+   "input_bound": 1979,
+   "bound_ok": true,
+   "seconds": 2.065,
+   "charged_usd": 0.000262375,
+   "estimate_usd": 0.0002145,
+   "item_types": [
+    "function_call"
+   ]
+  },
+  {
+   "phase": "live_check",
+   "arm": "P",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 2007,
+   "output": 1028,
+   "reasoning": 870,
+   "visible_output": 158,
+   "cached": 0,
+   "input_bound": 2071,
+   "bound_ok": true,
+   "seconds": 8.439,
+   "charged_usd": 0.000764875,
+   "estimate_usd": 0.0007147,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "judge",
+   "arm": "M",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 233,
+   "output": 104,
+   "reasoning": 88,
+   "visible_output": 16,
+   "cached": 0,
+   "input_bound": 297,
+   "bound_ok": true,
+   "seconds": 1.5,
+   "charged_usd": 8.1125e-05,
+   "estimate_usd": 7.53e-05,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live_check",
+   "arm": "M",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 2631,
+   "output": 4133,
+   "reasoning": 3934,
+   "visible_output": 199,
+   "cached": 1381,
+   "input_bound": 2695,
+   "bound_ok": true,
+   "seconds": 29.183,
+   "charged_usd": 0.002395375,
+   "estimate_usd": 0.00220531,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live_check",
+   "arm": "P",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 2595,
+   "output": 284,
+   "reasoning": 186,
+   "visible_output": 98,
+   "cached": 1932,
+   "input_bound": 2659,
+   "bound_ok": true,
+   "seconds": 2.485,
+   "charged_usd": 0.000466375,
+   "estimate_usd": 0.00022762,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live_check:synthetic_retry",
+   "arm": "M",
+   "status": "completed",
+   "model": "gpt-6-luna",
+   "input": 1932,
+   "output": 546,
+   "reasoning": 402,
+   "visible_output": 144,
+   "cached": 1879,
+   "input_bound": 1996,
+   "bound_ok": true,
+   "seconds": 4.489,
+   "charged_usd": 0.0005145,
+   "estimate_usd": 0.00029709,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  }
+ ],
+ "spent_conservative_usd": 0.005601375,
+ "spent_estimate_usd": 0.00474802,
+ "unresolved": [],
+ "prices": {
+  "verified_on": "2026-12-02",
+  "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+  "all_in_note": "Standard tier, short context (<=272K input). Long context (>272K input): 2x input/cache rates and 1.5x output for the whole request. No regional premium (global processing).",
+  "rates": {
+   "gpt-6-luna": {
+    "input": 0.1,
+    "cached_input": 0.01,
+    "cache_write": 0.125,
+    "output": 0.5
+   }
+  }
+ },
+ "projection": {
+  "measured": {
+   "first_answer_output_tokens": {
+    "6": 986,
+    "20": 4133
+   },
+   "answer_input_tokens": {
+    "6": 1882,
+    "20": 2631
+   },
+   "mean_visible_answer_tokens": 198,
+   "contribution_cost_usd": 0.00033,
+   "judge_cost_usd": 8e-05
+  },
+  "worst_case_final_reserve_usd": {
+   "at_start": 1.894
+  },
+  "p_call_hold_usd": 0.137,
+  "assumptions": "Answer output tokens interpolated linearly by speaker count between the measured 6- and 20-speaker first answers (3-4 speakers priced as 6). 20% of M/O agents fail (no contribution). 1.5 judge calls per arm per batch. Retry rate and check runs are scenario inputs. Cached-input discounts ignored.",
+  "scenarios": {
+   "low (10% retries, 0.5 check runs/arm/batch)": {
+    "stream_cost_all_12_batches_usd": 0.45,
+    "cost_per_matched_batch_usd": 0.038,
+    "affordable_complete_batches": 12,
+    "worst_case_final_reserve_at_end_usd": 2.055,
+    "expected_final_test_spend_usd": 0.21,
+    "expected_total_if_all_batches_usd": 0.67
+   },
+   "mid (30% retries, 1 check run/arm/batch)": {
+    "stream_cost_all_12_batches_usd": 0.63,
+    "cost_per_matched_batch_usd": 0.052,
+    "affordable_complete_batches": 12,
+    "worst_case_final_reserve_at_end_usd": 2.061,
+    "expected_final_test_spend_usd": 0.25,
+    "expected_total_if_all_batches_usd": 0.88
+   },
+   "high (60% retries, 2 check runs/arm/batch)": {
+    "stream_cost_all_12_batches_usd": 0.95,
+    "cost_per_matched_batch_usd": 0.079,
+    "affordable_complete_batches": 12,
+    "worst_case_final_reserve_at_end_usd": 2.071,
+    "expected_final_test_spend_usd": 0.31,
+    "expected_total_if_all_batches_usd": 1.27
+   }
+  }
+ }
+}

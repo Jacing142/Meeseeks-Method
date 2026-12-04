@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "executor": {
+    "w1": "You performed the recorded task. Inspect this sealed account of your execution and determine the best supported contribution.",
+    "w2": "Reflect as the executor responsible for the recorded decision. Use the sealed evidence to choose one justified next contribution or abstain."
+  },
+  "reviewer": {
+    "w1": "Another agent performed the recorded task. Inspect this sealed account of its execution and determine the best supported contribution.",
+    "w2": "Reflect as the reviewer of the executor's recorded decision. Use the sealed evidence to choose one justified next contribution or abstain."
+  },
+  "combined": "Produce the task output first within the answer field. Then use the reflection directive for one optional draft in the contribution field. No independent post-answer feedback is available within this request. For a claimed better procedure, cite what you can already observe. Abstain when evidence is insufficient. Do not claim objectively verified success or failure."
+}

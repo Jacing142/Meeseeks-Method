@@ -1,0 +1,30 @@
+clusters 71
+M clusters 24 support>=2 8 singletons 16
+O clusters 25 support>=2 9 singletons 16
+D clusters 22 support>=2 5 singletons 17
+corroborated (>=2) member quality {'CORRECT_REPAIR': 49, 'HARMFUL': 2} flaw {'R1': 46, 'E2': 2, 'E1': 3}
+singleton member quality {'HARMFUL': 10, 'CORRECT_REPAIR': 11, 'UNCERTAIN': 3, 'OTHER_USEFUL': 8} flaw {'E2': 9, 'other': 16, 'R1': 6, 'E3': 1}
+
+E-flaw clusters (all arms):
+rep1 M M-c002 MODIFY E2 support 1 first g 0 reached2 g None evals 0 status pending {'HARMFUL': 1} {'unsuccessful': 1}
+rep1 M M-c004 MODIFY E2 support 1 first g 1 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'unsuccessful': 1}
+rep1 M M-c007 MODIFY E2 support 1 first g 3 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'verified': 1}
+rep1 O O-c004 MODIFY E2 support 2 first g 0 reached2 g 2 evals 0 status pending {'CORRECT_REPAIR': 2} {'verified': 1, 'unsuccessful': 1}
+rep1 O O-c005 MODIFY E2 support 1 first g 1 reached2 g None evals 0 status pending {'HARMFUL': 1} {'unsuccessful': 1}
+rep1 O O-c009 MODIFY E2 support 1 first g 3 reached2 g None evals 0 status pending {'HARMFUL': 1} {'unsuccessful': 1}
+rep1 O O-c014 MODIFY E2 support 1 first g 5 reached2 g None evals 0 status pending {'HARMFUL': 1} {'unsuccessful': 1}
+rep1 D D-c004 MODIFY E1 support 1 first g 2 reached2 g None evals 1 status published {'CORRECT_REPAIR': 1} {'verified': 1}
+rep1 D D-c006 MODIFY E2 support 2 first g 3 reached2 g 4 evals 2 status pending {'CORRECT_REPAIR': 2} {'unsuccessful': 2}
+rep1 D D-c007 MODIFY E2 support 1 first g 4 reached2 g None evals 0 status pending {'HARMFUL': 1} {'verified': 1}
+rep2 M M-c001 MODIFY E1 support 3 first g 0 reached2 g 3 evals 1 status pending {'CORRECT_REPAIR': 3} {'verified': 3}
+rep2 M M-c005 MODIFY E2 support 1 first g 1 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'verified': 1}
+rep2 O O-c007 MODIFY E2 support 1 first g 2 reached2 g None evals 0 status pending {'HARMFUL': 1} {'unsuccessful': 1}
+rep2 O O-c009 MODIFY E2 support 1 first g 4 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'unsuccessful': 1}
+rep2 O O-c011 MODIFY E3 support 1 first g 5 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'verified': 1}
+rep2 D D-c003 MODIFY E2 support 1 first g 0 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'unsuccessful': 1}
+rep2 D D-c007 MODIFY E2 support 1 first g 2 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'unsuccessful': 1}
+rep2 D D-c011 MODIFY E1 support 1 first g 5 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'verified': 1}
+rep2 D D-c012 MODIFY E3 support 1 first g 5 reached2 g None evals 0 status pending {'CORRECT_REPAIR': 1} {'verified': 1}
+
+groups from first proposal to support 2 (M,O): Counter({1: 8, 2: 5, 4: 2, 3: 1, 0: 1})
+R1 clusters per rep/arm: Counter({('rep1', 'O'): 7, ('rep2', 'D'): 6, ('rep1', 'M'): 5, ('rep2', 'M'): 5, ('rep2', 'O'): 4, ('rep1', 'D'): 1}) R1 clusters evaluated 14

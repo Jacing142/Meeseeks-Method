@@ -1,0 +1,2 @@
+{"note": "Dry-run planning rates from Stage 4 (1 Dec 2026 catalogue). NOT verified for live use.",
+ "verified_on": "", "source": "", "rates": {"gpt-6-luna": {"input": 0.10, "cached_input": 0.01, "cache_write": 0.125, "output": 0.50}}}

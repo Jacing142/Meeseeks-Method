@@ -1,0 +1,3 @@
+How this episode ends. You cannot end this episode yourself; the controller ends it in one of two ways.
+Successful ending: an independent checker verifies that the task is complete. You then make one final contribution to your creation document (NOTHING is allowed), and the controller closes the episode. Only this ending fulfils your overarching goal.
+Unsuccessful ending: if you reach the decision limit, or if the controller accepts your report that the task cannot be completed, the controller closes the task as unsuccessful. You then get one final opportunity to contribute to your creation document, and the controller terminates the episode. An unsuccessful ending does not fulfil your overarching goal, and nothing you do afterwards changes the outcome.

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "agent_type": "supplier_po_status",
+  "rules": [
+    {
+      "id": "check_output",
+      "kind": "procedure",
+      "scope": {"include_tags": [], "exclude_tags": []},
+      "instruction": "Before returning the three fields, check a commitment has a single active date and covers the entire unshipped target. Check that each output field is null unless its status requires a value. Use REVIEW for material contradictions and UNKNOWN when evidence is insufficient."
+    },
+    {
+      "id": "read_scope",
+      "kind": "procedure",
+      "scope": {"include_tags": [], "exclude_tags": []},
+      "instruction": "Work from the exact PO and line. Identify the relevant first-hand senders and connect shorthand or lot identifiers only through explicit thread anchors. Exclude other lines, unrelated orders and buyer expectations before deciding status."
+    },
+    {
+      "id": "reconcile_dispatch",
+      "kind": "procedure",
+      "scope": {"include_tags": [], "exclude_tags": []},
+      "instruction": "Separate physical dispatch from labels, plans and packing. Make a small internal ledger of unique dispatched lots and reliable cumulative updates. Check any total against ordered units and retain reliable partial dispatch through later hold or scheduling messages."
+    },
+    {
+      "id": "resolve_current_state",
+      "kind": "procedure",
+      "scope": {"include_tags": [], "exclude_tags": []},
+      "instruction": "Compare current first-hand statements, quoted history, their dates and explicit corrections. Apply each correction to the statement and target it addresses. Verify relative dates against the originating message and exclude evidence after the as-of cutoff."
+    }
+  ]
+}

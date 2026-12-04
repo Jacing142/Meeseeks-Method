@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this research package when using its manuscript, data or software."
+title: "Meeseeks Method: Termination-Goal Prompting and Shared Instruction Learning in LLM Agents"
+authors:
+  - name: Jacing142
+type: dataset
+date-released: 2026-12-04
+version: "1.0"
+abstract: "Two exploratory experiments with one hosted language model evaluated a termination-oriented prompt and the ability of successive agents to improve shared instructions. This archive includes the paper, protocols, synthetic tasks, saved records and offline analyses."
+keywords:
+  - language model agents
+  - instruction learning
+  - multi-agent systems
+  - evaluation
+  - reproducibility
+preferred-citation:
+  type: report
+  authors:
+    - name: Jacing142
+  title: "Termination-Goal Prompting and Shared Instruction Learning in LLM Agents: Two Exploratory Experiments"
+  year: 2026
+  month: 12
+  institution:
+    name: Jacing142

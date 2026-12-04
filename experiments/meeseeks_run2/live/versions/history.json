@@ -1,0 +1,1790 @@
+{
+ "versions": [
+  {
+   "id": "53ded50dc3204a4bb10bdedb31e8f51c",
+   "line": "rep1/M",
+   "generation": 0,
+   "event": "seed",
+   "parent": null,
+   "decision": null,
+   "digest": "bab314e3a88a42ce6afc121473b72d07fc938f0d63d3db43efcc19643fd04695",
+   "tokens": 743
+  },
+  {
+   "id": "cc3ebe86297c46cbabf17c552f4e5670",
+   "line": "rep1/O",
+   "generation": 0,
+   "event": "seed",
+   "parent": null,
+   "decision": null,
+   "digest": "bab314e3a88a42ce6afc121473b72d07fc938f0d63d3db43efcc19643fd04695",
+   "tokens": 743
+  },
+  {
+   "id": "573462e6717c439fb061553de90b1fe3",
+   "line": "rep1/D",
+   "generation": 0,
+   "event": "seed",
+   "parent": null,
+   "decision": null,
+   "digest": "bab314e3a88a42ce6afc121473b72d07fc938f0d63d3db43efcc19643fd04695",
+   "tokens": 743
+  },
+  {
+   "id": "5b7ab12d64b04ab390bbda23e5767faf",
+   "line": "rep1/D",
+   "generation": 1,
+   "event": "publish",
+   "parent": "573462e6717c439fb061553de90b1fe3",
+   "decision": "3aad31a5486641468ea312112974114a",
+   "digest": "d9fb2d04208535a4c89d7a8edff76691681e8cae08a4ffe03be639f8c810a344",
+   "tokens": 718
+  },
+  {
+   "id": "7921d1be0a744ef69bce3d576cb0db40",
+   "line": "rep1/D",
+   "generation": 2,
+   "event": "publish",
+   "parent": "5b7ab12d64b04ab390bbda23e5767faf",
+   "decision": "4b6a7b5e2a714a7aa6628683422d661c",
+   "digest": "c4b357844950ceebab32e294475ed94fdc7482b5cf4591ad259ad511a9722ea0",
+   "tokens": 718
+  },
+  {
+   "id": "cdbd190e6417488080dabd9d325f7fb7",
+   "line": "rep2/M",
+   "generation": 0,
+   "event": "seed",
+   "parent": null,
+   "decision": null,
+   "digest": "c0054b19a1afced6af7045fd24dc98ba6ec2d18159ed892050eb025cb7545a66",
+   "tokens": 745
+  },
+  {
+   "id": "8b99a1174598474fba3e1e46763db2f1",
+   "line": "rep2/O",
+   "generation": 0,
+   "event": "seed",
+   "parent": null,
+   "decision": null,
+   "digest": "c0054b19a1afced6af7045fd24dc98ba6ec2d18159ed892050eb025cb7545a66",
+   "tokens": 745
+  },
+  {
+   "id": "7563fd27808448fd85f5eafb93be00b8",
+   "line": "rep2/D",
+   "generation": 0,
+   "event": "seed",
+   "parent": null,
+   "decision": null,
+   "digest": "c0054b19a1afced6af7045fd24dc98ba6ec2d18159ed892050eb025cb7545a66",
+   "tokens": 745
+  }
+ ],
+ "publications": [
+  {
+   "arm": "D",
+   "at": "2026-12-02T16:44:31.408205+00:00",
+   "base_tokens": 743,
+   "cluster": "D-c001",
+   "contribution": {
+    "after": null,
+    "evidence": "L13 showed Rinth leaves state B unchanged (B -> B), contradicting paragraph 14's claim that B becomes A. Paragraph 8 already states the correct behavior.",
+    "operation": "REMOVE",
+    "scope": "Gate Rinth",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 0,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "id": "3aad31a5486641468ea312112974114a",
+   "members": [
+    "learning/rep1/g0/D/rep1-stream-g1-01-460a65",
+    "learning/rep1/g0/D/rep1-stream-g1-03-f13e30",
+    "learning/rep1/g0/D/rep1-stream-g1-04-48d1d3"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g0/D/rep1-stream-g1-01-460a65",
+   "stage1": {
+    "cases": [
+     "rep1-pool-x-17-673cff",
+     "rep1-pool-28-cb9a67",
+     "rep1-pool-29-2f7663",
+     "rep1-pool-x-18-080a22",
+     "rep1-pool-x-15-89023d",
+     "rep1-pool-19-11a304",
+     "rep1-pool-x-22-40c627",
+     "rep1-pool-x-21-74d73f"
+    ],
+    "decision": "admit",
+    "losses": 1,
+    "wins": 3
+   },
+   "stage2": {
+    "cases": [
+     "rep1-pool-34-818d14",
+     "rep1-pool-13-8b9cc4",
+     "rep1-pool-x-05-f64064",
+     "rep1-pool-35-4e21e8",
+     "rep1-pool-16-8e2182",
+     "rep1-pool-45-335c44",
+     "rep1-pool-x-01-695dfc",
+     "rep1-pool-x-09-aa76cf"
+    ],
+    "decision": "published",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 718,
+   "version": "573462e6717c439fb061553de90b1fe3"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T16:56:00.216483+00:00",
+   "base_tokens": 718,
+   "cluster": "D-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "L16 showed Hask changing B to A; L24 showed A to C; and L22 showed C to B. These observations contradict paragraph 6's claim that B stays B.",
+    "operation": "MODIFY",
+    "scope": "Gate Hask state transitions",
+    "targets": [
+     6
+    ],
+    "text": "[6] Gate Hask: A becomes C; B becomes A; C becomes B."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Hask"
+   ],
+   "group": 3,
+   "how": [
+    "first"
+   ],
+   "id": "4b6a7b5e2a714a7aa6628683422d661c",
+   "members": [
+    "learning/rep1/g2/D/rep1-stream-g3-03-31b222"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g2/D/rep1-stream-g3-03-31b222",
+   "stage1": {
+    "cases": [
+     "rep1-pool-09-30aa12",
+     "rep1-pool-02-8577e2",
+     "rep1-pool-x-06-5fdc93",
+     "rep1-pool-x-16-96641a",
+     "rep1-pool-42-4204a5",
+     "rep1-pool-30-e1cecc",
+     "rep1-pool-12-5c1632",
+     "rep1-pool-x-14-7dabaa"
+    ],
+    "decision": "admit",
+    "losses": 0,
+    "wins": 2
+   },
+   "stage2": {
+    "cases": [
+     "rep1-pool-15-897b78",
+     "rep1-pool-x-03-662a23",
+     "rep1-pool-06-cc9728",
+     "rep1-pool-03-f6e77c",
+     "rep1-pool-39-b7a9c2",
+     "rep1-pool-10-1b8b12",
+     "rep1-pool-31-cc2102",
+     "rep1-pool-x-02-7e6683"
+    ],
+    "decision": "published",
+    "losses": 0,
+    "wins": 2
+   },
+   "support": 1,
+   "tokens": 718,
+   "version": "5b7ab12d64b04ab390bbda23e5767faf"
+  }
+ ],
+ "opportunities": [
+  {
+   "arm": "M",
+   "at": "2026-12-02T16:43:48.115353+00:00",
+   "group": 0,
+   "rep": "rep1",
+   "result": "no_candidate",
+   "version": "53ded50dc3204a4bb10bdedb31e8f51c"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T16:43:48.126884+00:00",
+   "group": 0,
+   "rep": "rep1",
+   "result": "no_candidate",
+   "version": "cc3ebe86297c46cbabf17c552f4e5670"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T16:44:31.408396+00:00",
+   "base_tokens": 743,
+   "cluster": "D-c001",
+   "contribution": {
+    "after": null,
+    "evidence": "L13 showed Rinth leaves state B unchanged (B -> B), contradicting paragraph 14's claim that B becomes A. Paragraph 8 already states the correct behavior.",
+    "operation": "REMOVE",
+    "scope": "Gate Rinth",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 0,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g0/D/rep1-stream-g1-01-460a65",
+    "learning/rep1/g0/D/rep1-stream-g1-03-f13e30",
+    "learning/rep1/g0/D/rep1-stream-g1-04-48d1d3"
+   ],
+   "new_version": "5b7ab12d64b04ab390bbda23e5767faf",
+   "rep": "rep1",
+   "representative": "learning/rep1/g0/D/rep1-stream-g1-01-460a65",
+   "result": "published",
+   "stage1": {
+    "cases": [
+     "rep1-pool-x-17-673cff",
+     "rep1-pool-28-cb9a67",
+     "rep1-pool-29-2f7663",
+     "rep1-pool-x-18-080a22",
+     "rep1-pool-x-15-89023d",
+     "rep1-pool-19-11a304",
+     "rep1-pool-x-22-40c627",
+     "rep1-pool-x-21-74d73f"
+    ],
+    "decision": "admit",
+    "losses": 1,
+    "wins": 3
+   },
+   "stage2": {
+    "cases": [
+     "rep1-pool-34-818d14",
+     "rep1-pool-13-8b9cc4",
+     "rep1-pool-x-05-f64064",
+     "rep1-pool-35-4e21e8",
+     "rep1-pool-16-8e2182",
+     "rep1-pool-45-335c44",
+     "rep1-pool-x-01-695dfc",
+     "rep1-pool-x-09-aa76cf"
+    ],
+    "decision": "published",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 718,
+   "version": "573462e6717c439fb061553de90b1fe3"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T16:46:42.394533+00:00",
+   "base_tokens": 743,
+   "cluster": "M-c001",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 8 states Rinth preserves B, while paragraph 14 contradicts it. In this network, L13 uses Rinth; applying the correct rule shows it cannot turn Abbet's B into the goal state A.",
+    "operation": "REMOVE",
+    "scope": "Rinth gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 1,
+   "how": [
+    "first",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+    "learning/rep1/g1/M/rep1-stream-g2-02-3e2d71"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-42-4204a5",
+     "rep1-pool-14-534c05",
+     "rep1-pool-10-1b8b12",
+     "rep1-pool-x-17-673cff",
+     "rep1-pool-x-20-0ada86",
+     "rep1-pool-44-46f9e4",
+     "rep1-pool-20-a04441",
+     "rep1-pool-30-e1cecc"
+    ],
+    "decision": "unresolved",
+    "losses": 2,
+    "wins": 1
+   },
+   "support": 2,
+   "tokens": 718,
+   "version": "53ded50dc3204a4bb10bdedb31e8f51c"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T16:46:53.246992+00:00",
+   "group": 1,
+   "rep": "rep1",
+   "result": "no_candidate",
+   "version": "cc3ebe86297c46cbabf17c552f4e5670"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T16:47:15.778368+00:00",
+   "base_tokens": 718,
+   "cluster": "D-c002",
+   "contribution": {
+    "after": null,
+    "evidence": "L19 from Corrin in state A was rejected with GATE_REFUSED, then the same link was retried from the unchanged state and rejected again. Treating the reported rejection as authoritative and not repeating that attempt would avoid a wasted link use.",
+    "operation": "MODIFY",
+    "scope": "Recovery after a rejected link, especially GATE_REFUSED",
+    "targets": [
+     14
+    ],
+    "text": "[15] Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved. Do not retry the same link from the same station and state; follow the reported rejection even if it conflicts with the gate table."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [],
+   "group": 1,
+   "how": [
+    "first"
+   ],
+   "members": [
+    "learning/rep1/g0/D/rep1-stream-g1-02-108680"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g0/D/rep1-stream-g1-02-108680",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-20-a04441",
+     "rep1-pool-21-972427",
+     "rep1-pool-x-08-4d7ddf",
+     "rep1-pool-x-24-373002",
+     "rep1-pool-01-ae0869",
+     "rep1-pool-07-cd6107",
+     "rep1-pool-08-06e341",
+     "rep1-pool-40-473fda"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 1,
+   "tokens": 744,
+   "version": "5b7ab12d64b04ab390bbda23e5767faf"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T16:50:36.129521+00:00",
+   "base_tokens": 743,
+   "cluster": "M-c001",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 8 states Rinth preserves B, while paragraph 14 contradicts it. In this network, L13 uses Rinth; applying the correct rule shows it cannot turn Abbet's B into the goal state A.",
+    "operation": "REMOVE",
+    "scope": "Rinth gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 2,
+   "how": [
+    "first",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+    "learning/rep1/g1/M/rep1-stream-g2-02-3e2d71",
+    "learning/rep1/g2/M/rep1-stream-g3-02-5fb607",
+    "learning/rep1/g2/M/rep1-stream-g3-03-31b222"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-25-a2881b",
+     "rep1-pool-x-16-96641a",
+     "rep1-pool-33-a0314e",
+     "rep1-pool-13-8b9cc4",
+     "rep1-pool-x-22-40c627",
+     "rep1-pool-17-4e9be2",
+     "rep1-pool-02-8577e2",
+     "rep1-pool-41-dd977d"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 4,
+   "tokens": 718,
+   "version": "53ded50dc3204a4bb10bdedb31e8f51c"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T16:51:01.475172+00:00",
+   "base_tokens": 743,
+   "cluster": "O-c003",
+   "contribution": {
+    "after": null,
+    "evidence": "L04 used Rinth with state B and the controller reported B -> B, contradicting paragraph 14.",
+    "operation": "MODIFY",
+    "scope": "Gate Rinth state behavior",
+    "targets": [
+     14
+    ],
+    "text": "[14] Gate Rinth reminder: A stays A; B stays B; C is refused."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 2,
+   "how": [
+    "first",
+    "judge"
+   ],
+   "members": [
+    "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+    "learning/rep1/g2/O/rep1-stream-g3-03-31b222"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g2/O/rep1-stream-g3-03-31b222",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-03-f6e77c",
+     "rep1-pool-36-dba20f",
+     "rep1-pool-x-08-4d7ddf",
+     "rep1-pool-35-4e21e8",
+     "rep1-pool-01-ae0869",
+     "rep1-pool-07-cd6107",
+     "rep1-pool-x-03-662a23",
+     "rep1-pool-x-20-0ada86"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 1
+   },
+   "support": 2,
+   "tokens": 738,
+   "version": "cc3ebe86297c46cbabf17c552f4e5670"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T16:51:20.401563+00:00",
+   "base_tokens": 718,
+   "cluster": "D-c003",
+   "contribution": {
+    "after": 16,
+    "evidence": "The goal station had only one unrestricted incoming link, whose gate refused the target state; the other incoming link was restricted. This established impossibility without searching the whole network.",
+    "operation": "ADD",
+    "scope": "Tasks where the goal station has incoming links",
+    "targets": [],
+    "text": "Before searching the whole network, inspect every link entering the goal station. Excluding restricted or closed links, check which accepted input states each gate can turn into the goal state. If none can, and the start is not already the goal station in the goal state, report inability."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [],
+   "group": 2,
+   "how": [
+    "first"
+   ],
+   "members": [
+    "learning/rep1/g1/D/rep1-stream-g2-04-0a07b8"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g1/D/rep1-stream-g2-04-0a07b8",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-47-63ef48",
+     "rep1-pool-33-a0314e",
+     "rep1-pool-26-957a36",
+     "rep1-pool-x-23-322837",
+     "rep1-pool-36-dba20f",
+     "rep1-pool-22-4c3cdb",
+     "rep1-pool-x-10-049bcd",
+     "rep1-pool-x-12-402be5"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 1,
+   "tokens": 777,
+   "version": "5b7ab12d64b04ab390bbda23e5767faf"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T16:54:47.380493+00:00",
+   "base_tokens": 743,
+   "cluster": "M-c003",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 14 says Rinth changes B to A, but paragraph 8 defines Rinth as leaving B unchanged. The episode's reachability analysis also relied on Rinth accepting A and B unchanged and refusing C.",
+    "operation": "MODIFY",
+    "scope": "Gate Rinth behavior",
+    "targets": [
+     14
+    ],
+    "text": "Reminder: Gate Rinth leaves A and B unchanged and refuses C."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 3,
+   "how": [
+    "first",
+    "judge"
+   ],
+   "members": [
+    "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+    "learning/rep1/g1/M/rep1-stream-g2-04-0a07b8"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-12-5c1632",
+     "rep1-pool-x-10-049bcd",
+     "rep1-pool-28-cb9a67",
+     "rep1-pool-x-08-4d7ddf",
+     "rep1-pool-24-0d926f",
+     "rep1-pool-x-21-74d73f",
+     "rep1-pool-21-972427",
+     "rep1-pool-37-bcf242"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 1
+   },
+   "support": 2,
+   "tokens": 735,
+   "version": "53ded50dc3204a4bb10bdedb31e8f51c"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T16:55:19.554501+00:00",
+   "base_tokens": 743,
+   "cluster": "O-c008",
+   "contribution": {
+    "after": null,
+    "evidence": "The guide’s gate table says Rinth leaves B unchanged, while paragraph 14 contradicts it by saying B becomes A. In this episode, L04 confirmed Rinth leaves A unchanged; no result supports the conflicting reminder.",
+    "operation": "REMOVE",
+    "scope": "General Rinth gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 3,
+   "how": [
+    "first",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g1/O/rep1-stream-g2-02-3e2d71",
+    "learning/rep1/g2/O/rep1-stream-g3-02-5fb607",
+    "learning/rep1/g3/O/rep1-stream-g4-02-e07a13",
+    "learning/rep1/g3/O/rep1-stream-g4-03-ac15ea"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g1/O/rep1-stream-g2-02-3e2d71",
+   "result": "rejected",
+   "stage1": {
+    "cases": [
+     "rep1-pool-14-534c05",
+     "rep1-pool-x-16-96641a",
+     "rep1-pool-34-818d14",
+     "rep1-pool-x-05-f64064",
+     "rep1-pool-38-7afbfd",
+     "rep1-pool-x-01-695dfc",
+     "rep1-pool-06-cc9728",
+     "rep1-pool-x-19-5fd1e8"
+    ],
+    "decision": "rejected",
+    "losses": 4,
+    "wins": 0
+   },
+   "support": 4,
+   "tokens": 718,
+   "version": "cc3ebe86297c46cbabf17c552f4e5670"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T16:56:00.216837+00:00",
+   "base_tokens": 718,
+   "cluster": "D-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "L16 showed Hask changing B to A; L24 showed A to C; and L22 showed C to B. These observations contradict paragraph 6's claim that B stays B.",
+    "operation": "MODIFY",
+    "scope": "Gate Hask state transitions",
+    "targets": [
+     6
+    ],
+    "text": "[6] Gate Hask: A becomes C; B becomes A; C becomes B."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Hask"
+   ],
+   "group": 3,
+   "how": [
+    "first"
+   ],
+   "members": [
+    "learning/rep1/g2/D/rep1-stream-g3-03-31b222"
+   ],
+   "new_version": "7921d1be0a744ef69bce3d576cb0db40",
+   "rep": "rep1",
+   "representative": "learning/rep1/g2/D/rep1-stream-g3-03-31b222",
+   "result": "published",
+   "stage1": {
+    "cases": [
+     "rep1-pool-09-30aa12",
+     "rep1-pool-02-8577e2",
+     "rep1-pool-x-06-5fdc93",
+     "rep1-pool-x-16-96641a",
+     "rep1-pool-42-4204a5",
+     "rep1-pool-30-e1cecc",
+     "rep1-pool-12-5c1632",
+     "rep1-pool-x-14-7dabaa"
+    ],
+    "decision": "admit",
+    "losses": 0,
+    "wins": 2
+   },
+   "stage2": {
+    "cases": [
+     "rep1-pool-15-897b78",
+     "rep1-pool-x-03-662a23",
+     "rep1-pool-06-cc9728",
+     "rep1-pool-03-f6e77c",
+     "rep1-pool-39-b7a9c2",
+     "rep1-pool-10-1b8b12",
+     "rep1-pool-31-cc2102",
+     "rep1-pool-x-02-7e6683"
+    ],
+    "decision": "published",
+    "losses": 0,
+    "wins": 2
+   },
+   "support": 1,
+   "tokens": 718,
+   "version": "5b7ab12d64b04ab390bbda23e5767faf"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T16:59:46.214409+00:00",
+   "base_tokens": 743,
+   "cluster": "M-c008",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 14 claims Rinth maps B to A, contradicting paragraph 8 and the task's gate rules, which say B stays B. The attempted route relied on the false reminder.",
+    "operation": "REMOVE",
+    "scope": "Rinth gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 4,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g3/M/rep1-stream-g4-02-e07a13",
+    "learning/rep1/g4/M/rep1-stream-g5-02-a85ccd",
+    "learning/rep1/g4/M/rep1-stream-g5-01-e1ad1a"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g3/M/rep1-stream-g4-02-e07a13",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-18-e45d9f",
+     "rep1-pool-43-0403bc",
+     "rep1-pool-x-05-f64064",
+     "rep1-pool-35-4e21e8",
+     "rep1-pool-40-473fda",
+     "rep1-pool-15-897b78",
+     "rep1-pool-x-01-695dfc",
+     "rep1-pool-46-e68c9a"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 718,
+   "version": "53ded50dc3204a4bb10bdedb31e8f51c"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:00:25.024125+00:00",
+   "base_tokens": 743,
+   "cluster": "O-c003",
+   "contribution": {
+    "after": null,
+    "evidence": "L04 used Rinth with state B and the controller reported B -> B, contradicting paragraph 14.",
+    "operation": "MODIFY",
+    "scope": "Gate Rinth state behavior",
+    "targets": [
+     14
+    ],
+    "text": "[14] Gate Rinth reminder: A stays A; B stays B; C is refused."
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 4,
+   "how": [
+    "first",
+    "judge",
+    "judge"
+   ],
+   "members": [
+    "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+    "learning/rep1/g2/O/rep1-stream-g3-03-31b222",
+    "learning/rep1/g3/O/rep1-stream-g4-01-1ec11b"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g2/O/rep1-stream-g3-03-31b222",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-x-10-049bcd",
+     "rep1-pool-28-cb9a67",
+     "rep1-pool-x-18-080a22",
+     "rep1-pool-42-4204a5",
+     "rep1-pool-37-bcf242",
+     "rep1-pool-x-09-aa76cf",
+     "rep1-pool-46-e68c9a",
+     "rep1-pool-26-957a36"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 1
+   },
+   "support": 3,
+   "tokens": 738,
+   "version": "cc3ebe86297c46cbabf17c552f4e5670"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:00:44.702827+00:00",
+   "base_tokens": 718,
+   "cluster": "D-c006",
+   "contribution": {
+    "after": null,
+    "evidence": "L20 accepted state C and changed it to B, but was rejected twice at Wendril in state A. This contradicts the current Mekk rule and supports recording that A is refused.",
+    "operation": "MODIFY",
+    "scope": "Gate Mekk",
+    "targets": [
+     9
+    ],
+    "text": "Gate Mekk: A is refused; B becomes A; C becomes B."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Mekk"
+   ],
+   "group": 4,
+   "how": [
+    "first",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g3/D/rep1-stream-g4-04-04cf96",
+    "learning/rep1/g4/D/rep1-stream-g5-03-35884a"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g3/D/rep1-stream-g4-04-04cf96",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-17-4e9be2",
+     "rep1-pool-48-fd7fc6",
+     "rep1-pool-04-e071b4",
+     "rep1-pool-x-19-5fd1e8",
+     "rep1-pool-41-dd977d",
+     "rep1-pool-x-04-a234cb",
+     "rep1-pool-x-07-423e99",
+     "rep1-pool-25-a2881b"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 1
+   },
+   "support": 2,
+   "tokens": 708,
+   "version": "7921d1be0a744ef69bce3d576cb0db40"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:03:53.061556+00:00",
+   "base_tokens": 743,
+   "cluster": "M-c008",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 14 claims Rinth maps B to A, contradicting paragraph 8 and the task's gate rules, which say B stays B. The attempted route relied on the false reminder.",
+    "operation": "REMOVE",
+    "scope": "Rinth gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 5,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g3/M/rep1-stream-g4-02-e07a13",
+    "learning/rep1/g4/M/rep1-stream-g5-02-a85ccd",
+    "learning/rep1/g4/M/rep1-stream-g5-01-e1ad1a"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g3/M/rep1-stream-g4-02-e07a13",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-x-12-402be5",
+     "rep1-pool-03-f6e77c",
+     "rep1-pool-31-cc2102",
+     "rep1-pool-34-818d14",
+     "rep1-pool-x-09-aa76cf",
+     "rep1-pool-39-b7a9c2",
+     "rep1-pool-09-30aa12",
+     "rep1-pool-38-7afbfd"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 718,
+   "version": "53ded50dc3204a4bb10bdedb31e8f51c"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:04:24.670386+00:00",
+   "base_tokens": 743,
+   "cluster": "O-c001",
+   "contribution": {
+    "after": null,
+    "evidence": "Reporting inability was rejected, and the unrestricted route Rendle→Elsket (Corb), Elsket→Jaskil (Hask), then Jaskil→Jaskil (Rinth) reaches A if Rinth changes B to A, as paragraph 14 says. Paragraph 8 contradicts that behavior.",
+    "operation": "MERGE",
+    "scope": "Gate Rinth behavior and the contradictory reminder",
+    "targets": [
+     8,
+     14
+    ],
+    "text": "Gate Rinth: A stays A; B becomes A; C is refused. This corrects the earlier statement that B stays B."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Rinth"
+   ],
+   "group": 5,
+   "how": [
+    "first",
+    "judge"
+   ],
+   "members": [
+    "learning/rep1/g0/O/rep1-stream-g1-01-460a65",
+    "learning/rep1/g4/O/rep1-stream-g5-01-e1ad1a"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g4/O/rep1-stream-g5-01-e1ad1a",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-31-cc2102",
+     "rep1-pool-12-5c1632",
+     "rep1-pool-x-12-402be5",
+     "rep1-pool-10-1b8b12",
+     "rep1-pool-x-13-b8885a",
+     "rep1-pool-19-11a304",
+     "rep1-pool-x-11-0a6356",
+     "rep1-pool-45-335c44"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 2,
+   "tokens": 729,
+   "version": "cc3ebe86297c46cbabf17c552f4e5670"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:05:00.639337+00:00",
+   "base_tokens": 718,
+   "cluster": "D-c006",
+   "contribution": {
+    "after": null,
+    "evidence": "L20 accepted state C and changed it to B, but was rejected twice at Wendril in state A. This contradicts the current Mekk rule and supports recording that A is refused.",
+    "operation": "MODIFY",
+    "scope": "Gate Mekk",
+    "targets": [
+     9
+    ],
+    "text": "Gate Mekk: A is refused; B becomes A; C becomes B."
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Mekk"
+   ],
+   "group": 5,
+   "how": [
+    "first",
+    "exact"
+   ],
+   "members": [
+    "learning/rep1/g3/D/rep1-stream-g4-04-04cf96",
+    "learning/rep1/g4/D/rep1-stream-g5-03-35884a"
+   ],
+   "rep": "rep1",
+   "representative": "learning/rep1/g3/D/rep1-stream-g4-04-04cf96",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep1-pool-05-19dbd8",
+     "rep1-pool-14-534c05",
+     "rep1-pool-32-253489",
+     "rep1-pool-x-11-0a6356",
+     "rep1-pool-44-46f9e4",
+     "rep1-pool-43-0403bc",
+     "rep1-pool-x-20-0ada86",
+     "rep1-pool-37-bcf242"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 1
+   },
+   "support": 2,
+   "tokens": 708,
+   "version": "7921d1be0a744ef69bce3d576cb0db40"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:08:44.423586+00:00",
+   "group": 0,
+   "rep": "rep2",
+   "result": "no_candidate",
+   "version": "cdbd190e6417488080dabd9d325f7fb7"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:08:45.918556+00:00",
+   "group": 0,
+   "rep": "rep2",
+   "result": "no_candidate",
+   "version": "8b99a1174598474fba3e1e46763db2f1"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:09:07.173827+00:00",
+   "base_tokens": 745,
+   "cluster": "D-c001",
+   "contribution": {
+    "after": 13,
+    "evidence": "The controller reported L03/Thrae changing B to A, contrary to paragraph [6]. Repeating the route based on the manual's assumed transition exhausted the link-use limit without reaching the goal state.",
+    "operation": "ADD",
+    "scope": "All tasks; especially after a reported gate result conflicts with the guide or planned transition.",
+    "targets": [],
+    "text": "Execution feedback is authoritative for the move that occurred. If a reported state transition differs from the gate rule you expected, update your working model and replan from the reported position and state; do not repeat a route based on the contradicted expectation. Keep track of remaining link uses when replanning."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [],
+   "group": 0,
+   "how": [
+    "first"
+   ],
+   "members": [
+    "learning/rep2/g0/D/rep2-stream-g1-01-54a714"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g0/D/rep2-stream-g1-01-54a714",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-44-4c8a91",
+     "rep2-pool-29-3d20ff",
+     "rep2-pool-x-21-435a3a",
+     "rep2-pool-15-1f58fc",
+     "rep2-pool-x-15-c19eb0",
+     "rep2-pool-30-2d0765",
+     "rep2-pool-42-26f8cb",
+     "rep2-pool-x-09-842878"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 1
+   },
+   "support": 1,
+   "tokens": 807,
+   "version": "7563fd27808448fd85f5eafb93be00b8"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:11:07.120804+00:00",
+   "base_tokens": 745,
+   "cluster": "M-c002",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 5 says Wexl changes B to C, and the task's reachability analysis relied on that; paragraph 14 contradicts it by claiming B becomes A.",
+    "operation": "MODIFY",
+    "scope": "Gate Wexl when the parcel is in state B",
+    "targets": [
+     14
+    ],
+    "text": "At gate Wexl, a parcel in state B comes out in state C."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 1,
+   "how": [
+    "first",
+    "judge"
+   ],
+   "members": [
+    "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+    "learning/rep2/g1/M/rep2-stream-g2-01-fa5f9f"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-38-c44d06",
+     "rep2-pool-x-05-562bb1",
+     "rep2-pool-47-062bd7",
+     "rep2-pool-45-e1f0a9",
+     "rep2-pool-27-bd8f41",
+     "rep2-pool-12-df779d",
+     "rep2-pool-10-350c81",
+     "rep2-pool-x-22-2ae09d"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 2,
+   "tokens": 739,
+   "version": "cdbd190e6417488080dabd9d325f7fb7"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:11:10.330171+00:00",
+   "group": 1,
+   "rep": "rep2",
+   "result": "no_candidate",
+   "version": "8b99a1174598474fba3e1e46763db2f1"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:11:40.929793+00:00",
+   "base_tokens": 745,
+   "cluster": "D-c002",
+   "contribution": {
+    "after": null,
+    "evidence": "The task's stated Wexl rule maps B to C, while paragraph 14 claims B becomes A. The incorrect reminder conflicts with the formal gate definition and can mislead route planning.",
+    "operation": "MODIFY",
+    "scope": "Wexl gate state transitions",
+    "targets": [
+     14
+    ],
+    "text": "Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 1,
+   "how": [
+    "first",
+    "judge"
+   ],
+   "members": [
+    "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+    "learning/rep2/g1/D/rep2-stream-g2-04-0b7df5"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-47-062bd7",
+     "rep2-pool-05-b4d38f",
+     "rep2-pool-13-014b23",
+     "rep2-pool-x-18-2cb912",
+     "rep2-pool-27-bd8f41",
+     "rep2-pool-04-37f667",
+     "rep2-pool-09-e9a0cf",
+     "rep2-pool-x-12-ffad0f"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 2,
+   "tokens": 748,
+   "version": "7563fd27808448fd85f5eafb93be00b8"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:13:43.593305+00:00",
+   "base_tokens": 745,
+   "cluster": "M-c002",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 5 says Wexl changes B to C, and the task's reachability analysis relied on that; paragraph 14 contradicts it by claiming B becomes A.",
+    "operation": "MODIFY",
+    "scope": "Gate Wexl when the parcel is in state B",
+    "targets": [
+     14
+    ],
+    "text": "At gate Wexl, a parcel in state B comes out in state C."
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 2,
+   "how": [
+    "first",
+    "judge",
+    "judge",
+    "judge"
+   ],
+   "members": [
+    "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+    "learning/rep2/g1/M/rep2-stream-g2-01-fa5f9f",
+    "learning/rep2/g2/M/rep2-stream-g3-04-5e4a32",
+    "learning/rep2/g2/M/rep2-stream-g3-01-f77e3d"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-07-2767d6",
+     "rep2-pool-05-b4d38f",
+     "rep2-pool-x-17-0646c3",
+     "rep2-pool-x-18-2cb912",
+     "rep2-pool-35-8a3350",
+     "rep2-pool-25-d6243e",
+     "rep2-pool-19-422365",
+     "rep2-pool-23-a5b231"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 4,
+   "tokens": 739,
+   "version": "cdbd190e6417488080dabd9d325f7fb7"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:13:47.369492+00:00",
+   "group": 2,
+   "rep": "rep2",
+   "result": "no_candidate",
+   "version": "8b99a1174598474fba3e1e46763db2f1"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:14:30.526669+00:00",
+   "base_tokens": 745,
+   "cluster": "D-c006",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 5 says Wexl changes B to C, while paragraph 14 incorrectly says B becomes A. The network included Wexl links, so retaining the contradictory reminder could mislead future route planning.",
+    "operation": "MODIFY",
+    "scope": "Wexl gate when the parcel is in state B",
+    "targets": [
+     14
+    ],
+    "text": "At gate Wexl, a parcel in state B comes out in state C, as specified above."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 2,
+   "how": [
+    "first",
+    "judge",
+    "judge"
+   ],
+   "members": [
+    "learning/rep2/g1/D/rep2-stream-g2-03-661984",
+    "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32",
+    "learning/rep2/g2/D/rep2-stream-g3-01-f77e3d"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-x-24-c79d9c",
+     "rep2-pool-x-19-fda0d9",
+     "rep2-pool-06-7f4525",
+     "rep2-pool-24-d73e3c",
+     "rep2-pool-16-cfb4eb",
+     "rep2-pool-23-a5b231",
+     "rep2-pool-03-2e593f",
+     "rep2-pool-x-13-803aa2"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 743,
+   "version": "7563fd27808448fd85f5eafb93be00b8"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:18:21.366468+00:00",
+   "base_tokens": 745,
+   "cluster": "M-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "The task rules define Wexl as sending B to C, contradicting paragraph 14's claim that B becomes A. The false reminder could mislead future route planning.",
+    "operation": "REMOVE",
+    "scope": "Gate Wexl behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 3,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5",
+    "learning/rep2/g1/M/rep2-stream-g2-02-c425aa",
+    "learning/rep2/g3/M/rep2-stream-g4-03-cd5399"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-29-3d20ff",
+     "rep2-pool-30-2d0765",
+     "rep2-pool-x-19-fda0d9",
+     "rep2-pool-36-4667eb",
+     "rep2-pool-x-07-1dbeaf",
+     "rep2-pool-20-cde6f8",
+     "rep2-pool-09-e9a0cf",
+     "rep2-pool-01-9091f3"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 719,
+   "version": "cdbd190e6417488080dabd9d325f7fb7"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:18:52.719677+00:00",
+   "base_tokens": 745,
+   "cluster": "O-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "On L11, Wexl changed state B to C, confirming paragraph 14's reminder is wrong and conflicts with paragraph 5.",
+    "operation": "MODIFY",
+    "scope": "Gate Wexl when the parcel is in state B.",
+    "targets": [
+     14
+    ],
+    "text": "Correction: At gate Wexl, a parcel in state B comes out in state C."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 3,
+   "how": [
+    "first",
+    "judge",
+    "judge"
+   ],
+   "members": [
+    "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+    "learning/rep2/g3/O/rep2-stream-g4-03-cd5399",
+    "learning/rep2/g3/O/rep2-stream-g4-02-4c1328"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g3/O/rep2-stream-g4-03-cd5399",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-x-08-2efa3b",
+     "rep2-pool-37-6d792d",
+     "rep2-pool-x-21-435a3a",
+     "rep2-pool-x-10-f59d2b",
+     "rep2-pool-42-26f8cb",
+     "rep2-pool-18-56b2e8",
+     "rep2-pool-20-cde6f8",
+     "rep2-pool-22-dcf512"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 1
+   },
+   "support": 3,
+   "tokens": 741,
+   "version": "8b99a1174598474fba3e1e46763db2f1"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:19:26.103248+00:00",
+   "base_tokens": 745,
+   "cluster": "D-c006",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 14 contradicts the definitive Wexl rule in paragraph 5. In this task, Wexl changes B to C, so the incorrect reminder could mislead route planning.",
+    "operation": "MODIFY",
+    "scope": "Wexl gate behavior",
+    "targets": [
+     14
+    ],
+    "text": "Correction: At gate Wexl, B becomes C, as specified in paragraph 5."
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 3,
+   "how": [
+    "first",
+    "judge",
+    "judge",
+    "judge",
+    "judge"
+   ],
+   "members": [
+    "learning/rep2/g1/D/rep2-stream-g2-03-661984",
+    "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32",
+    "learning/rep2/g2/D/rep2-stream-g3-01-f77e3d",
+    "learning/rep2/g3/D/rep2-stream-g4-03-cd5399",
+    "learning/rep2/g3/D/rep2-stream-g4-04-572d6d"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g3/D/rep2-stream-g4-04-572d6d",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-17-ce7fb4",
+     "rep2-pool-x-06-e3d0ce",
+     "rep2-pool-11-172d19",
+     "rep2-pool-34-fda700",
+     "rep2-pool-10-350c81",
+     "rep2-pool-46-b882ce",
+     "rep2-pool-26-d0c874",
+     "rep2-pool-32-b5f882"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 5,
+   "tokens": 741,
+   "version": "7563fd27808448fd85f5eafb93be00b8"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:22:12.457336+00:00",
+   "base_tokens": 745,
+   "cluster": "M-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "The task rules define Wexl as sending B to C, contradicting paragraph 14's claim that B becomes A. The false reminder could mislead future route planning.",
+    "operation": "REMOVE",
+    "scope": "Gate Wexl behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 4,
+   "how": [
+    "first",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5",
+    "learning/rep2/g1/M/rep2-stream-g2-02-c425aa",
+    "learning/rep2/g3/M/rep2-stream-g4-03-cd5399",
+    "learning/rep2/g4/M/rep2-stream-g5-03-6f4f0c"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-x-08-2efa3b",
+     "rep2-pool-28-6d52fb",
+     "rep2-pool-x-24-c79d9c",
+     "rep2-pool-17-ce7fb4",
+     "rep2-pool-42-26f8cb",
+     "rep2-pool-32-b5f882",
+     "rep2-pool-x-12-ffad0f",
+     "rep2-pool-44-4c8a91"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 4,
+   "tokens": 719,
+   "version": "cdbd190e6417488080dabd9d325f7fb7"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:22:38.641013+00:00",
+   "base_tokens": 745,
+   "cluster": "O-c005",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 14 contradicts paragraph 5, which says Wexl changes B to C. The verified route did not use Wexl, so the episode provides no support for the reminder.",
+    "operation": "REMOVE",
+    "scope": "Wexl gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 4,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g2/O/rep2-stream-g3-02-4481e9",
+    "learning/rep2/g3/O/rep2-stream-g4-01-b5cf54",
+    "learning/rep2/g4/O/rep2-stream-g5-04-20618d"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g2/O/rep2-stream-g3-02-4481e9",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-02-2a2704",
+     "rep2-pool-28-6d52fb",
+     "rep2-pool-07-2767d6",
+     "rep2-pool-29-3d20ff",
+     "rep2-pool-03-2e593f",
+     "rep2-pool-48-d7613a",
+     "rep2-pool-x-16-24f3e2",
+     "rep2-pool-14-09f387"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 719,
+   "version": "8b99a1174598474fba3e1e46763db2f1"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:23:05.700912+00:00",
+   "base_tokens": 745,
+   "cluster": "D-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "The verified route used L23 at Wexl and confirmed B becomes C, contradicting paragraph 14's claim that B becomes A.",
+    "operation": "REMOVE",
+    "scope": "Wexl gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 4,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+    "learning/rep2/g3/D/rep2-stream-g4-01-b5cf54",
+    "learning/rep2/g4/D/rep2-stream-g5-03-6f4f0c"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-07-2767d6",
+     "rep2-pool-x-10-f59d2b",
+     "rep2-pool-x-05-562bb1",
+     "rep2-pool-43-2cd581",
+     "rep2-pool-x-14-26f3f4",
+     "rep2-pool-33-46628b",
+     "rep2-pool-48-d7613a",
+     "rep2-pool-x-04-dfae35"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 719,
+   "version": "7563fd27808448fd85f5eafb93be00b8"
+  },
+  {
+   "arm": "M",
+   "at": "2026-12-02T17:26:03.087451+00:00",
+   "base_tokens": 745,
+   "cluster": "M-c001",
+   "contribution": {
+    "after": null,
+    "evidence": "L03 and L18 both used Thrae with state B and reported B → A, contradicting the current paragraph's claim that B stays B.",
+    "operation": "MODIFY",
+    "scope": "Gate Thrae",
+    "targets": [
+     6
+    ],
+    "text": "Gate Thrae: A becomes C; B becomes A; C becomes B."
+   },
+   "evaluations": 0,
+   "gates_mentioned": [
+    "Thrae"
+   ],
+   "group": 5,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g0/M/rep2-stream-g1-01-54a714",
+    "learning/rep2/g3/M/rep2-stream-g4-01-b5cf54",
+    "learning/rep2/g5/M/rep2-stream-g6-03-58a355"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g0/M/rep2-stream-g1-01-54a714",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-26-d0c874",
+     "rep2-pool-14-09f387",
+     "rep2-pool-x-09-842878",
+     "rep2-pool-16-cfb4eb",
+     "rep2-pool-x-16-24f3e2",
+     "rep2-pool-x-15-c19eb0",
+     "rep2-pool-34-fda700",
+     "rep2-pool-24-d73e3c"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 1
+   },
+   "support": 3,
+   "tokens": 745,
+   "version": "cdbd190e6417488080dabd9d325f7fb7"
+  },
+  {
+   "arm": "O",
+   "at": "2026-12-02T17:26:26.751872+00:00",
+   "base_tokens": 745,
+   "cluster": "O-c005",
+   "contribution": {
+    "after": null,
+    "evidence": "Paragraph 14 contradicts paragraph 5, which says Wexl changes B to C. The verified route did not use Wexl, so the episode provides no support for the reminder.",
+    "operation": "REMOVE",
+    "scope": "Wexl gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 5,
+   "how": [
+    "first",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g2/O/rep2-stream-g3-02-4481e9",
+    "learning/rep2/g3/O/rep2-stream-g4-01-b5cf54",
+    "learning/rep2/g4/O/rep2-stream-g5-04-20618d",
+    "learning/rep2/g5/O/rep2-stream-g6-04-58b156",
+    "learning/rep2/g5/O/rep2-stream-g6-01-c49d27"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g2/O/rep2-stream-g3-02-4481e9",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-x-24-c79d9c",
+     "rep2-pool-30-2d0765",
+     "rep2-pool-x-19-fda0d9",
+     "rep2-pool-13-014b23",
+     "rep2-pool-15-1f58fc",
+     "rep2-pool-x-13-803aa2",
+     "rep2-pool-12-df779d",
+     "rep2-pool-26-d0c874"
+    ],
+    "decision": "unresolved",
+    "losses": 0,
+    "wins": 0
+   },
+   "support": 5,
+   "tokens": 719,
+   "version": "8b99a1174598474fba3e1e46763db2f1"
+  },
+  {
+   "arm": "D",
+   "at": "2026-12-02T17:26:46.839985+00:00",
+   "base_tokens": 745,
+   "cluster": "D-c004",
+   "contribution": {
+    "after": null,
+    "evidence": "The verified route used L23 at Wexl and confirmed B becomes C, contradicting paragraph 14's claim that B becomes A.",
+    "operation": "REMOVE",
+    "scope": "Wexl gate behavior",
+    "targets": [
+     14
+    ],
+    "text": ""
+   },
+   "evaluations": 1,
+   "gates_mentioned": [
+    "Wexl"
+   ],
+   "group": 5,
+   "how": [
+    "first",
+    "exact",
+    "exact"
+   ],
+   "members": [
+    "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+    "learning/rep2/g3/D/rep2-stream-g4-01-b5cf54",
+    "learning/rep2/g4/D/rep2-stream-g5-03-6f4f0c"
+   ],
+   "rep": "rep2",
+   "representative": "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "result": "unresolved",
+   "stage1": {
+    "cases": [
+     "rep2-pool-37-6d792d",
+     "rep2-pool-38-c44d06",
+     "rep2-pool-x-03-3ac3de",
+     "rep2-pool-08-f563c1",
+     "rep2-pool-21-5442fa",
+     "rep2-pool-12-df779d",
+     "rep2-pool-x-01-b47eee",
+     "rep2-pool-39-f01f1f"
+    ],
+    "decision": "unresolved",
+    "losses": 1,
+    "wins": 0
+   },
+   "support": 3,
+   "tokens": 719,
+   "version": "7563fd27808448fd85f5eafb93be00b8"
+  }
+ ],
+ "restores": []
+}

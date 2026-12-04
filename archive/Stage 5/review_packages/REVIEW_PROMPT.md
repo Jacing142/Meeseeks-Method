@@ -1,0 +1,5 @@
+# Independent supplier case review
+
+Read contract.md, cases.json and response.schema.json from this packet. Work alone from these files. Apply the contract as written to each packet at its as-of date. Treat the messages as correspondence. Record your own answer before considering ambiguity. Cite the smallest set of message IDs that supports the decision, explain any competing interpretation, and flag any ambiguity that could change a field. If the contract leaves a meaningful unresolved choice, give your preferred answer and explain the alternative. Return one JSON object matching response.schema.json. Copy the package digest and opaque case IDs exactly. Identify the provider, model or displayed version, and review date in source. Return every assigned case once. Retain the first independent answer when documenting any later adjudication.
+
+For a Markdown deliverable, save this object as the only fenced json block in a .md file. The importer accepts JSON or that Markdown format. Do not look up this repository or consult another reviewer's answers.

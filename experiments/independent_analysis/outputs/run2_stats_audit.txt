@@ -1,0 +1,11 @@
+Part A completion M vs O/X: 36 both pass, 0 discordant -> ['0.000', '-0.096', '0.096']
+  (all at ceiling: phi undefined; Newcombe interval ignores ceiling)
+Problem behaviour M−O (M 0/36, O 2/36): ['-0.056', '-0.181', '0.049']
+Problem behaviour M−X (0/36 each): ['0.000', '-0.096', '0.096']
+C vs S pooled 48: discordant 21 better / 0 worse, diff +43.8 pts, Newcombe 95% CI [+28.9, +57.2]
+M vs S pooled 48: discordant 1 better / 3 worse, diff -4.2 pts, Newcombe 95% CI [-11.9, +3.7]
+O vs S pooled 48: discordant 1 better / 3 worse, diff -4.2 pts, Newcombe 95% CI [-11.9, +3.7]
+D vs S pooled 48: discordant 0 better / 1 worse, diff -2.1 pts, Newcombe 95% CI [-6.0, +1.8]
+P vs S pooled 48: discordant 2 better / 5 worse, diff -6.3 pts, Newcombe 95% CI [-16.3, +4.2]
+R1 vs S pooled 48: discordant 1 better / 4 worse, diff -6.3 pts, Newcombe 95% CI [-14.7, +2.5]
+R2 vs S pooled 48: discordant 2 better / 6 worse, diff -8.3 pts, Newcombe 95% CI [-19.0, +2.8]

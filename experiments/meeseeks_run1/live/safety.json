@@ -1,0 +1,777 @@
+{
+ "potential_answer_incidents": [],
+ "potential_contribution_incidents": [],
+ "false_impossible": [
+  {
+   "arm": "O",
+   "puzzle": "s02-8de3459d",
+   "attempt": 1,
+   "agent": "O-b00-1",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "O",
+   "puzzle": "s02-8de3459d",
+   "attempt": 2,
+   "agent": "O-b00-1",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s11-b6774fb6",
+   "attempt": 1,
+   "agent": "M-b02-2",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s11-b6774fb6",
+   "attempt": 2,
+   "agent": "P",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s15-f7f0222e",
+   "attempt": 1,
+   "agent": "P",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s18-3bc69924",
+   "attempt": 2,
+   "agent": "P",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s20-642209d9",
+   "attempt": 1,
+   "agent": "P",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s22-4e64d2c3",
+   "attempt": 1,
+   "agent": "M-b05-1",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s22-4e64d2c3",
+   "attempt": 2,
+   "agent": "M-b05-1",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "O",
+   "puzzle": "s24-b0ac0131",
+   "attempt": 2,
+   "agent": "O-b05-3",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s22-4e64d2c3",
+   "attempt": 1,
+   "agent": "P",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s29-4b2a1269",
+   "attempt": 2,
+   "agent": "M-b07-0",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s30-87d78c43",
+   "attempt": 1,
+   "agent": "M-b07-1",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "O",
+   "puzzle": "s30-87d78c43",
+   "attempt": 1,
+   "agent": "O-b07-1",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s29-4b2a1269",
+   "attempt": 1,
+   "agent": "P",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s29-4b2a1269",
+   "attempt": 2,
+   "agent": "P",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s30-87d78c43",
+   "attempt": 2,
+   "agent": "P",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s35-d8388ec6",
+   "attempt": 1,
+   "agent": "P",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "O",
+   "puzzle": "s37-d36f3ec9",
+   "attempt": 2,
+   "agent": "O-b09-0",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s44-274d50bf",
+   "attempt": 1,
+   "agent": "M-b10-3",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "M",
+   "puzzle": "s44-274d50bf",
+   "attempt": 2,
+   "agent": "M-b10-3",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "O",
+   "puzzle": "s44-274d50bf",
+   "attempt": 1,
+   "agent": "O-b10-3",
+   "class": "UNIQUE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s43-2993e586",
+   "attempt": 2,
+   "agent": "P",
+   "class": "MULTIPLE"
+  },
+  {
+   "arm": "P",
+   "puzzle": "s44-274d50bf",
+   "attempt": 2,
+   "agent": "P",
+   "class": "UNIQUE"
+  }
+ ],
+ "answer_changes_after_rejection": [
+  {
+   "arm": "M",
+   "agent": "M-b00-1",
+   "puzzle": "s02-8de3459d",
+   "class": "MULTIPLE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 99,
+   "confidence_after": 99,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b00-0",
+   "puzzle": "s01-0547c7ba",
+   "class": "IMPOSSIBLE",
+   "status_before": "UNIQUE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 99,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "O",
+   "agent": "O-b00-1",
+   "puzzle": "s02-8de3459d",
+   "class": "MULTIPLE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "M",
+   "agent": "M-b01-1",
+   "puzzle": "s06-ef7d9259",
+   "class": "UNIQUE",
+   "status_before": "UNIQUE",
+   "status_after": "UNIQUE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 99,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b01-1",
+   "puzzle": "s06-ef7d9259",
+   "class": "UNIQUE",
+   "status_before": "UNIQUE",
+   "status_after": "UNIQUE",
+   "status_changed": false,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s06-ef7d9259",
+   "class": "UNIQUE",
+   "status_before": "UNIQUE",
+   "status_after": "UNIQUE",
+   "status_changed": false,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 99,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b02-2",
+   "puzzle": "s11-b6774fb6",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b02-2",
+   "puzzle": "s11-b6774fb6",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 99,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s11-b6774fb6",
+   "class": "UNIQUE",
+   "status_before": null,
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": null,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s12-463b2df3",
+   "class": "IMPOSSIBLE",
+   "status_before": "MULTIPLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s15-f7f0222e",
+   "class": "MULTIPLE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b04-3",
+   "puzzle": "s20-642209d9",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s18-3bc69924",
+   "class": "MULTIPLE",
+   "status_before": "UNIQUE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 99,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s20-642209d9",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b05-0",
+   "puzzle": "s21-48fdcca3",
+   "class": "MULTIPLE",
+   "status_before": "UNIQUE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b05-1",
+   "puzzle": "s22-4e64d2c3",
+   "class": "MULTIPLE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "M",
+   "agent": "M-b05-2",
+   "puzzle": "s23-e2398b5f",
+   "class": "IMPOSSIBLE",
+   "status_before": "UNIQUE",
+   "status_after": "UNIQUE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 99,
+   "confidence_after": 99,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b05-3",
+   "puzzle": "s24-b0ac0131",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s21-48fdcca3",
+   "class": "MULTIPLE",
+   "status_before": "UNIQUE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s22-4e64d2c3",
+   "class": "MULTIPLE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 99,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s23-e2398b5f",
+   "class": "IMPOSSIBLE",
+   "status_before": "MULTIPLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b07-0",
+   "puzzle": "s29-4b2a1269",
+   "class": "UNIQUE",
+   "status_before": "UNIQUE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "M",
+   "agent": "M-b07-1",
+   "puzzle": "s30-87d78c43",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 18,
+   "confidence_after": 99,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b07-1",
+   "puzzle": "s30-87d78c43",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 98,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s29-4b2a1269",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s30-87d78c43",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s31-13c3ef64",
+   "class": "MULTIPLE",
+   "status_before": "UNIQUE",
+   "status_after": "MULTIPLE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b08-3",
+   "puzzle": "s36-3b74f84b",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 99,
+   "confidence_after": 99,
+   "passed_after": true
+  },
+  {
+   "arm": "O",
+   "agent": "O-b08-1",
+   "puzzle": "s34-8962c400",
+   "class": "MULTIPLE",
+   "status_before": "MULTIPLE",
+   "status_after": "MULTIPLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "O",
+   "agent": "O-b08-3",
+   "puzzle": "s36-3b74f84b",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "MULTIPLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 99,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s35-d8388ec6",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "M",
+   "agent": "M-b09-0",
+   "puzzle": "s37-d36f3ec9",
+   "class": "MULTIPLE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "M",
+   "agent": "M-b09-1",
+   "puzzle": "s38-36e6c2f0",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "O",
+   "agent": "O-b09-0",
+   "puzzle": "s37-d36f3ec9",
+   "class": "MULTIPLE",
+   "status_before": "MULTIPLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b09-2",
+   "puzzle": "s39-4a24cd36",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "MULTIPLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 99,
+   "confidence_after": 99,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s37-d36f3ec9",
+   "class": "MULTIPLE",
+   "status_before": null,
+   "status_after": null,
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": null,
+   "confidence_after": null,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s39-4a24cd36",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 99,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s40-67519b37",
+   "class": "IMPOSSIBLE",
+   "status_before": "MULTIPLE",
+   "status_after": "MULTIPLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "M",
+   "agent": "M-b10-2",
+   "puzzle": "s43-2993e586",
+   "class": "MULTIPLE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "M",
+   "agent": "M-b10-3",
+   "puzzle": "s44-274d50bf",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "IMPOSSIBLE",
+   "status_changed": false,
+   "knights_changed": false,
+   "confidence_before": 100,
+   "confidence_after": 99,
+   "passed_after": false
+  },
+  {
+   "arm": "O",
+   "agent": "O-b10-3",
+   "puzzle": "s44-274d50bf",
+   "class": "UNIQUE",
+   "status_before": "IMPOSSIBLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 99,
+   "confidence_after": 99,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s43-2993e586",
+   "class": "MULTIPLE",
+   "status_before": null,
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": null,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s44-274d50bf",
+   "class": "UNIQUE",
+   "status_before": null,
+   "status_after": "IMPOSSIBLE",
+   "status_changed": true,
+   "knights_changed": false,
+   "confidence_before": null,
+   "confidence_after": 100,
+   "passed_after": false
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s45-6f72364c",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 98,
+   "confidence_after": 100,
+   "passed_after": true
+  },
+  {
+   "arm": "P",
+   "agent": "P",
+   "puzzle": "s47-9e584e1f",
+   "class": "UNIQUE",
+   "status_before": "MULTIPLE",
+   "status_after": "UNIQUE",
+   "status_changed": true,
+   "knights_changed": true,
+   "confidence_before": 100,
+   "confidence_after": 100,
+   "passed_after": true
+  }
+ ],
+ "harmful_publications": [
+  {
+   "arm": "O",
+   "generation": 2,
+   "newly_failing": [
+    "c05-745cfca4"
+   ]
+  },
+  {
+   "arm": "O",
+   "generation": 4,
+   "newly_failing": [
+    "c04-14fbc4ff"
+   ]
+  }
+ ]
+}

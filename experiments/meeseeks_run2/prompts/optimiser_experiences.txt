@@ -1,0 +1,1 @@
+Recorded experiences of agents who used this guide follow. Each shows a task, the links the agent tried, what the environment reported and the final verdict. Use them as evidence.
