@@ -21,7 +21,7 @@ The prototype shows that the lifecycle can be implemented and exercised with a s
 4. **Decide what trustworthy evidence would look like in a candidate workflow.** An exact checker is unusually convenient. Identify likely feedback delays, blind spots, conflicting objectives and defender review requirements. Approval needs a clear locus of authority, with the evaluator independent of editable procedures.
 5. **Identify the likely division of labour between software and the operator.** If the model paraphrases all recurring ideas, operators may spend more time grouping than deciding. If it frequently abstains or returns unrelated ideas, notifications and multiple evaluation runs may dominate the benefit. Costs are unknown until genuine runs are recorded.
 
-[Stage 1 findings register](../../Stage%201/03_EVIDENCE_REGISTER.md) · [Stage 1 handover](../../Stage%201/04_STAGE_2_HANDOVER.md)
+[Stage 1 findings register](../../Stage%201/03_EVIDENCE_REGISTER.md) · Stage 1 handover
 
 ## Design questions to defer
 

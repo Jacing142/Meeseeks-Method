@@ -1,6 +1,6 @@
 # 04 · Evaluation, governance and security
 
-[Overview](01_ARCHITECTURE_OVERVIEW.md) · [State and contributions](03_STATE_DATA_AND_CONTRIBUTION_DESIGN.md) · [Observability](06_MVP_BLUEPRINT_AND_OBSERVABILITY.md) · [Stage 4 handover](07_STAGE_4_HANDOVER.md)
+[Overview](01_ARCHITECTURE_OVERVIEW.md) · [State and contributions](03_STATE_DATA_AND_CONTRIBUTION_DESIGN.md) · [Observability](06_MVP_BLUEPRINT_AND_OBSERVABILITY.md) · Stage 4 handover
 
 ## Independent evaluation
 

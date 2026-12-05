@@ -34,4 +34,4 @@ The new tests check known zero-, one- and multiple-solution examples, invalid pr
 
 The comparison of independent solvers verifies labels under the written semantics. The usual ambiguity of natural-language business emails is outside that claim. Graph fingerprints reduce duplication, while equivalent Boolean formulations can still evade detection. No actual Windows desktop run, provider schema acceptance, account-specific tokenizer, all-in price or provider-side billing was tested. No live holdout key or reference file was created for the user's future experiment.
 
-[Stage 5 tests](../Stage%205/tests) · [Original verification](../Stage%205/outputs/02_TEST_AND_VERIFICATION_REPORT.md) · [Reproduction commands](06_USER_UPDATE_AND_STAGE_6_HANDOVER.md)
+[Stage 5 tests](../Stage%205/tests) · [Original verification](../Stage%205/outputs/02_TEST_AND_VERIFICATION_REPORT.md) · Reproduction commands

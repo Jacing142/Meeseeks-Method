@@ -1,45 +1,57 @@
-# How a correct observation can disappear from a shared guide
+# Worked examples and engineering lessons
 
-Each routing task placed an agent in a small network. A gate's behaviour depended on the state in which the agent entered it. The controller reported what happened after an action. The guide described the gates, including three deliberately wrong rules and an inconsistent reminder. Agents in the temporary learning arms could suggest one edit after the episode. The software logged both their proposals and the instructions that later agents actually received.
+This page follows individual corrections through the Run 2 learning loop and draws practical lessons for systems in which AI agents learn from experience. The paper remains the primary account; [Section 3.3](../paper/report.md#33-the-learning-loop) gives the loop's rules and Section 6 the full counts.
 
-Three cases show why this distinction matters. These are retrospective readings of Run 2. M was the termination arm, O the ordinary arm and D the ordinary arm that could test a single agent’s proposal. All three shared the same candidate-ranking and performance-check machinery. [Controller](../experiments/meeseeks_run2/run2/controller.py) · [Candidate pool](../experiments/meeseeks_run2/run2/pool.py) · [Publication check](../experiments/meeseeks_run2/run2/publish.py)
+**Setting.** Each routing task placed an agent in a small network of gates. A gate's effect depended on the parcel's state when it entered, and the controller reported what actually happened. The shared guide described the gates and contained four planted defects: a wrong output (E1), a gate documented as a full cycle that actually refuses one state (E2), a documented refusal of a transition that actually succeeds (E3), and a reminder sentence contradicting a correct gate paragraph. M agents had the termination goal, O agents an ordinary goal, and D agents an ordinary goal with edits eligible for checking on a single supporter. All three shared the same grouping, selection and checking machinery. [Controller](../experiments/meeseeks_run2/run2/controller.py) · [Candidate pool](../experiments/meeseeks_run2/run2/pool.py) · [Publication check](../experiments/meeseeks_run2/run2/publish.py)
 
-## 1. An instruction discouraged the action that would have corrected it
+## 1. A false refusal was rarely tested
 
-The guide described a particular gate–input combination as a refusal. In fact, the gate let the agent through and changed its state. On one solvable task, the M agent reasoned from the documented refusal, reported that the target was unreachable, and used no links. After the controller invited it to reconsider, the agent again reported inability. Its contribution addressed a reminder elsewhere in the guide. The record ID is `learning/rep1/g0/M/rep1-stream-g1-03-f13e30`. [Episode store](../experiments/meeseeks_run2/live/run.sqlite) · [Matching procedure](../experiments/independent_analysis/scripts/run2/funnel.py)
+The guide described a gate and input combination as a refusal. In fact the gate let the parcel through and changed its state. On one solvable task, an M agent reasoned from the documented refusal, reported that the target was unreachable and used no links. Invited by the controller to reconsider, it reported inability again. Its contribution addressed the reminder instead. Record `learning/rep1/g0/M/rep1-stream-g1-03-f13e30`. [Episode store](../experiments/meeseeks_run2/live/run.sqlite)
 
-| What counted | Observed in temporary-agent learning |
+| What counted | Count |
 |---|---:|
-| Episodes across M, O and D | 144 |
-| Episodes on the eight stream tasks designed around the false refusal (E3) | 24 |
-| Episodes that actually observed the gate contradict the rule, across all tasks | 4, on two distinct tasks |
-| Episodes meeting **both** conditions | 1 |
+| Learning episodes across M, O and D | 144 |
+| Executions of the eight tasks designed around the false refusal | 24 |
+| Episodes in which the refused transition was observed to succeed, on any task | 4, on two tasks |
+| Episodes meeting both conditions | 1 |
 
-The single overlap was D on `rep1-stream-g3-01-20380a`. It tried the transition, solved the task and proposed no change. Of the other 23 targeted executions, 22 ended with an inability report and one reached the action limit. The three other exposures occurred when M, O and D took the disputed transition on the same final-group task, `rep2-stream-g6-02-ba9e0c`, designed around a different error. O and D each proposed an accurate E3 correction. Neither was published. Their proposals belonged to separate experimental arms, and both arrived late. [Task bank](../experiments/meeseeks_run2/data/routing_tasks.json) · [Contribution records](../experiments/meeseeks_run2/live/contributions.csv) · [Publication history](../experiments/meeseeks_run2/live/versions/history.json)
+The single overlap was a D agent that tried the transition, solved the task and proposed no change. Of the other 23 targeted executions, 22 ended with an accepted inability report and one reached the action limit. The other three observations came from M, O and D on one final-group task designed around a different error. O and D each proposed an accurate correction; D's was eligible for the last check but lost it to a reminder cluster with more support. This loss happened mainly at exposure: most agents never generated the evidence. Task geometry, the available exit and the action budget also shaped behaviour, and the experiment did not randomise encouragement to explore. [Evidence EV10](evidence.md#ev10)
 
-The trace gives a specific example of an agent relying on the false rule. The task geometry, available exit and action budget also shaped behaviour. The experiment did not randomise encouragement to explore or isolate the effect of the sentence. [Evidence E10](evidence.md#e10)
+## 2. Two agents agreed on a correct repair that was never tested
 
-## 2. Two agents agreed on a repair that never received a test
+E2 was observed often. In the first O trajectory, two agents independently wrote the same correct rule for the Mekk gate, and their cluster `O-c004` reached two supporters in the third group. It was then eligible, but each check went elsewhere:
 
-The false refusal received few observations. A different error, E2, produced a complete correction that did receive independent support. In the first O trajectory, cluster `O-c004` acquired two identical full-table repairs by the third group. That qualified it for testing. The scheduler continued to choose other candidates until the stream ended. There is no performance result for the untested O repair. In the first D trajectory, two agents who had failed their tasks also submitted an E2 repair. That cluster, `D-c006`, *was* tested twice. Each check recorded one paired gain and no losses, which was insufficient for publication. [Pool event history](../experiments/meeseeks_run2/live/versions/pool_events.json) · [Candidate-level audit](../experiments/independent_analysis/outputs/run2_candidates.txt)
+| Group | Check given to | Why it ranked first |
+|---|---|---|
+| Third | `O-c003` | Same support; founded earlier in the stream |
+| Fourth | `O-c008`, a reminder removal | Four supporters |
+| Fifth | `O-c003` | Three supporters |
+| Sixth (last) | `O-c001` | Same support; founded earlier. This cluster rewrote a correct gate paragraph to match the false reminder and was rated harmful |
 
-| Decision in Run 2 | What the record shows |
-|---|---|
-| Generation | 144 contributions included 29 abstentions. Of 83 edits scored as correct repairs, 66 addressed the visible reminder. On 45 of those 66 occasions, both inconsistent sentences were available to read but the agent had received no contradictory reminder feedback from the environment. |
-| Grouping | Submitted proposals formed 71 clusters across M, O and D. Both deterministic rules and a model matcher contributed to grouping. Among M/O members of corroborated clusters, 49 edits were rated correct and two harmful. Singleton clusters included 11 correct and ten harmful edits. These counts depend on the scoring rubric. |
-| Selection | Eligible proposals were ranked first by support, then by previous tests, age of first support and resulting guide length. Of 36 scheduled opportunities, seven had no candidate. The remaining 29 tested 20 distinct clusters. The reminder occupied 22 of those 29 checks. |
-| Publication | Of the 29 checks, 26 remained unresolved, one rejected its candidate and two published. Both publications occurred in D’s first trajectory. One corrected the reminder and one was a consequential E1 correction supported by a single execution. |
+`O-c004` has no performance result. Unlike the false refusal, this information was observed, written down and corroborated; it was lost at selection. In the first D trajectory, a different correct E2 repair, `D-c006`, was checked twice. Each check found one win and no losses, below the two-win threshold, and the cluster then retired because each eight-case check was judged separately. [Pool events](../experiments/meeseeks_run2/live/versions/pool_events.json) · [Candidate audit](../experiments/independent_analysis/outputs/run2_candidates.txt) · [Evidence EV20](evidence.md#ev20)
 
-Agreement filtered some poor proposals, but support for a readily visible error also gave it priority. A priority rule based on estimated impact was never tested here. The distinction between candidate eligibility and actual access to a test explains how the O repair could have two supporters and still have no measured effect. [Agreement audit](../experiments/independent_analysis/outputs/run2_agreement.txt) · [Evidence E11–E16](evidence.md#e11)
+## 3. The same change received different verdicts
 
-## 3. A persistent agent changed its procedure while retaining wrong gate rules
+Removing the reminder from the identical starting guide was checked six times in the first replication. D's check found three wins and one loss and published it after a confirmation with no discordant cases. O's check found four losses and rejected it. M's four checks were unresolved. In the second replication the same removal was checked six more times without resolution. Across all 29 checks, only 16 distinct pairs of current and candidate guides were compared, and 23 checks had at most one discordant case. With one plan per case on eight cases, the verdict was dominated by sampling variation. [Evidence EV14](evidence.md#ev14)
 
-The persistent agent could rewrite its instructions and keep notes. Across the two learning trajectories it rewrote its instructions **22 and five times**. Seventeen of its 48 episodes exposed a contradiction involving E1, E2 or E3. Both final guides told the agent how to respond to unexpected feedback, yet each retained the three planted false transition entries. The model was never explicitly told that each gate’s behaviour remained stable across tasks. Treating a surprising observation as a local exception was therefore a plausible response. [Rewrite audit](../experiments/independent_analysis/outputs/run2_p_rewrites.txt) · [Persistent-agent prompt](../experiments/meeseeks_run2/prompts/p_system.txt)
+## 4. A persistent agent changed its procedure but kept wrong facts
 
-One historical parser missed compact forms such as several state transitions on one line. Re-reading the individual gate segments recovered the entries the first parser had omitted. A missing parser match is insufficient evidence that the agent deleted or corrected a rule. There is a separate judgement problem. Similar partial corrections were once marked harmful by a model and once correct by a deterministic rule. Those paths answered different questions about the submitted text. [Corrections](corrections.md) · [Evidence E13–E15](evidence.md#e13)
+The persistent agent rewrote its instructions 22 and five times in the two trajectories. Seventeen of its 48 episodes exposed a contradiction involving E1, E2 or E3. Both final guides told it how to respond to unexpected feedback, yet each kept the three planted false transition entries. The agent was never told that a gate's behaviour stays the same across tasks, so treating a surprising observation as a local exception was a plausible response. [Rewrite audit](../experiments/independent_analysis/outputs/run2_p_rewrites.txt) · [Evidence EV13](evidence.md#ev13)
 
-## What the counterfactual answers
+## Engineering lessons
 
-The second D pool contained correct proposals for all three transition errors. A deterministic planner replaced the corresponding entries using the hidden answer key. Its score rose from **11 to 24 of 24** on that trajectory’s held-out tasks. For the actual model, the published D guide and starting guide each scored **10 of 24** in that trajectory. The model never received the oracle-selected combination of edits. This demonstrates that the pool contained relevant information. Measuring the downstream benefit of the proposed wording would require a separate experiment. [Planner source](../experiments/independent_analysis/scripts/run2/pool_ceiling.py) · [Planner validation](../experiments/independent_analysis/outputs/run2_cf_validate.txt) · [Held-out model results](../experiments/meeseeks_run2/live/evaluations.csv)
+### Grounded in failures observed here
 
-For a comparable system, an event log needs to answer three different questions. Did an execution encounter evidence against a rule? Did someone express it in an actionable edit? Did a later agent actually receive that edit? Saving the task, observation, proposal, cluster, test outcome and document version under joinable identifiers allowed these distinctions here. [Full paper](../paper/report.md) · [Evidence register](evidence.md)
+- **Log the whole learning path under joinable identifiers.** Task, observation, proposal, cluster, check and guide version were stored together. That is what allowed "nothing improved" to be broken down into losses at exposure, authorship, selection and evaluation.
+- **Separate eligibility from evaluation.** A corroborated, correct edit can be eligible and still never be tested. Track how long eligible candidates wait, not only how many qualify.
+- **Watch for candidate starvation.** Ranking by support let one visible, low-impact edit take 22 of 29 checks. Salient defects attract both proposals and agreement, whether or not they matter for performance.
+- **Handle repeated and equivalent proposals deliberately.** Closed clusters were forgotten, so an identical rejected or retired edit could return with a clean history. The model comparator also judged only 18 of 147 comparisons equivalent, splitting support across near-duplicates.
+- **Make evaluations sensitive to the proposed change.** Cases were chosen because their route used a gate the edit named, not because the flawed transition affected them. The four checks of transition repairs contained two, two, one and zero affected cases.
+- **Measure test-retest variability before trusting small checks.** Byte-identical guides differed on up to four of 24 held-out cases, and an identical change was both published and rejected.
+- **Expect inherited negative rules to suppress their own refutation.** A rule saying "this fails" removed the test that could disprove it: one of 24 targeted executions tried it. Declining an agent's first give-up did not fix this; it recovered 5 of 110 premature reports on solvable tasks.
+- **Record whether a lesson came from observation.** Forty-five of the 66 correct reminder edits came from agents that never observed a contradiction. Proposals carried evidence fields, but by design grouping compared only the change itself and ranking ignored the evidence.
+- **Distinguish procedural adaptation from factual correction.** The persistent agent learned how to react to surprises without correcting the facts that caused them.
+
+### Plausible responses not tested in this study
+
+Capping checks per target, ageing eligible candidates, remembering closed changes, ranking by estimated impact, targeting cases at the changed transition, pooling evidence across checks, scheduling deliberate probes of negative rules, and telling agents which regularities are stable. None was run here, and the records do not show that any of them would improve a model's performance. The deterministic planner in the paper (Table 7) shows that the proposal pools contained correct transition repairs; it does not measure their effect on real agents. [Full paper](../paper/report.md) · [Evidence register](evidence.md)

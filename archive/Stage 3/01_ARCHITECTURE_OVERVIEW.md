@@ -2,7 +2,7 @@
 
 **Meeseeks Method · Stage 3 · 30 November 2026**
 
-[Lifecycle and learning](02_AGENT_LIFECYCLE_AND_LEARNING_CONFIGURATIONS.md) · [State and contributions](03_STATE_DATA_AND_CONTRIBUTION_DESIGN.md) · [Evaluation and security](04_EVALUATION_GOVERNANCE_AND_SECURITY.md) · [Technology decisions](05_TECHNOLOGY_AND_INTEGRATION_DECISIONS.md) · [MVP blueprint](06_MVP_BLUEPRINT_AND_OBSERVABILITY.md) · [Stage 4 handover](07_STAGE_4_HANDOVER.md)
+[Lifecycle and learning](02_AGENT_LIFECYCLE_AND_LEARNING_CONFIGURATIONS.md) · [State and contributions](03_STATE_DATA_AND_CONTRIBUTION_DESIGN.md) · [Evaluation and security](04_EVALUATION_GOVERNANCE_AND_SECURITY.md) · [Technology decisions](05_TECHNOLOGY_AND_INTEGRATION_DECISIONS.md) · [MVP blueprint](06_MVP_BLUEPRINT_AND_OBSERVABILITY.md) · Stage 4 handover
 
 ## Executive summary
 
@@ -65,7 +65,7 @@ flowchart TD
 - **Record the cost of every stage.** Measure the work to discover, confirm, evaluate, review and maintain changes, including discarded proposals and release delays. Capture quality and reliability alongside resource use so that a cheaper or more effective static, reviewer or batch system can win.
 - **Maintain a transferable starting point.** Version the task adapter and rules separately. New types can receive explicitly approved snapshots without acquiring the raw context or private evidence of other types.
 
-The first two mechanism tests are authorship at matched evidence and resources, and corroborated admission versus direct evaluation on comparable candidates. A static fresh-context baseline provides a reference for the full loop. Temporary and persistent identities first receive a request-parity check. A separate memory test adds explicit recall. Batch and hybrid treatments use the same runner and release pipeline when the task stream and budget support them. Read whole-system comparisons as a question about practical trade-offs, with ablations supporting narrower attribution. [Stage 2 hypotheses](../Stage%202/06_STAGE_3_HANDOVER.md#ranked-hypotheses) · [Experiment support](06_MVP_BLUEPRINT_AND_OBSERVABILITY.md#comparison-plan-support)
+The first two mechanism tests are authorship at matched evidence and resources, and corroborated admission versus direct evaluation on comparable candidates. A static fresh-context baseline provides a reference for the full loop. Temporary and persistent identities first receive a request-parity check. A separate memory test adds explicit recall. Batch and hybrid treatments use the same runner and release pipeline when the task stream and budget support them. Read whole-system comparisons as a question about practical trade-offs, with ablations supporting narrower attribution. Stage 2 hypotheses · [Experiment support](06_MVP_BLUEPRINT_AND_OBSERVABILITY.md#comparison-plan-support)
 
 ## Scope and limitations
 

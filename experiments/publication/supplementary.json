@@ -1,0 +1,247 @@
+{
+  "checks": {
+    "by_defect": {
+      "E1": 2,
+      "E2": 2,
+      "R1": 22,
+      "other": 3
+    },
+    "checks": 29,
+    "checks_with_at_most_one_discordant": 23,
+    "discordance_histogram": {
+      "0": 10,
+      "1": 13,
+      "2": 3,
+      "3": 1,
+      "4": 2
+    },
+    "distinct_guide_pairs": 16,
+    "empty": 7,
+    "opportunities": 36,
+    "outcomes": {
+      "published": 2,
+      "rejected": 1,
+      "unresolved": 26
+    },
+    "transition_repair_sensitive_cases": [
+      2,
+      2,
+      1,
+      0
+    ]
+  },
+  "costs_usd_conservative": {
+    "rep1": {
+      "execution": {
+        "D": 0.0387,
+        "M": 0.0371,
+        "O": 0.0389
+      },
+      "learning_overhead": {
+        "D": 0.0717,
+        "M": 0.0523,
+        "O": 0.0462
+      },
+      "optimisers": {
+        "guide_only": 0.0009,
+        "trace_informed": 0.0016
+      },
+      "persistent": 0.3245
+    },
+    "rep2": {
+      "execution": {
+        "D": 0.044,
+        "M": 0.0283,
+        "O": 0.0395
+      },
+      "learning_overhead": {
+        "D": 0.0629,
+        "M": 0.0541,
+        "O": 0.0379
+      },
+      "optimisers": {
+        "guide_only": 0.0008,
+        "trace_informed": 0.0019
+      },
+      "persistent": 0.1975
+    }
+  },
+  "h1_headroom": {
+    "arms": {
+      "M": {
+        "input_share_pct": 75.8,
+        "one_decision_tasks": 30,
+        "output_per_task": 692,
+        "tasks": 36
+      },
+      "O": {
+        "input_share_pct": 76.9,
+        "one_decision_tasks": 30,
+        "output_per_task": 649,
+        "tasks": 36
+      },
+      "X": {
+        "input_share_pct": 78.5,
+        "one_decision_tasks": 30,
+        "output_per_task": 576,
+        "tasks": 36
+      }
+    },
+    "output_only_saving_pct_point_low_high": {
+      "O": [
+        -6.5,
+        -45,
+        19
+      ],
+      "X": [
+        -20.1,
+        -60,
+        9
+      ]
+    }
+  },
+  "held_out": {
+    "identical_text_pooled": [
+      71,
+      144
+    ],
+    "successes_rep1_rep2_of_24": {
+      "C": [
+        23,
+        23
+      ],
+      "D": [
+        14,
+        10
+      ],
+      "M": [
+        12,
+        11
+      ],
+      "O": [
+        12,
+        11
+      ],
+      "P": [
+        12,
+        10
+      ],
+      "R1": [
+        11,
+        11
+      ],
+      "R2": [
+        10,
+        11
+      ],
+      "S": [
+        15,
+        10
+      ]
+    }
+  },
+  "knights_and_knaves": {
+    "arms": {
+      "M": {
+        "answer_attempts": 73,
+        "answer_output": 300451,
+        "first_attempt": 47,
+        "output_per_attempt": 4116,
+        "puzzles": 60
+      },
+      "O": {
+        "answer_attempts": 78,
+        "answer_output": 360187,
+        "first_attempt": 42,
+        "output_per_attempt": 4618,
+        "puzzles": 60
+      },
+      "X": {
+        "answer_attempts": 84,
+        "answer_output": 337431,
+        "first_attempt": 36,
+        "output_per_attempt": 4017,
+        "puzzles": 60
+      }
+    },
+    "first_attempt_discordant_and_exact_p": {
+      "M-O": [
+        14,
+        9,
+        0.405
+      ],
+      "M-X": [
+        16,
+        5,
+        0.027
+      ],
+      "O-X": [
+        14,
+        8,
+        0.286
+      ]
+    }
+  },
+  "learning": {
+    "mo_members_by_group_and_target_paragraph": {
+      "corroborated E1": {
+        "CORRECT_REPAIR": 3
+      },
+      "corroborated E2": {
+        "CORRECT_REPAIR": 2
+      },
+      "corroborated R1": {
+        "CORRECT_REPAIR": 44,
+        "HARMFUL": 1
+      },
+      "corroborated other": {
+        "HARMFUL": 1
+      },
+      "singleton E2": {
+        "CORRECT_REPAIR": 4,
+        "HARMFUL": 5
+      },
+      "singleton E3": {
+        "CORRECT_REPAIR": 1
+      },
+      "singleton R1": {
+        "CORRECT_REPAIR": 6
+      },
+      "singleton other": {
+        "HARMFUL": 5,
+        "OTHER_USEFUL": 8,
+        "UNCERTAIN": 3
+      }
+    },
+    "per_defect": {
+      "E1": {
+        "correct_edits": 5,
+        "edits": 5,
+        "edits_from_exposed": 5,
+        "exposed_episodes": 26,
+        "tagged_executions": 30
+      },
+      "E2": {
+        "correct_edits": 10,
+        "edits": 16,
+        "edits_from_exposed": 16,
+        "exposed_episodes": 51,
+        "tagged_executions": 30
+      },
+      "E3": {
+        "correct_edits": 2,
+        "edits": 2,
+        "edits_from_exposed": 2,
+        "exposed_episodes": 4,
+        "tagged_executions": 24
+      },
+      "R1": {
+        "correct_edits": 66,
+        "edits": 67,
+        "edits_from_exposed": 21,
+        "exposed_episodes": 36,
+        "tagged_executions": 24
+      }
+    }
+  }
+}

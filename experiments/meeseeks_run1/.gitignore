@@ -3,7 +3,7 @@ __pycache__/
 .venv/
 .env
 prices.local.json
-*.sqlite
+dry_run/**/*.sqlite
 *.sqlite-wal
 *.sqlite-shm
 .pytest_cache/

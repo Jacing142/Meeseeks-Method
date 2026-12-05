@@ -1,31 +1,55 @@
 # Meeseeks Method
 
-[Read the paper](paper/report.pdf) · [Technical findings](docs/findings.md) · [Reproduce the study](docs/reproduce.md)
+Two exploratory experiments with short-lived AI agents. Does telling an agent that its only goal is to stop existing change how it works? And can agents that exist for a single task improve the shared instructions their successors inherit?
 
-Would an AI agent work differently if its only stated goal were to finish its task and disappear? Could it leave better instructions for the next agent? Across two exploratory experiments, a termination goal produced **no repeatable advantage**, and the tested learning systems produced **no measurable improvement on held-out tasks**. The clearest result was seeing exactly where a useful correction got lost.
+**[Read the paper (PDF)](paper/report.pdf)** · [Paper source](paper/report.md) · [Worked examples and engineering lessons](docs/findings.md) · [Reproduce the analysis](docs/reproduce.md)
 
-The idea came from Mr. Meeseeks in *Rick and Morty*. The character appears to fulfil a request and disappears upon completing it. In the experiments, a controller started a fresh conversation, checked the agent's answers and ended the episode according to written rules. “Termination” described an instruction and a software event. The experiment could measure what the agent did. [Fictional inspiration](https://www.adultswim.com/videos/rick-and-morty/the-mr-meeseeks-turn-on-each-other/)
+## The idea
 
-## What the experiments found
+In *Rick and Morty*, a Mr. Meeseeks is created to complete one task and ceases to exist once it succeeds. That prompted two research questions about AI agents. Here an agent is a language model given a task and allowed to act, for example by planning a route through a simulated network, with software that checks whether it succeeded.
 
-In the first run, three versions of the same language model solved logic puzzles. Each fresh agent could propose an edit to a shared guide after a verified answer. An edit needed support from another execution and had to pass a performance check before later agents inherited it. The termination and ordinary agents both solved **13 of 14** final puzzles. Both also scored **13 of 14** with their original guides.
+1. **Termination goal.** If an agent is told that its only goal is to stop existing, and the software ends it only when its work is verified, does it work better or more efficiently than an agent with an ordinary goal?
+2. **Shared learning.** If each short-lived agent may suggest one change to a shared instruction guide, and changes are adopted when other agents agree and a small test passes, does the guide improve for later agents?
 
-The second run tested the goal and the guide separately. On routing tasks with an accurate guide, the termination agent, an ordinary agent and a third agent with the Meeseeks name but an ordinary goal each solved **36 of 36** solvable cases. All three correctly closed all 36 impossible cases. The token counts ruled out the prespecified **20% efficiency gain** against both controls. Completion reached a ceiling, and problem behaviour was rare. The broader question about the goal remains inconclusive.
+"Termination" here is a sentence in the agent's instructions plus the software closing the session. The experiments measured what agents did, not whether they "wanted" anything.
 
-For the learning test, all agents started with a guide containing deliberate errors. A neutral agent using the manually corrected guide solved **46 of 48** held-out cases on its first plan, compared with **25 of 48** using the flawed guide. Each system requiring two agents to agree scored **23 of 48**. Both finished with the original text. Repeated calls sometimes answered the same case differently with exactly the same instructions.
+## What was tested
 
-## How a correction got lost
+Both runs used one hosted model, GPT-6 Luna. In each run, the same model was set up in three configurations: a termination-goal agent, an ordinary-goal agent and an agent with long-term memory. The second run added a control with the Meeseeks name but an ordinary goal. Agents solved logic puzzles and routing puzzles, in which a parcel must pass through gates that change its state. The shared guide deliberately contained wrong rules, so that improvement could be measured against known errors. Final guides were scored on held-out tasks, a separate set of test tasks that no learning agent had seen.
 
-One instruction said a routing gate would refuse a particular input. Across eight tasks designed around that error, just **one of 24 agent executions** tried the disputed transition. It worked. On a different task, two agents saw the same contradiction and each proposed a correct repair. Neither repair reached the next guide. Meanwhile, a plainly inconsistent reminder occupied **22 of 29** evaluation opportunities that actually tested an edit.
+## What happened
 
-The records let readers follow an observation through proposal, agreement, testing and inheritance. That distinction matters for anyone building an agent that learns from experience. These experiments used one hosted model, two synthetic task families and two routing-learning trajectories per arm. Development concluded after the second run. The project owner reports **$3.02** in combined API charges.
+**The termination goal gave no repeatable advantage.** On the routing tasks, every configuration solved all 36 solvable tasks. The pre-agreed efficiency test asked whether the termination agent used at least 20% fewer tokens, the units of text a model reads and writes. It did not. However, most of that token count was fixed instructions and most tasks took a single step, so little saving was possible. On logic puzzles, the termination agent solved more puzzles at the first attempt (47 of 60, against 42 and 36), but this was an exploratory signal that did not survive statistical adjustment, and the first run had shown the opposite. The result is inconclusive rather than a demonstrated absence of effect.
 
-## Read or reproduce the study
+**Shared learning did not improve the guide's measured performance.** In the first run, agents published several correct fixes to the guide, but its 14-puzzle final test was too small to show whether they helped. In the second run, a hand-corrected guide solved 46 of 48 held-out tasks against 25 for the flawed original, so the planted errors mattered. No guide produced by agents or by an automated optimiser beat the original. The two systems that required two agents to agree never changed the guide. Their unchanged copies scored 23 of 48. That gap from 25 is consistent with chance: the model can answer the same question differently on different runs.
 
-| For | Start here |
+## How useful corrections got lost
+
+Every step was recorded, so individual corrections can be followed from the agent that noticed a problem to the guide later agents received.
+
+- **A false warning was rarely tested.** The guide wrongly said one gate would refuse a parcel. Agents believed it, and in 24 attempts at affected tasks only one tried that gate, so the error was rarely exposed.
+- **A correct fix was never tested.** Two agents independently wrote the same correct rule for a different gate. That made the fix eligible for testing, but the system tested other edits first, mostly corrections to an obvious, self-contradicting reminder (22 of 29 tests), and the run ended before its turn.
+- **The tests were too small to decide.** Each test compared two guides on eight cases, and most tests could not separate a good edit from a neutral one. The same reminder removal was accepted once, rejected once and left undecided in four other tests.
+
+Several of these failures were anticipated before the main experiment; the records show how often they occurred. Systems that let AI agents learn from experience, through memory, playbooks or skill libraries, depend on similar steps: noticing evidence, writing it down, agreeing, testing and passing it on. The study shows where correct lessons can be lost at each step, and why it helps to log the whole path.
+
+## Scope
+
+This is a small exploratory study: one model, synthetic tasks and two learning trajectories per configuration. It does not show that collective learning fails in general, or that termination-oriented agents are safer.
+
+## Where to go next
+
+| Reader | Start here |
 |---|---|
-| The complete study | [Academic paper](paper/report.md) · [PDF](paper/report.pdf) |
-| Agent engineers | [Worked examples and technical findings](docs/findings.md) |
-| Researchers | [Claim-to-evidence register](docs/evidence.md) · [Statistical corrections](docs/corrections.md) · [Related work](docs/related-work.md) |
-| Developers | [Reproduce the results offline](docs/reproduce.md) · [Experiments and original records](experiments/README.md) · [Historical archive](archive/README.md) |
-| Citation and reuse | [Citation metadata](CITATION.cff) · [Data and licensing](licenses/README.md) · [Review and AI assistance](docs/review.md) |
+| Anyone | [Paper (PDF)](paper/report.pdf), Sections 1 and 8 · [Worked examples](docs/findings.md) |
+| AI engineers | [Engineering lessons](docs/findings.md#engineering-lessons) · [Experiments and code](experiments/README.md) |
+| Researchers | [Paper source](paper/report.md) · [Claim-to-evidence register](docs/evidence.md) · [Corrections register](docs/corrections.md) · [Related work](docs/related-work.md) |
+| Reproducers | [Reproduction guide](docs/reproduce.md) · [Research history and original records](archive/README.md) |
+
+## Authorship and AI use
+
+Conceived and directed by Jai Goldberg, with extensive use of AI throughout design, implementation, experimentation, analysis and writing. The research has not undergone external academic peer review. [Full disclosure](paper/report.md#authorship-and-ai-assistance) · [Publication review record](docs/review.md)
+
+## Licence and citation
+
+Code is MIT-licensed. Text and figures are CC BY 4.0, and the synthetic task banks are CC0, to the extent the author holds rights. See the [licence notes](licenses/README.md). Cite using [CITATION.cff](CITATION.cff). *Rick and Morty* and Mr. Meeseeks belong to their owners; this project is not affiliated with or endorsed by them.

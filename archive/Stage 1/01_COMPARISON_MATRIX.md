@@ -2,7 +2,7 @@
 
 **Evidence through 29 November 2026**
 
-[Research report](02_STAGE_1_RESEARCH_REPORT.md) · [Evidence register](03_EVIDENCE_REGISTER.md) · [Stage 2 handover](04_STAGE_2_HANDOVER.md)
+[Research report](02_STAGE_1_RESEARCH_REPORT.md) · [Evidence register](03_EVIDENCE_REGISTER.md) · Stage 2 handover
 
 **Reading the matrix.** **Yes** means the examined source documents the specified mechanism. **Partial** means a close variant or a subset. **No** means the examined implementation's stated procedure differs or excludes the mechanism. **Unclear** means the source did not settle it. Scores apply to the procedures and releases cited, including documented variants. Each row links its source and finding. “Fresh” refers to a logical task instance. “Definition” refers to behaviour-governing artefacts. Retrieved procedural memory can overlap with the definition when it acts as instructions, and the row records how it is actually used.
 

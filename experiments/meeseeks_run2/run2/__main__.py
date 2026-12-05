@@ -410,8 +410,18 @@ def cmd_run(args):
 
 
 def cmd_report(args):
+    # Publication adaptation: refuse a missing store and build from a temporary copy so the archived
+    # run directory is never opened read-write. Report contents are unchanged.
+    import tempfile
+    from pathlib import Path as _Path
     from . import report
-    print(report.build(args.dir, args.out or args.dir))
+    source = _Path(args.dir)
+    if not (source / "run.sqlite").is_file():
+        raise SystemExit(f"No run.sqlite in {source}. Refusing to create an empty store.")
+    with tempfile.TemporaryDirectory() as tmp:
+        copy = _Path(tmp) / source.name
+        shutil.copytree(source, copy)
+        print(report.build(copy, args.out or args.dir))
 
 
 def cmd_versions(args):

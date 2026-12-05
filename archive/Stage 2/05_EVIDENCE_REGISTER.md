@@ -2,7 +2,7 @@
 
 **Meeseeks Method · Stage 2 · 29 November 2026**
 
-[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Alternatives](02_ALTERNATIVES_AND_TRADEOFFS.md) · [Economics](03_OPERATING_ECONOMICS.md) · [Workflow and integration](04_WORKFLOW_SUITABILITY_AND_INTEGRATION.md) · [Handover](06_STAGE_3_HANDOVER.md)
+[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Alternatives](02_ALTERNATIVES_AND_TRADEOFFS.md) · [Economics](03_OPERATING_ECONOMICS.md) · [Workflow and integration](04_WORKFLOW_SUITABILITY_AND_INTEGRATION.md) · Handover
 
 Confidence applies to the stated finding and its conditions. Adjacent results describe a different system. Stage 1B is direct evidence of software behaviour with scripted inputs. The effect of the full Meeseeks lifecycle with genuine model outputs remains an untested hypothesis. Stage 1 identifiers link to the existing register. Sources and repository snapshots were accessed on 29 November 2026.
 
@@ -116,7 +116,7 @@ Confidence applies to the stated finding and its conditions. Adjacent results de
 
 ### S2-26
 
-**A specific Meeseeks mechanism can be feasible while its marginal value remains open.** Untested hypotheses and comparative synthesis. The scoped search identified useful precedents for externally grounded reflection, batch optimisation, selective memory and run recurrence. Exact causal effects for executor authorship, one contribution, abstention, independently authored corroboration and positive validation are unresolved. The core claims, strongest counterfactuals and observable disconfirmation are specified in the handover, with remaining choices for later stages. **Confidence moderate** in search coverage, **unknown** for effect sizes. [Stage 1 F027 and F029](../Stage%201/03_EVIDENCE_REGISTER.md#f027) · [Hypotheses](06_STAGE_3_HANDOVER.md#ranked-hypotheses)
+**A specific Meeseeks mechanism can be feasible while its marginal value remains open.** Untested hypotheses and comparative synthesis. The scoped search identified useful precedents for externally grounded reflection, batch optimisation, selective memory and run recurrence. Exact causal effects for executor authorship, one contribution, abstention, independently authored corroboration and positive validation are unresolved. The core claims, strongest counterfactuals and observable disconfirmation are specified in the handover, with remaining choices for later stages. **Confidence moderate** in search coverage, **unknown** for effect sizes. [Stage 1 F027 and F029](../Stage%201/03_EVIDENCE_REGISTER.md#f027) · Hypotheses
 
 ## Search coverage and limitations
 
