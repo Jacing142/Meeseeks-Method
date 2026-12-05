@@ -2,7 +2,7 @@
 
 **Meeseeks Method · 29 November 2026**
 
-[Comparison matrix](01_COMPARISON_MATRIX.md) · [Research report](02_STAGE_1_RESEARCH_REPORT.md) · [Stage 2 handover](04_STAGE_2_HANDOVER.md)
+[Comparison matrix](01_COMPARISON_MATRIX.md) · [Research report](02_STAGE_1_RESEARCH_REPORT.md) · Stage 2 handover
 
 All entries were accessed on **29 November 2026**. “Full” means the primary full text or named documentation was accessible and the indicated portions were inspected. “Partial” identifies the exact access used. Confidence concerns the stated finding under its reported conditions. No empirical finding evaluates the full Meeseeks design.
 
@@ -275,4 +275,4 @@ Direction is relative to the plausibility or asserted advantages of Meeseeks. �
 
 - CMM's public v0.1.0 CLI does not expose the paper's graduation command. Another branch or separate implementation may exist. Direct evaluation and reproducibility of the complete feature remain open. [S038](https://github.com/sazandkhalid/cmm/blob/f42010f1bf7a13a97c10c4e773e51ebfe52a0f09/src/cli.py)
 - The effect of one-contribution limits, blinded independent matching across task runs, positive validation as retention metadata and explicit abstention was not isolated in the examined literature. Treat any claimed superiority as unverified.
-- Combinations of these features may exist as private workflows or newer releases. The [handover](04_STAGE_2_HANDOVER.md#2-search-coverage-and-audit-trail) records the search boundaries and useful follow-up queries.
+- Combinations of these features may exist as private workflows or newer releases. The handover records the search boundaries and useful follow-up queries.

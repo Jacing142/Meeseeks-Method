@@ -84,6 +84,6 @@ Directories matching `.state*` under Stage 1B are ignored by the project reposit
 1. [Implementation summary](outputs/01_IMPLEMENTATION_SUMMARY.md)
 2. [Observation log](outputs/02_OBSERVATION_LOG.md)
 3. [Open questions and recommendations](outputs/03_OPEN_QUESTIONS.md)
-4. [Stage 2 handover](outputs/04_STAGE_2_HANDOVER.md)
+4. Stage 2 handover
 
 [Project brief](../PROJECT_BRIEF.md) · [Stage 1 report](../Stage%201/02_STAGE_1_RESEARCH_REPORT.md)

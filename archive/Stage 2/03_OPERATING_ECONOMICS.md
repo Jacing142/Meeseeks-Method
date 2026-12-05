@@ -2,7 +2,7 @@
 
 **Meeseeks Method · Stage 2 · 29 November 2026**
 
-[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Alternatives](02_ALTERNATIVES_AND_TRADEOFFS.md) · [Workflow and integration](04_WORKFLOW_SUITABILITY_AND_INTEGRATION.md) · [Evidence](05_EVIDENCE_REGISTER.md) · [Stage 3 handover](06_STAGE_3_HANDOVER.md)
+[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Alternatives](02_ALTERNATIVES_AND_TRADEOFFS.md) · [Workflow and integration](04_WORKFLOW_SUITABILITY_AND_INTEGRATION.md) · [Evidence](05_EVIDENCE_REGISTER.md) · Stage 3 handover
 
 Meeseeks can pay for itself only if enough future tasks benefit from accepted changes to cover learning, release and operating overhead. An improvement can justify higher inference cost when it reduces credible downstream rework or avoids costly mistakes. A rule that saves tokens can still have negative total value if it increases review or regression risk. Evaluate these quantities relative to a stated alternative for the same workload. [S2-10](05_EVIDENCE_REGISTER.md#s2-10) · [S2-25](05_EVIDENCE_REGISTER.md#s2-25)
 
@@ -87,4 +87,4 @@ The most important sensitivities are usually the share of eligible future runs, 
 - **Releases and incidents** include tests and verifier upkeep, stale work and rebases, detection lag, blast radius, accidental side effects, recovery time and changes that become obsolete.
 - **Baseline attribution** includes initial tuning, ordinary monitoring, alternative optimisation and review costs. Use both task-matched and budget-aware views. Record uncertainty and sensitivity separate from raw data.
 
-The user has reserved approximately $5 for genuine inference at a later stage, subject to the later commission. A small inference budget can expose instrumentation and early candidate behaviour. It cannot by itself establish long-run net returns, rare-event rates or realistic human oversight costs. Stage 2 incurred no inference spend. [Stage 3 handover](06_STAGE_3_HANDOVER.md)
+The user has reserved approximately $5 for genuine inference at a later stage, subject to the later commission. A small inference budget can expose instrumentation and early candidate behaviour. It cannot by itself establish long-run net returns, rare-event rates or realistic human oversight costs. Stage 2 incurred no inference spend. Stage 3 handover

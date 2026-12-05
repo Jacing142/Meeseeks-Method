@@ -1,6 +1,6 @@
-# Independent analysis (post hoc)
+# Separately conducted AI analysis (post hoc)
 
-This folder holds an independent, read-only re-analysis of Run 1 and Run 2, added after both runs finished. It is **separate from the original results**.
+This folder holds a read-only re-analysis of Run 1 and Run 2, conducted separately by an AI system after both runs finished. "Independent" in file and folder names means separate from the original run code, not human or external review. It is **separate from the original results**.
 
 | What | Where | Status |
 |---|---|---|

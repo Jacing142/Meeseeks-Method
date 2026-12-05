@@ -220,7 +220,7 @@ def main():
     parser.add_argument("--root", type=Path, default=REPOSITORY, help="Repository containing the archived run directories")
     parser.add_argument("--check", action="store_true", help="Compare with the committed expected.json")
     parser.add_argument("--output", type=Path, help="Write full calculated JSON to a chosen path")
-    parser.add_argument("--figures", type=Path, help="Write the two publication PNGs (requires Matplotlib)")
+    parser.add_argument("--figures", type=Path, help="Write the three publication PNGs to a chosen directory (requires Matplotlib)")
     args = parser.parse_args()
     data = calculate(args.root)
     formatted = json.dumps(data, indent=2, sort_keys=True, allow_nan=False) + "\n"

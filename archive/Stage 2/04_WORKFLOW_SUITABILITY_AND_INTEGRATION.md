@@ -2,7 +2,7 @@
 
 **Meeseeks Method · Stage 2 · 29 November 2026**
 
-[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Alternatives](02_ALTERNATIVES_AND_TRADEOFFS.md) · [Operating economics](03_OPERATING_ECONOMICS.md) · [Evidence](05_EVIDENCE_REGISTER.md) · [Stage 3 handover](06_STAGE_3_HANDOVER.md)
+[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Alternatives](02_ALTERNATIVES_AND_TRADEOFFS.md) · [Operating economics](03_OPERATING_ECONOMICS.md) · [Evidence](05_EVIDENCE_REGISTER.md) · Stage 3 handover
 
 ## Workflow suitability
 

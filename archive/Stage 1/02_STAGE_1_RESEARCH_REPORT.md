@@ -2,7 +2,7 @@
 
 **Landscape, prior art and research evidence · 29 November 2026**
 
-[Comparison matrix](01_COMPARISON_MATRIX.md) · [Evidence register](03_EVIDENCE_REGISTER.md) · [Stage 2 handover](04_STAGE_2_HANDOVER.md)
+[Comparison matrix](01_COMPARISON_MATRIX.md) · [Evidence register](03_EVIDENCE_REGISTER.md) · Stage 2 handover
 
 ## 1. Executive summary
 
@@ -145,7 +145,7 @@ The incremental cost of learning includes execution overhead, proposer/reflector
 
 ## 9. Limitations and conclusion
 
-Primary literature and official material were searched across the agent learning, skills, online/offline optimisation, model judging, memory security and practical tooling branches. The comparison is a targeted literature review. Commercial configurations, non-English sources, closed implementations, preprint updates and long independent replication studies received limited coverage. Some papers report relative improvements or only abstract-level conditions, and cost denominators are often incomparable. No benchmarks were executed, and no mechanism was selected for implementation. [Source register and corrections](03_EVIDENCE_REGISTER.md) · [Search coverage and remaining checks](04_STAGE_2_HANDOVER.md)
+Primary literature and official material were searched across the agent learning, skills, online/offline optimisation, model judging, memory security and practical tooling branches. The comparison is a targeted literature review. Commercial configurations, non-English sources, closed implementations, preprint updates and long independent replication studies received limited coverage. Some papers report relative improvements or only abstract-level conditions, and cost denominators are often incomparable. No benchmarks were executed, and no mechanism was selected for implementation. [Source register and corrections](03_EVIDENCE_REGISTER.md) · Search coverage and remaining checks
 
 The public literature shows that agents can learn from experience through reusable context and that weak feedback can degrade an adaptive system. CMM describes a practical promotion design whose longitudinal effect remains open. The remaining question is narrower and testable: whether a fresh executor's independent, single contribution and corroborated promotion offer enough additional value over a reviewer or well-designed memory system. Current studies leave the answer open. [F005](03_EVIDENCE_REGISTER.md#f005) · [F013](03_EVIDENCE_REGISTER.md#f013) · [F029](03_EVIDENCE_REGISTER.md#f029)
 

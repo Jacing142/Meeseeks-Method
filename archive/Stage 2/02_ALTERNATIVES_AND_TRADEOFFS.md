@@ -2,7 +2,7 @@
 
 **Meeseeks Method · Stage 2 · 29 November 2026**
 
-[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Operating economics](03_OPERATING_ECONOMICS.md) · [Workflow and integration](04_WORKFLOW_SUITABILITY_AND_INTEGRATION.md) · [Evidence](05_EVIDENCE_REGISTER.md) · [Stage 3 handover](06_STAGE_3_HANDOVER.md)
+[Feasibility](01_TECHNICAL_FEASIBILITY_REPORT.md) · [Operating economics](03_OPERATING_ECONOMICS.md) · [Workflow and integration](04_WORKFLOW_SUITABILITY_AND_INTEGRATION.md) · [Evidence](05_EVIDENCE_REGISTER.md) · Stage 3 handover
 
 ## Comparison basis
 
@@ -49,7 +49,7 @@ Direct testing without corroboration, unrestricted per-run updates and any other
 
 1. **Authorship at information parity.** Compare a same-executor continuation with a separate reviewer receiving the same model-visible messages, artefacts and feedback, using comparable compute. Control how the transcript is encoded and the role described. Then compare against C with multiple traces to test the stronger operational challenger. Reuse source traces where possible without releasing learned rules into the wrong arm. [S2-24](05_EVIDENCE_REGISTER.md#s2-24) · [S2-02–S2-06](05_EVIDENCE_REGISTER.md#s2-02)
 2. **Gate value conditional on test quality.** Apply direct evaluation, the initial two-group condition and alternative thresholds to comparable candidates and evidence. Look at harmful approvals, missed useful changes, evaluator effort and lag. Track duplicates by lineage and keep the test evidence distinct from the proposal-generating cases. A retrospective comparison of decision rules can identify selection differences. Future online performance will also depend on which cases remain eligible after earlier changes. [S2-07](05_EVIDENCE_REGISTER.md#s2-07) · [S2-25](05_EVIDENCE_REGISTER.md#s2-25)
-3. **Contribution limit, abstention and validation.** Vary each independently where feasible. Measure transfer, duplicate queue load, causal retention decisions and performance on important cases where workers rarely propose a change. Exact-one tests the cost of forcing a proposal, and several tentative edits test the opportunity cost of the cap. [S2-08](05_EVIDENCE_REGISTER.md#s2-08) · [Ranked hypotheses](06_STAGE_3_HANDOVER.md#ranked-hypotheses)
+3. **Contribution limit, abstention and validation.** Vary each independently where feasible. Measure transfer, duplicate queue load, causal retention decisions and performance on important cases where workers rarely propose a change. Exact-one tests the cost of forcing a proposal, and several tentative edits test the opportunity cost of the cap. [S2-08](05_EVIDENCE_REGISTER.md#s2-08) · Ranked hypotheses
 4. **Context and trajectory of gains.** With identical release state, compare the role of task reset and selective history. Compare full B with A, C and D across time, including after a workload change. Report cost and quality together, version histories, maintenance, exposure to regressions and whether initial gains persist on held-out tasks. Prompt length, inference spend and wall-clock waiting are different measures. [S2-05](05_EVIDENCE_REGISTER.md#s2-05) · [S2-10](05_EVIDENCE_REGISTER.md#s2-10)
 
 Published results specify credible mechanisms, show that feedback quality and redundancy matter, and demonstrate that several alternative architectures can be built. The literature leaves unresolved which author produces more useful changes at parity, how many admissions the gate improves, what gains survive shifts, and whether B justifies its full operating costs. [S2-26](05_EVIDENCE_REGISTER.md#s2-26)

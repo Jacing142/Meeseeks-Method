@@ -1,6 +1,7 @@
-# Meeseeks Method — Project Brief and Continuation Guide
+# Meeseeks Method — Project Brief
 
-**Status (updated 1 December 2026):** Stages 1, 1B, 2 and 3 are complete and merged to main. Next is Stage 4 (evaluation dataset and experimental methodology). Read §8.1 before starting Stage 4, 5 or 6.  
+> **Edited public copy.** This copy omits the original continuation instructions for AI assistants (former §10), an administrative status note, stage-authorisation and allowance remarks after the §8 roadmap table, and three personal planning entries (D12, D14 and D18). Nothing else is changed. The unedited original is preserved in the private development history; its SHA-256 is listed in [the provenance register](records/provenance.tsv).
+
 **Baseline date:** 29 November 2026. The rest of this brief records the baseline unless marked as updated.  
 **Purpose:** Preserve the project context, decisions, hypotheses and roadmap so a new GenAI assistant or collaborator can continue without access to previous conversations.
 
@@ -51,13 +52,10 @@ Long term, multiple specialised agent types should support different tasks. Thei
 | D09 | User decision | Human-in-the-loop approval is acceptable initially; automated evaluation is compatible with the concept. The long-term goal is independent agent selection and updating, with necessary safeguards. |
 | D10 | User decision | If temporary agents provide no defensible advantage over appropriate persistent alternatives, the central concept may fail. Literature alone is not sufficient to conclude this; implement and experiment. |
 | D11 | Scope decision | Model weights are out of scope for the initial implementation; research possible future extensions separately. |
-| D12 | User decision | Commission Stage 1 only now. No target to finish later stages within the remaining allowance; review Stage 1 and then decide whether to continue or wait. |
 | D13 | User decision | All prior-art citations mentioned in the chat are leads, not established findings. Verify them in Stage 1. No research has been commissioned as part of this brief. |
-| D14 | User decision | The ambition is methodology → reusable framework → product, progressively. Commercial viability and near-term cash income matter more than a speculative venture-scale outcome. |
 | D15 | User decision | Build and test an MVP even if the literature is pessimistic. Later framework/product development depends on results. |
 | D16 | Open decision | Optional early exploratory prototype after Stage 1, before full feasibility/architecture/evaluation work. User has not approved or rejected it yet. *(Update 1 Dec 2026: carried out as Stage 1B.)* |
 | D17 | Pending user confirmation (added 1 Dec 2026) | Abstention is allowed: each run makes at most one contribution and may abstain. Stage 1B onwards treat this as a user decision; the baseline brief records it as open under D04. Confirm before Stage 4 relies on it. |
-| D18 | Pending user confirmation (added 1 Dec 2026) | Commercial investigation is deferred until technical results justify it (Stage 2 handover). This shifts the emphasis of D14. Confirm before Stage 4 relies on it. |
 
 The single-change principle, multi-run corroboration and positive validation are important initial design features to research and test. Do not assume every mechanism is individually necessary or sufficient. Distinguish testing an alternative from silently changing the agreed design.
 
@@ -169,7 +167,7 @@ Purpose: feasibility learning and debugging, not validation of the overall metho
 | 8 | Framework development | Reusable software and documentation for integrating the validated approach, contingent on evidence. |
 | 9 | Commercial product development | Specific customer/use-case validation, commercial model and implementation if justified; contingent on technical and commercial evidence. |
 
-The stages are sequential decision points, not a rigid waterfall: experimental findings may send the project back to earlier stages. Only Stage 1 is currently authorised. Do not assume the remaining subscription allowance maps to a specific amount of work. Do not auto-start the next stage or claim to know the remaining allowance.
+The stages are sequential decision points, not a rigid waterfall: experimental findings may send the project back to earlier stages.
 
 ### 8.1 Review addendum: requirements for Stages 4 to 6 (added 1 December 2026)
 
@@ -217,7 +215,7 @@ A review of Stages 0 to 3 found nothing that blocks Stage 4. It did find design 
 
 ## 9. Stage 1 scope and priorities
 
-See [the Stage 1 research prompt](README.md#from-concept-to-experiment) for the executable brief. Research in this priority order, saving evidence and findings incrementally:
+The Stage 1 research prompt held the executable brief; it is not included here (see [omitted material](README.md#omitted-or-edited-material)). Research in this priority order, saving evidence and findings incrementally:
 
 1. Comparison matrix: which mechanisms individually exist and whether the particular Meeseeks combination exists (including disposable agents, fresh context, shared definition, autonomous single contribution, multi-run agreement and positive validation).
 2. Opposing evidence: negative results, failures, criticisms and limitations, including drift, context growth/compression, poisoning, weak self-evaluation and correlated errors.
@@ -234,15 +232,3 @@ The earlier chat mentioned the following **unverified leads**. They are not esta
 - DSPy and batch optimisation — search and verify the relevant primary research/documentation.
 
 Claims about ACE's terminology (e.g. context collapse or brevity bias), the typical context lifecycle of existing agents, and the comparative merits of batch optimisation were also raised in the discussion. Treat them as propositions to verify, not established results. Do not restrict the search to these leads or assume they are the closest prior art.
-
-## 10. Continuation instructions for a new GenAI assistant
-
-- Read this brief and the latest stage outputs before continuing. Use the decision register as the current source of truth; preserve the distinction between user decisions, initial hypotheses, open questions and empirical findings.
-- Do not assume novelty, technical superiority, cost savings, security or commercial viability. Seek strong evidence both for and against, and clearly separate direct evidence, analogy, theoretical reasoning, commercial claims and unverified leads.
-- Do not treat discussion, literature or a quick prototype as conclusive empirical validation of Meeseeks. The user wants implementation and controlled experimentation regardless of pessimistic literature.
-- Do not prematurely choose a stack, use case, folder format, model, evaluation mechanism or architecture. Treat all examples in this brief as candidates unless explicitly approved.
-- At each stage, maintain an evidence/decision register as relevant, record open questions and limitations, and create a self-contained handover. Update the brief or create a versioned addendum when actual decisions change; do not rewrite past decisions as if they were never made.
-- Prioritise durable deliverables, save incremental progress when working in a supported workspace, and stop at the commissioned stage boundary. If interrupted, leave the next assistant an exact account of completed work, remaining work and source pointers.
-- Do not build, deploy, contact customers, modify a repository or run experiments without the relevant stage being commissioned. The README is drafted for a future repository; no repository has been created or edited by preparing these files.
-
-**Next action (updated 1 December 2026):** Confirm D17 and D18, then commission Stage 4 using the Stage 3 handover and §8.1. *(Baseline next action: run the Stage 1 prompt, review the deliverables and actual allowance, then decide whether to commission Stage 1B, Stage 2 or pause.)*

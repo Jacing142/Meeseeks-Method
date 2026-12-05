@@ -44,10 +44,23 @@ def save(path, value):
     Path(path).write_text(json.dumps(value, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+TOKENIZER_HELP = (
+    "The o200k_base tokenizer is unavailable. tiktoken downloads it once from "
+    "https://openaipublic.blob.core.windows.net/encodings/o200k_base.tiktoken (SHA-256 "
+    "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d) and caches it. Run "
+    "python -c \"import tiktoken; tiktoken.get_encoding('o200k_base')\" once with network access, or set "
+    "TIKTOKEN_CACHE_DIR to a directory containing that file saved as fb374d419588a4632f3f557e76b4b70aebbca790. "
+    "See docs/reproduce.md, section 'Tokenizer'."
+)
+
+
 @lru_cache(maxsize=1)
 def _encoding():
     import tiktoken
-    return tiktoken.get_encoding("o200k_base")
+    try:
+        return tiktoken.get_encoding("o200k_base")
+    except Exception as error:  # publication adaptation: actionable message only, no behavioural change
+        raise RuntimeError(TOKENIZER_HELP) from error
 
 
 def tokens(text):

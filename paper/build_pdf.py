@@ -6,6 +6,7 @@ Only the publication's Markdown features are accepted so unsupported markup cann
 silently disappear in the PDF. The source Markdown owns all titles and captions.
 """
 import argparse
+from urllib.parse import quote, unquote
 import json
 import os
 from email.utils import parsedate_to_datetime
@@ -99,6 +100,22 @@ def protect_chars(value):
 CITE_ID = re.compile(r"\b[BM]\d{2}\b")
 
 
+
+REPOSITORY = "https://github.com/Jacing142/Meeseeks-Method"
+LINK_REF = "main"
+
+
+def absolute(target):
+    """Turn a repository-relative Markdown link into a GitHub URL so the PDF works on its own."""
+    if re.match(r"^[a-z][a-z0-9+.-]*:", target, re.I) or target.startswith("#"):
+        return target
+    path, _, anchor = target.partition("#")
+    resolved = (PAPER / unquote(path)).resolve()
+    relative = resolved.relative_to(PAPER.parent).as_posix()
+    kind = "tree" if resolved.is_dir() else "blob"
+    url = f"{REPOSITORY}/{kind}/{LINK_REF}/{quote(relative)}"
+    return url + (f"#{anchor}" if anchor else "")
+
 def inline(nodes, link_cites=False):
     result = []
     tags = {"Strong": "b", "Emph": "i", "Superscript": "super", "Subscript": "sub", "Strikeout": "strike"}
@@ -119,7 +136,7 @@ def inline(nodes, link_cites=False):
         elif kind == "Code":
             result.append(f'<font name="Mono" size="8.5">{escape(value[1])}</font>')
         elif kind == "Link":
-            target = quoteattr(value[2][0])
+            target = quoteattr(absolute(value[2][0]))
             result.append(f'<a href={target} color="#215771">{inline(value[1])}</a>')
         elif kind == "Span":
             result.append(inline(value[1], link_cites))
@@ -188,7 +205,7 @@ def frame_text(canvas, doc):
         canvas.drawRightString(WIDTH-RIGHT, HEIGHT-31, "Research report")
         canvas.line(LEFT, HEIGHT-38, WIDTH-RIGHT, HEIGHT-38)
     canvas.line(LEFT, 39, WIDTH-RIGHT, 39)
-    canvas.drawString(LEFT, 25, "Jacing142")
+    canvas.drawString(LEFT, 25, getattr(doc, "author", "") or "")
     canvas.drawRightString(WIDTH-RIGHT, 25, str(doc.page))
     canvas.restoreState()
 
@@ -196,7 +213,7 @@ def frame_text(canvas, doc):
 def build(source, output):
     ast = subprocess.run(["pandoc", "--from=gfm", "--to=json", str(source)], check=True, capture_output=True)
     blocks = json.loads(ast.stdout)["blocks"]
-    story, section, paper_title = [], "author", ""
+    story, section, paper_title, paper_author = [], "author", "", ""
     for index, block in enumerate(blocks):
         kind, value = block["t"], block.get("c")
         if kind == "Header":
@@ -223,9 +240,13 @@ def build(source, output):
             markup = inline(value, link_cites=(section == "body"))
             para = Paragraph(markup, STYLES[section])
             if section == "author":
-                match = re.search(r"(\d{1,2} [A-Za-z]+ \d{4})$", para.getPlainText())
+                plain = para.getPlainText()
+                if not paper_author and value and value[0]["t"] == "Strong":
+                    paper_author = Paragraph(inline(value[0]["c"]), STYLES["author"]).getPlainText()
+                match = re.search(r"\b(?:(\d{1,2}) )?(January|February|March|April|May|June|July|August|"
+                                  r"September|October|November|December) (\d{4})(?!\d)", plain)
                 if match:
-                    issue_date = parsedate_to_datetime(match[1] + " 00:00:00 GMT")
+                    issue_date = parsedate_to_datetime(f"{match[1] or 1} {match[2][:3]} {match[3]} 00:00:00 GMT")
                     os.environ.setdefault("SOURCE_DATE_EPOCH", str(int(issue_date.timestamp())))
             if section == "ref":
                 ref = CITE_ID.match(para.getPlainText())
@@ -254,8 +275,8 @@ def build(source, output):
         else:
             raise ValueError(f"Unsupported Markdown block: {kind}")
     doc = PaperDocument(str(output), pagesize=A4, leftMargin=LEFT, rightMargin=RIGHT, topMargin=TOP,
-                        bottomMargin=BOTTOM, title=paper_title, author="Jacing142", creator="Meeseeks Method",
-                        subject="Two exploratory experiments with LLM agents", invariant=True)
+                        bottomMargin=BOTTOM, title=paper_title, author=paper_author, creator="Meeseeks Method",
+                        subject="Two exploratory experiments with LLM agents", invariant=True, lang="en-GB")
     body = Frame(LEFT, BOTTOM, TEXT_WIDTH, HEIGHT-TOP-BOTTOM,
                  leftPadding=0, rightPadding=0, bottomPadding=0, topPadding=0)
     doc.addPageTemplates(PageTemplate(id="paper", frames=[body], onPage=frame_text))
@@ -263,14 +284,21 @@ def build(source, output):
 
 
 def main():
+    global LINK_REF
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--font-dir", type=Path)
+    parser.add_argument("--font-dir", type=Path, help="Folder containing the Noto TTF files listed in FONTS")
+    parser.add_argument("--output", type=Path, default=PAPER / "report.pdf",
+                        help="Where to write the PDF. Default: paper/report.pdf (the released file)")
+    parser.add_argument("--link-ref", default=LINK_REF,
+                        help="Branch, tag or commit used for absolute repository links. Default: main")
     args = parser.parse_args()
+    LINK_REF = args.link_ref
     register_fonts(args.font_dir)
-    with TemporaryDirectory(dir=PAPER) as temp:
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=args.output.parent) as temp:
         out = Path(temp) / "report.pdf"
         build(PAPER / "report.md", out)
-        out.replace(PAPER / "report.pdf")
+        out.replace(args.output)
 
 
 if __name__ == "__main__":
