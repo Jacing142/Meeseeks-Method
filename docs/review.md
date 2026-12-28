@@ -32,6 +32,15 @@ A second set of ten AI-generated perspectives reviewed the first edition: genera
 
 Recommendations not taken up included a viva, a per-artefact authorship table, an author essay, renaming archive directories, editing integrity-locked Stage 4 files and any new experiment.
 
+## Post-publication review, 28 December 2026
+
+A further AI review, using Claude, checked the first edition before it was reissued. It was not a human expert review.
+
+- **Records and code.** Held-out scores were recounted from the raw database without the project's scripts and matched Table 5 of the paper. All offline checks, both test suites with the tokenizer, both dry runs and the 48-file replay gave the expected results.
+- **References.** All 38 original bibliography entries were checked against publisher pages, arXiv, PubMed or OpenAlex for title, authors, year and venue. No entry needed correction. This did not re-verify every sentence written about each source.
+- **Framing.** The [continual-learning addendum](continual-learning.md) was added as later interpretation, and four README statements were corrected ([list](corrections.md#6-superseded-statements-in-historical-reports-added-28-december-2026)).
+- **Privacy.** Files, database text, images, metadata and history were scanned and read. The reissued history contains publication material only ([edition history](../archive/README.md#edition-history)).
+
 ## Decisions at the final manuscript check
 
 The original H1 stop classification and the later scientific judgement answer different questions. The paper states that the clean-routing test excluded the proposed 20% saving in execution tokens, explains why that bound says little about effort in general, and why reapplying the decision rule across all primary endpoints leaves H1 inconclusive. The H2 result describes the fixed guides and evaluations. It does not extrapolate to a population of independent learning runs. [Original decisions](../experiments/meeseeks_run2/RESULTS.md) · [Recalculation](corrections.md)

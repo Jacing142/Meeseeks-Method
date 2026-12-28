@@ -27,6 +27,12 @@ The paper reports two live experiments. The earlier stages show how the question
 - **Superseded statement.** Stage 4's remark that repository access controls govern redistribution is superseded by the [licence notes](../licenses/README.md).
 - **Dry runs.** The two dry-run checklists are retained. Their generated fixture exports can be rebuilt with the documented offline commands. Historical "next step" notes inside them describe the stage at which they were written.
 
+## Edition history
+
+- **First edition, 4 to 5 December 2026.** The paper, records and documentation were published in an earlier copy of this repository.
+- **This edition, 28 December 2026.** The repository was reissued so that its public Git history contains publication material only. The new history begins with the final content of the first edition, unchanged. The earlier copy is kept privately. Its last commit was `eb5ed27`, with Git tree `735050e7415bd3ede7fa0a805897fe8362e80aa9`; the first commit here has the same tree, so its files are identical.
+- **Added in this edition.** The [continual-learning addendum](../docs/continual-learning.md), seven later references, a table of superseded statements, and corrections to the README and guides. Each is a separate commit after the first. The paper, protocols, results, data and code are unchanged.
+
 ## Omitted or edited material
 
 This publication is a reviewed snapshot of a separate private development repository. Administrative material that adds nothing to the method or evidence is omitted from this copy and preserved in the private history:

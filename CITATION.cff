@@ -11,8 +11,8 @@ license:
   - MIT
   - CC-BY-4.0
   - CC0-1.0
-date-released: 2026-12-04
-version: "1.0"
+date-released: 2026-12-28
+version: "1.1"
 abstract: "Two exploratory experiments with one hosted language model evaluated a termination-oriented prompt framing and the ability of successive agents to improve shared instructions. This archive includes the paper, protocols, synthetic tasks, saved records and offline analyses. The research was conducted with extensive use of AI and has not undergone external academic peer review."
 keywords:
   - language model agents
