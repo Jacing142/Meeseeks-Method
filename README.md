@@ -13,15 +13,17 @@ In *Rick and Morty*, a Mr. Meeseeks is created to complete one task and ceases t
 
 "Termination" here is a sentence in the agent's instructions plus the software closing the session. The experiments measured what agents did, not whether they "wanted" anything.
 
+The second question is a form of non-parametric learning from experience: the model's weights stay fixed, and what changes is a text that later single-task agents inherit. It sits within wider work on continual learning for AI agents, although this study did not measure whether earlier abilities were kept or forgotten. A [dated addendum](docs/continual-learning.md), written after the study, explains the connection.
+
 ## What was tested
 
-Both runs used one hosted model, GPT-6 Luna. In each run, the same model was set up in three configurations: a termination-goal agent, an ordinary-goal agent and an agent with long-term memory. The second run added a control with the Meeseeks name but an ordinary goal. Agents solved logic puzzles and routing puzzles, in which a parcel must pass through gates that change its state. The shared guide deliberately contained wrong rules, so that improvement could be measured against known errors. Final guides were scored on held-out tasks, a separate set of test tasks that no learning agent had seen.
+Both runs used one hosted model, GPT-6 Luna. In each run, the same model was set up in three configurations: a termination-goal agent, an ordinary-goal agent and an agent with long-term memory. The second run added two more: a control with the Meeseeks name but an ordinary goal, and an ordinary-goal agent whose suggestions could be tested without a second agent agreeing. Agents solved logic puzzles and routing puzzles, in which a parcel must pass through gates that change its state. The shared guide deliberately contained wrong rules, so that improvement could be measured against known errors. Final guides were scored on held-out tasks, a separate set of test tasks that no learning agent had seen.
 
 ## What happened
 
-**The termination goal gave no repeatable advantage.** On the routing tasks, every configuration solved all 36 solvable tasks. The pre-agreed efficiency test asked whether the termination agent used at least 20% fewer tokens, the units of text a model reads and writes. It did not. However, most of that token count was fixed instructions and most tasks took a single step, so little saving was possible. On logic puzzles, the termination agent solved more puzzles at the first attempt (47 of 60, against 42 and 36), but this was an exploratory signal that did not survive statistical adjustment, and the first run had shown the opposite. The result is inconclusive rather than a demonstrated absence of effect.
+**The termination goal gave no repeatable advantage.** On the routing tasks, every configuration solved all 36 solvable tasks. The pre-agreed efficiency test asked whether the termination agent used at least 20% fewer tokens, the units of text a model reads and writes. It did not. However, most of that token count was fixed instructions and most tasks took a single step, so little saving was possible. On logic puzzles, the termination agent solved more puzzles at the first attempt (47 of 60, against 42 and 36), but this was an exploratory signal that did not survive statistical adjustment. In the first run the termination agent had fewer first-attempt successes than the ordinary agent (34 against 37 of 48). The result is inconclusive rather than a demonstrated absence of effect.
 
-**Shared learning did not improve the guide's measured performance.** In the first run, agents published several correct fixes to the guide, but its 14-puzzle final test was too small to show whether they helped. In the second run, a hand-corrected guide solved 46 of 48 held-out tasks against 25 for the flawed original, so the planted errors mattered. No guide produced by agents or by an automated optimiser beat the original. The two systems that required two agents to agree never changed the guide. Their unchanged copies scored 23 of 48. That gap from 25 is consistent with chance: the model can answer the same question differently on different runs.
+**Few corrections reached the shared guide, and none produced a measurable gain.** In the first run, agents published several correct fixes to the guide, but its 14-puzzle final test was too small to show whether they helped. In the second run, a hand-corrected guide solved 46 of 48 held-out tasks against 25 for the flawed original, so the planted errors mattered. No guide produced by agents or by an automated optimiser beat the original in pooled score. The two systems that required two agents to agree never changed the guide. Their unchanged copies scored 23 of 48. That gap from 25 is consistent with chance: the model can answer the same question differently on different runs. The system that did not require agreement made two changes and scored 24. With so few changes, the study cannot show whether accumulated lessons would help if more of them got through.
 
 ## How useful corrections got lost
 
@@ -35,7 +37,7 @@ Several of these failures were anticipated before the main experiment; the recor
 
 ## Scope
 
-This is a small exploratory study: one model, synthetic tasks and two learning trajectories per configuration. It does not show that collective learning fails in general, or that termination-oriented agents are safer.
+This is a small exploratory study: one model, synthetic tasks and two learning trajectories per configuration. It does not show that collective learning fails in general, or that termination-oriented agents are safer. Learning by updating model weights, or by combining weights with external memory, was not tested.
 
 ## Where to go next
 
@@ -43,7 +45,7 @@ This is a small exploratory study: one model, synthetic tasks and two learning t
 |---|---|
 | Anyone | [Paper (PDF)](paper/report.pdf), Sections 1 and 8 · [Worked examples](docs/findings.md) |
 | AI engineers | [Engineering lessons](docs/findings.md#engineering-lessons) · [Experiments and code](experiments/README.md) |
-| Researchers | [Paper source](paper/report.md) · [Claim-to-evidence register](docs/evidence.md) · [Corrections register](docs/corrections.md) · [Related work](docs/related-work.md) |
+| Researchers | [Paper source](paper/report.md) · [Claim-to-evidence register](docs/evidence.md) · [Corrections register](docs/corrections.md) · [Related work](docs/related-work.md) · [Relation to continual learning](docs/continual-learning.md) |
 | Reproducers | [Reproduction guide](docs/reproduce.md) · [Research history and original records](archive/README.md) |
 
 ## Authorship and AI use

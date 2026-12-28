@@ -64,6 +64,19 @@ The semantic agreement judge compared pairs of proposals. A **different** mechan
 
 P made **22 and five instruction rewrites** across two trajectories. Its compact instructions retained all three planted transition errors and added procedures for handling contradictory feedback. The historical `p_memory.py` parsing path reports compact statements as absent. The gate-segmented reader recovers the disputed rules across all 27 rewrites, including the 81 combinations of rewrite and planted error. Treat the recorded compact wording, the corrected gate parsing and manual comparison as the evidence. This limitation differs from the original report-only parser fix in Run 2. Agents received no explicit promise that gate rules were stable across tasks. Retaining a default while following local contrary evidence was an epistemically reasonable alternative to rewriting that default. [Archived parser with limitation](../experiments/independent_analysis/scripts/run2/p_memory.py) · [Gate-aware rewrite analysis](../experiments/independent_analysis/scripts/run2/p_rewrites.py) · [Persistent rewrite counts](../experiments/independent_analysis/outputs/run2_p_rewrites.txt) · [Environment contract](../experiments/meeseeks_run2/prompts/route_contract.txt)
 
+## 6. Superseded statements in historical reports (added 28 December 2026)
+
+The reports below are original records and keep their wording. This table lists statements that a reader could take as current but that later analysis narrowed or replaced.
+
+| Historical report | Statement | Current reading |
+|---|---|---|
+| [Run 2 findings](../experiments/meeseeks_run2/FINDINGS.md), item 1 | The “stop existing” objective “changed nothing observable” | True of this easy, clean-guide task and its measures. The broader hypothesis is inconclusive (section 1) |
+| [Run 2 findings](../experiments/meeseeks_run2/FINDINGS.md), item 5 | “Publication, not agreement, was the bottleneck” | Selection was also a loss point: a correct repair with two supporters was never tested. The records do not rank the causes (section 4) |
+| [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 4 | Lists where learning broke down “in order of importance” | The losses can be located but not ranked. The [paper](../paper/report.md), section 7, says so |
+| [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 3 | “Agreement filtered out harmful edits” | Not shown. Agreement gathered around one visible defect, and the two corroborated harmful edits formed one cluster ([EV24](evidence.md#ev24)) |
+
+**README wording.** The first edition of the README was revised on the same date. It said the first run “had shown the opposite” of the logic-puzzle result; that applied only to the termination agent against the ordinary agent (34 against 37 of 48 first attempts), because the first run had no name-only control. It said no guide “beat the original”; that holds for pooled scores. It said shared learning “did not improve the guide's measured performance” without stressing that two of the three shared-learning arms never changed their guide, so their scores show repeat-run variation and not the effect of learning. It also omitted the arm that needed only one supporter. No result changed.
+
 ## Offline verification
 
 From the repository root, run the following commands with Python 3.12 or 3.13, the versions used in verification. The first three use only the standard library. The figure command also needs Matplotlib 3.10.8 and writes to the directory given, so choose a new one. The scripts read the SQLite store with `mode=ro&immutable=1` and use the archived task definitions and labels. They never invoke the experimental runner.
