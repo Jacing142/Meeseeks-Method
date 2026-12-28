@@ -113,7 +113,7 @@ The original 38 entries (B and M) share permanent IDs with the [BibTeX bibliogra
 
 ## Continual learning for agents (added 28 December 2026)
 
-This section was written after the study to place it in its wider field. None of these sources influenced Runs 1 or 2. L04 and L05 had been reviewed in [Stage 1](../archive/Stage%201/03_EVIDENCE_REGISTER.md) (as S012 and S013) but were left out of the first edition of this page. The [addendum](continual-learning.md) explains the relationship.
+This section was written after the study to place it in its wider field. None is recorded as an influence on the Run 1 or Run 2 protocols. L04 and L05 had been reviewed in [Stage 1](../archive/Stage%201/03_EVIDENCE_REGISTER.md) (as S012 and S013) but were left out of the first edition of this page. The [addendum](continual-learning.md) explains the relationship.
 
 **L01 · Chen et al. (2026)**. [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858). *arXiv preprint*. Tests three methods that keep model weights frozen and learn by changing prompts, memory or skills, on task streams that shift in topic, workflow or domain. Performance usually improved overall, but methods that adapted more retained less, and edits to one shared prompt interfered with other tasks. Each system was a single agent. Meeseeks also used one shared text, but its tasks did not shift and it did not measure retention.
 

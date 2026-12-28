@@ -7,13 +7,10 @@ authors:
 type: dataset
 repository-code: "https://github.com/Jacing142/Meeseeks-Method"
 url: "https://github.com/Jacing142/Meeseeks-Method"
-license:
-  - MIT
-  - CC-BY-4.0
-  - CC0-1.0
+license-url: "https://github.com/Jacing142/Meeseeks-Method/blob/main/licenses/README.md"
 date-released: 2026-12-28
 version: "1.1"
-abstract: "Two exploratory experiments with one hosted language model evaluated a termination-oriented prompt framing and the ability of successive agents to improve shared instructions. This archive includes the paper, protocols, synthetic tasks, saved records and offline analyses. The research was conducted with extensive use of AI and has not undergone external academic peer review."
+abstract: "Two exploratory experiments with one hosted language model evaluated a termination-oriented prompt framing and the ability of successive agents to improve shared instructions. Code is MIT-licensed, text and figures are CC BY 4.0 and synthetic task banks are CC0; see licenses/README.md. This archive includes the paper, protocols, synthetic tasks, saved records and offline analyses. The research was conducted with extensive use of AI and has not undergone external academic peer review."
 keywords:
   - language model agents
   - instruction learning

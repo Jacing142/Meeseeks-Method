@@ -66,16 +66,18 @@ P made **22 and five instruction rewrites** across two trajectories. Its compact
 
 ## 6. Superseded statements in historical reports (added 28 December 2026)
 
-The reports below are original records and keep their wording. This table lists statements that a reader could take as current but that later analysis narrowed or replaced.
+The reports below are original records and keep their wording. This table lists the statements most likely to mislead a reader who opens those reports directly. It is not exhaustive; sections 1 to 5 govern.
 
 | Historical report | Statement | Current reading |
 |---|---|---|
-| [Run 2 findings](../experiments/meeseeks_run2/FINDINGS.md), item 1 | The “stop existing” objective “changed nothing observable” | True of this easy, clean-guide task and its measures. The broader hypothesis is inconclusive (section 1) |
+| [Run 2 findings](../experiments/meeseeks_run2/FINDINGS.md), item 1 | The “stop existing” objective “changed nothing observable in the interactive routing task” | The scope stated there is right, but it should not be read as evidence about the wider hypothesis, which is inconclusive (section 1) |
 | [Run 2 findings](../experiments/meeseeks_run2/FINDINGS.md), item 5 | “Publication, not agreement, was the bottleneck” | Selection was also a loss point: a correct repair with two supporters was never tested. The records do not rank the causes (section 4) |
 | [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 4 | Lists where learning broke down “in order of importance” | The losses can be located but not ranked. The [paper](../paper/report.md), section 7, says so |
-| [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 3 | “Agreement filtered out harmful edits” | Not shown. Agreement gathered around one visible defect, and the two corroborated harmful edits formed one cluster ([EV24](evidence.md#ev24)) |
+| [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 3 | “Agreement filtered out harmful edits by selecting the common, reading-detectable change (R1)” | The second half stands: agreement gathered around one visible defect. That it filtered harmful edits is not shown ([EV24](evidence.md#ev24)) |
+| [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 7 | “H1 ‘insufficient evidence’ survives, but only through efficiency” | It does not. The frozen rule needs every primary endpoint, so efficiency alone cannot satisfy it (section 1) |
+| [Cross-run analysis](../experiments/independent_analysis/CROSS_RUN_ANALYSIS.md), section 8 | “E3 seen in 4 of 24 affected tasks” | One of the 24 targeted executions saw it. The other three sightings were on a different task (section 4) |
 
-**README wording.** The first edition of the README was revised on the same date. It said the first run “had shown the opposite” of the logic-puzzle result; that applied only to the termination agent against the ordinary agent (34 against 37 of 48 first attempts), because the first run had no name-only control. It said no guide “beat the original”; that holds for pooled scores. It said shared learning “did not improve the guide's measured performance” without stressing that two of the three shared-learning arms never changed their guide, so their scores show repeat-run variation and not the effect of learning. It also omitted the arm that needed only one supporter. No result changed.
+**README wording.** The first edition of the README was revised on the same date. It said the first run “had shown the opposite” of the logic-puzzle result; that applied only to the termination agent against the ordinary agent (34 against 37 of 48 first attempts), because the first run had no name-only control. It said no guide “beat the original”; that holds for pooled scores. It said shared learning “did not improve the guide's measured performance” without stressing that two of the three shared-learning arms never changed their guide, so their scores show repeat-run variation and not the effect of learning. It omitted the arm that needed only one supporter. It said “every configuration” solved the clean-guide routing tasks, when three were tested there. It described the first-attempt puzzle comparison as failing statistical adjustment; that comparison was exploratory and unadjusted, and the adjusted tests concerned efficiency. No result changed.
 
 ## Offline verification
 
