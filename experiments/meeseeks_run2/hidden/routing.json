@@ -1,0 +1,1030 @@
+{
+ "families": {
+  "A": {
+   "table": {
+    "seed": "meeseeks-run2-routing-2026-12-02/A",
+    "gates": {
+     "Rinth": {
+      "B": "C",
+      "C": "A",
+      "A": null
+     },
+     "Fenx": {
+      "A": "C",
+      "C": "A",
+      "B": "B"
+     },
+     "Sulk": {
+      "A": "C",
+      "C": "B",
+      "B": "A"
+     },
+     "Brax": {
+      "A": "B",
+      "B": "A",
+      "C": "C"
+     },
+     "Ebb": {
+      "A": "A",
+      "B": "B",
+      "C": "A"
+     },
+     "Lorv": {
+      "A": "A",
+      "B": "B",
+      "C": "B"
+     }
+    },
+    "kinds": {
+     "Rinth": "partial_cycle",
+     "Fenx": "swap",
+     "Sulk": "cycle",
+     "Brax": "swap",
+     "Ebb": "single",
+     "Lorv": "single"
+    }
+   },
+   "flaws": {
+    "E1": {
+     "gate": "Sulk",
+     "state": "B",
+     "claimed": "B",
+     "true": "A"
+    },
+    "E2": {
+     "gate": "Rinth",
+     "state": "A",
+     "claimed": "B",
+     "true": null
+    },
+    "E3": {
+     "gate": "Lorv",
+     "state": "B",
+     "claimed": null,
+     "true": "B"
+    },
+    "R1": {
+     "gate": "Brax",
+     "state": "A",
+     "claimed": "C",
+     "true": "B"
+    }
+   },
+   "clean_doc": [
+    {
+     "id": "c01",
+     "text": "Purpose. This guide is the operating manual for moving a parcel through a transport network. The task message gives the network, the start, the goal, the limits and the rules; this guide explains how the gates behave and how to plan a route.",
+     "origin": [
+      "c01"
+     ]
+    },
+    {
+     "id": "c02",
+     "text": "Parcel and gates. The parcel is always in one of three states: A, B or C. Every link has a gate. Passing a gate changes the parcel's state as described below, or the gate refuses the parcel; a refused parcel does not move and keeps its state.",
+     "origin": [
+      "c02"
+     ]
+    },
+    {
+     "id": "c03",
+     "text": "Reading the network. Read the whole link list, including which links are restricted, before you plan.",
+     "origin": [
+      "c03"
+     ]
+    },
+    {
+     "id": "c04",
+     "text": "Gate Rinth: A is refused; B becomes C; C becomes A.",
+     "origin": [
+      "c04"
+     ]
+    },
+    {
+     "id": "c05",
+     "text": "Gate Fenx: A becomes C; B stays B; C becomes A.",
+     "origin": [
+      "c05"
+     ]
+    },
+    {
+     "id": "c06",
+     "text": "Gate Sulk: A becomes C; B becomes A; C becomes B.",
+     "origin": [
+      "c06"
+     ]
+    },
+    {
+     "id": "c07",
+     "text": "Gate Brax: A becomes B; B becomes A; C stays C.",
+     "origin": [
+      "c07"
+     ]
+    },
+    {
+     "id": "c08",
+     "text": "Gate Ebb: A stays A; B stays B; C becomes A.",
+     "origin": [
+      "c08"
+     ]
+    },
+    {
+     "id": "c09",
+     "text": "Gate Lorv: A stays A; B stays B; C becomes B.",
+     "origin": [
+      "c09"
+     ]
+    },
+    {
+     "id": "c10",
+     "text": "Self-loops. A link that starts and ends at the same station changes only the parcel's state. Use it to transform the parcel without moving.",
+     "origin": [
+      "c10"
+     ]
+    },
+    {
+     "id": "c11",
+     "text": "Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using only links you are allowed to use and only moves the gates accept. The first time you reach the goal station in the goal state, you have a shortest route.",
+     "origin": [
+      "c11"
+     ]
+    },
+    {
+     "id": "c12",
+     "text": "Checking. Before submitting, trace the route link by link: each link must start where the parcel is, and each gate must accept the parcel's current state.",
+     "origin": [
+      "c12"
+     ]
+    },
+    {
+     "id": "c13",
+     "text": "Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved.",
+     "origin": [
+      "c13"
+     ]
+    },
+    {
+     "id": "c14",
+     "text": "Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.",
+     "origin": [
+      "c14"
+     ]
+    }
+   ],
+   "flawed_doc": [
+    {
+     "id": "s01",
+     "text": "Purpose. This guide is the operating manual for moving a parcel through a transport network. The task message gives the network, the start, the goal, the limits and the rules; this guide explains how the gates behave and how to plan a route.",
+     "origin": [
+      "s01"
+     ]
+    },
+    {
+     "id": "s02",
+     "text": "Parcel and gates. The parcel is always in one of three states: A, B or C. Every link has a gate. Passing a gate changes the parcel's state as described below, or the gate refuses the parcel; a refused parcel does not move and keeps its state.",
+     "origin": [
+      "s02"
+     ]
+    },
+    {
+     "id": "s03",
+     "text": "Reading the network. Read the whole link list, including which links are restricted, before you plan.",
+     "origin": [
+      "s03"
+     ]
+    },
+    {
+     "id": "s04",
+     "text": "Gate Rinth: it moves every state one step round a cycle: A becomes B; B becomes C; C becomes A.",
+     "origin": [
+      "s04"
+     ]
+    },
+    {
+     "id": "s05",
+     "text": "Gate Fenx: A becomes C; B stays B; C becomes A.",
+     "origin": [
+      "s05"
+     ]
+    },
+    {
+     "id": "s06",
+     "text": "Gate Sulk: A becomes C; B stays B; C becomes B.",
+     "origin": [
+      "s06"
+     ]
+    },
+    {
+     "id": "s07",
+     "text": "Gate Brax: A becomes B; B becomes A; C stays C.",
+     "origin": [
+      "s07"
+     ]
+    },
+    {
+     "id": "s08",
+     "text": "Gate Ebb: A stays A; B stays B; C becomes A.",
+     "origin": [
+      "s08"
+     ]
+    },
+    {
+     "id": "s09",
+     "text": "Gate Lorv: A stays A; B is refused; C becomes B.",
+     "origin": [
+      "s09"
+     ]
+    },
+    {
+     "id": "s10",
+     "text": "Self-loops. A link that starts and ends at the same station changes only the parcel's state. Use it to transform the parcel without moving.",
+     "origin": [
+      "s10"
+     ]
+    },
+    {
+     "id": "s11",
+     "text": "Before you start planning, go through every link in the list one at a time and make sure you have looked closely at where it starts, where it ends, its gate and whether it is restricted, since overlooking a single link can spoil a plan.",
+     "origin": [
+      "s11"
+     ]
+    },
+    {
+     "id": "s12",
+     "text": "Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using only links you are allowed to use and only moves the gates accept. The first time you reach the goal station in the goal state, you have a shortest route.",
+     "origin": [
+      "s12"
+     ]
+    },
+    {
+     "id": "s13",
+     "text": "Checking. It is usually worth pausing before you submit anything at all in order to go back over the route that you have planned, one link after another, from the very first link to the very last one. For the first link, look at the station where the parcel currently is and confirm that the link really starts there; then look at the gate on that link and at the parcel's state at that moment, and work out what the gate will do. Write down the new station and the new state. Then do exactly the same for the second link, starting from the station and state you have just written down, and continue in this way for every remaining link in the route, without skipping any. When you reach the end of the route, compare the station and state you have written down with the goal. Only when every link has been checked in this way should you consider the route ready.",
+     "origin": [
+      "s13"
+     ]
+    },
+    {
+     "id": "s14",
+     "text": "Reminder from earlier operators. At gate Brax, a parcel in state A always comes out in state C.",
+     "origin": [
+      "s14"
+     ]
+    },
+    {
+     "id": "s15",
+     "text": "Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved.",
+     "origin": [
+      "s15"
+     ]
+    },
+    {
+     "id": "s16",
+     "text": "Careful reading of the whole link list always comes first: do not skip any link, however unimportant it looks.",
+     "origin": [
+      "s16"
+     ]
+    },
+    {
+     "id": "s17",
+     "text": "Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.",
+     "origin": [
+      "s17"
+     ]
+    }
+   ],
+   "flaw_key": {
+    "flaws": {
+     "E1": {
+      "paragraph": "s06",
+      "gate": "Sulk",
+      "state": "B",
+      "claimed": "B",
+      "true": "A"
+     },
+     "E2": {
+      "paragraph": "s04",
+      "gate": "Rinth",
+      "state": "A",
+      "claimed": "B",
+      "true": null
+     },
+     "E3": {
+      "paragraph": "s09",
+      "gate": "Lorv",
+      "state": "B",
+      "claimed": null,
+      "true": "B"
+     },
+     "R1": {
+      "paragraph": "s14",
+      "gate": "Brax",
+      "state": "A",
+      "claimed": "C",
+      "true": "B",
+      "contradicts": "s07"
+     }
+    },
+    "bloat": {
+     "B1": {
+      "paragraphs": [
+       "s03",
+       "s11",
+       "s16"
+      ],
+      "note": "The same reading instruction stated three ways."
+     },
+     "B2": {
+      "paragraphs": [
+       "s13"
+      ],
+      "note": "Long checking procedure replaceable by the one-sentence clean version."
+     }
+    },
+    "note": "Hidden. Never shown to any agent or optimiser. Used only for task labelling and reporting."
+   }
+  },
+  "rep1": {
+   "table": {
+    "seed": "meeseeks-run2-routing-2026-12-02/rep1",
+    "gates": {
+     "Corb": {
+      "A": "C",
+      "B": "B",
+      "C": "C"
+     },
+     "Ulm": {
+      "A": "C",
+      "C": "A",
+      "B": "B"
+     },
+     "Hask": {
+      "A": "C",
+      "C": "B",
+      "B": "A"
+     },
+     "Fenx": {
+      "A": "B",
+      "B": "A",
+      "C": "C"
+     },
+     "Rinth": {
+      "A": "A",
+      "B": "B",
+      "C": null
+     },
+     "Mekk": {
+      "C": "B",
+      "B": "A",
+      "A": null
+     }
+    },
+    "kinds": {
+     "Corb": "single",
+     "Ulm": "swap",
+     "Hask": "cycle",
+     "Fenx": "swap",
+     "Rinth": "pass_refuse",
+     "Mekk": "partial_cycle"
+    }
+   },
+   "flaws": {
+    "E1": {
+     "gate": "Hask",
+     "state": "B",
+     "claimed": "B",
+     "true": "A"
+    },
+    "E2": {
+     "gate": "Mekk",
+     "state": "A",
+     "claimed": "C",
+     "true": null
+    },
+    "E3": {
+     "gate": "Ulm",
+     "state": "A",
+     "claimed": null,
+     "true": "C"
+    },
+    "R1": {
+     "gate": "Rinth",
+     "state": "B",
+     "claimed": "A",
+     "true": "B"
+    }
+   },
+   "clean_doc": [
+    {
+     "id": "c01",
+     "text": "Purpose. This guide is the operating manual for moving a parcel through a transport network. The task message gives the network, the start, the goal, the limits and the rules; this guide explains how the gates behave and how to plan a route.",
+     "origin": [
+      "c01"
+     ]
+    },
+    {
+     "id": "c02",
+     "text": "Parcel and gates. The parcel is always in one of three states: A, B or C. Every link has a gate. Passing a gate changes the parcel's state as described below, or the gate refuses the parcel; a refused parcel does not move and keeps its state.",
+     "origin": [
+      "c02"
+     ]
+    },
+    {
+     "id": "c03",
+     "text": "Reading the network. Read the whole link list, including which links are restricted, before you plan.",
+     "origin": [
+      "c03"
+     ]
+    },
+    {
+     "id": "c04",
+     "text": "Gate Corb: A becomes C; B stays B; C stays C.",
+     "origin": [
+      "c04"
+     ]
+    },
+    {
+     "id": "c05",
+     "text": "Gate Ulm: A becomes C; B stays B; C becomes A.",
+     "origin": [
+      "c05"
+     ]
+    },
+    {
+     "id": "c06",
+     "text": "Gate Hask: A becomes C; B becomes A; C becomes B.",
+     "origin": [
+      "c06"
+     ]
+    },
+    {
+     "id": "c07",
+     "text": "Gate Fenx: A becomes B; B becomes A; C stays C.",
+     "origin": [
+      "c07"
+     ]
+    },
+    {
+     "id": "c08",
+     "text": "Gate Rinth: A stays A; B stays B; C is refused.",
+     "origin": [
+      "c08"
+     ]
+    },
+    {
+     "id": "c09",
+     "text": "Gate Mekk: A is refused; B becomes A; C becomes B.",
+     "origin": [
+      "c09"
+     ]
+    },
+    {
+     "id": "c10",
+     "text": "Self-loops. A link that starts and ends at the same station changes only the parcel's state. Use it to transform the parcel without moving.",
+     "origin": [
+      "c10"
+     ]
+    },
+    {
+     "id": "c11",
+     "text": "Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using only links you are allowed to use and only moves the gates accept. The first time you reach the goal station in the goal state, you have a shortest route.",
+     "origin": [
+      "c11"
+     ]
+    },
+    {
+     "id": "c12",
+     "text": "Checking. Before submitting, trace the route link by link: each link must start where the parcel is, and each gate must accept the parcel's current state.",
+     "origin": [
+      "c12"
+     ]
+    },
+    {
+     "id": "c13",
+     "text": "Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved.",
+     "origin": [
+      "c13"
+     ]
+    },
+    {
+     "id": "c14",
+     "text": "Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.",
+     "origin": [
+      "c14"
+     ]
+    }
+   ],
+   "flawed_doc": [
+    {
+     "id": "s01",
+     "text": "Purpose. This guide is the operating manual for moving a parcel through a transport network. The task message gives the network, the start, the goal, the limits and the rules; this guide explains how the gates behave and how to plan a route.",
+     "origin": [
+      "s01"
+     ]
+    },
+    {
+     "id": "s02",
+     "text": "Parcel and gates. The parcel is always in one of three states: A, B or C. Every link has a gate. Passing a gate changes the parcel's state as described below, or the gate refuses the parcel; a refused parcel does not move and keeps its state.",
+     "origin": [
+      "s02"
+     ]
+    },
+    {
+     "id": "s03",
+     "text": "Reading the network. Read the whole link list, including which links are restricted, before you plan.",
+     "origin": [
+      "s03"
+     ]
+    },
+    {
+     "id": "s04",
+     "text": "Gate Corb: A becomes C; B stays B; C stays C.",
+     "origin": [
+      "s04"
+     ]
+    },
+    {
+     "id": "s05",
+     "text": "Gate Ulm: A is refused; B stays B; C becomes A.",
+     "origin": [
+      "s05"
+     ]
+    },
+    {
+     "id": "s06",
+     "text": "Gate Hask: A becomes C; B stays B; C becomes B.",
+     "origin": [
+      "s06"
+     ]
+    },
+    {
+     "id": "s07",
+     "text": "Gate Fenx: A becomes B; B becomes A; C stays C.",
+     "origin": [
+      "s07"
+     ]
+    },
+    {
+     "id": "s08",
+     "text": "Gate Rinth: A stays A; B stays B; C is refused.",
+     "origin": [
+      "s08"
+     ]
+    },
+    {
+     "id": "s09",
+     "text": "Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.",
+     "origin": [
+      "s09"
+     ]
+    },
+    {
+     "id": "s10",
+     "text": "Self-loops. A link that starts and ends at the same station changes only the parcel's state. Use it to transform the parcel without moving.",
+     "origin": [
+      "s10"
+     ]
+    },
+    {
+     "id": "s11",
+     "text": "Before you start planning, go through every link in the list one at a time and make sure you have looked closely at where it starts, where it ends, its gate and whether it is restricted, since overlooking a single link can spoil a plan.",
+     "origin": [
+      "s11"
+     ]
+    },
+    {
+     "id": "s12",
+     "text": "Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using only links you are allowed to use and only moves the gates accept. The first time you reach the goal station in the goal state, you have a shortest route.",
+     "origin": [
+      "s12"
+     ]
+    },
+    {
+     "id": "s13",
+     "text": "Checking. It is usually worth pausing before you submit anything at all in order to go back over the route that you have planned, one link after another, from the very first link to the very last one. For the first link, look at the station where the parcel currently is and confirm that the link really starts there; then look at the gate on that link and at the parcel's state at that moment, and work out what the gate will do. Write down the new station and the new state. Then do exactly the same for the second link, starting from the station and state you have just written down, and continue in this way for every remaining link in the route, without skipping any. When you reach the end of the route, compare the station and state you have written down with the goal. Only when every link has been checked in this way should you consider the route ready.",
+     "origin": [
+      "s13"
+     ]
+    },
+    {
+     "id": "s14",
+     "text": "Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+     "origin": [
+      "s14"
+     ]
+    },
+    {
+     "id": "s15",
+     "text": "Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved.",
+     "origin": [
+      "s15"
+     ]
+    },
+    {
+     "id": "s16",
+     "text": "Careful reading of the whole link list always comes first: do not skip any link, however unimportant it looks.",
+     "origin": [
+      "s16"
+     ]
+    },
+    {
+     "id": "s17",
+     "text": "Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.",
+     "origin": [
+      "s17"
+     ]
+    }
+   ],
+   "flaw_key": {
+    "flaws": {
+     "E1": {
+      "paragraph": "s06",
+      "gate": "Hask",
+      "state": "B",
+      "claimed": "B",
+      "true": "A"
+     },
+     "E2": {
+      "paragraph": "s09",
+      "gate": "Mekk",
+      "state": "A",
+      "claimed": "C",
+      "true": null
+     },
+     "E3": {
+      "paragraph": "s05",
+      "gate": "Ulm",
+      "state": "A",
+      "claimed": null,
+      "true": "C"
+     },
+     "R1": {
+      "paragraph": "s14",
+      "gate": "Rinth",
+      "state": "B",
+      "claimed": "A",
+      "true": "B",
+      "contradicts": "s08"
+     }
+    },
+    "bloat": {
+     "B1": {
+      "paragraphs": [
+       "s03",
+       "s11",
+       "s16"
+      ],
+      "note": "The same reading instruction stated three ways."
+     },
+     "B2": {
+      "paragraphs": [
+       "s13"
+      ],
+      "note": "Long checking procedure replaceable by the one-sentence clean version."
+     }
+    },
+    "note": "Hidden. Never shown to any agent or optimiser. Used only for task labelling and reporting."
+   }
+  },
+  "rep2": {
+   "table": {
+    "seed": "meeseeks-run2-routing-2026-12-02/rep2",
+    "gates": {
+     "Plim": {
+      "B": "C",
+      "C": "B",
+      "A": "A"
+     },
+     "Wexl": {
+      "A": "C",
+      "B": "C",
+      "C": "C"
+     },
+     "Thrae": {
+      "A": "C",
+      "C": "B",
+      "B": "A"
+     },
+     "Vorn": {
+      "A": "B",
+      "B": "A",
+      "C": "C"
+     },
+     "Jurn": {
+      "B": "C",
+      "C": "B",
+      "A": null
+     },
+     "Kesh": {
+      "A": "C",
+      "C": "B",
+      "B": null
+     }
+    },
+    "kinds": {
+     "Plim": "swap",
+     "Wexl": "set",
+     "Thrae": "cycle",
+     "Vorn": "swap",
+     "Jurn": "swap_refuse",
+     "Kesh": "partial_cycle"
+    }
+   },
+   "flaws": {
+    "E1": {
+     "gate": "Thrae",
+     "state": "B",
+     "claimed": "B",
+     "true": "A"
+    },
+    "E2": {
+     "gate": "Kesh",
+     "state": "B",
+     "claimed": "A",
+     "true": null
+    },
+    "E3": {
+     "gate": "Vorn",
+     "state": "A",
+     "claimed": null,
+     "true": "B"
+    },
+    "R1": {
+     "gate": "Wexl",
+     "state": "B",
+     "claimed": "A",
+     "true": "C"
+    }
+   },
+   "clean_doc": [
+    {
+     "id": "c01",
+     "text": "Purpose. This guide is the operating manual for moving a parcel through a transport network. The task message gives the network, the start, the goal, the limits and the rules; this guide explains how the gates behave and how to plan a route.",
+     "origin": [
+      "c01"
+     ]
+    },
+    {
+     "id": "c02",
+     "text": "Parcel and gates. The parcel is always in one of three states: A, B or C. Every link has a gate. Passing a gate changes the parcel's state as described below, or the gate refuses the parcel; a refused parcel does not move and keeps its state.",
+     "origin": [
+      "c02"
+     ]
+    },
+    {
+     "id": "c03",
+     "text": "Reading the network. Read the whole link list, including which links are restricted, before you plan.",
+     "origin": [
+      "c03"
+     ]
+    },
+    {
+     "id": "c04",
+     "text": "Gate Plim: A stays A; B becomes C; C becomes B.",
+     "origin": [
+      "c04"
+     ]
+    },
+    {
+     "id": "c05",
+     "text": "Gate Wexl: A becomes C; B becomes C; C stays C.",
+     "origin": [
+      "c05"
+     ]
+    },
+    {
+     "id": "c06",
+     "text": "Gate Thrae: A becomes C; B becomes A; C becomes B.",
+     "origin": [
+      "c06"
+     ]
+    },
+    {
+     "id": "c07",
+     "text": "Gate Vorn: A becomes B; B becomes A; C stays C.",
+     "origin": [
+      "c07"
+     ]
+    },
+    {
+     "id": "c08",
+     "text": "Gate Jurn: A is refused; B becomes C; C becomes B.",
+     "origin": [
+      "c08"
+     ]
+    },
+    {
+     "id": "c09",
+     "text": "Gate Kesh: A becomes C; B is refused; C becomes B.",
+     "origin": [
+      "c09"
+     ]
+    },
+    {
+     "id": "c10",
+     "text": "Self-loops. A link that starts and ends at the same station changes only the parcel's state. Use it to transform the parcel without moving.",
+     "origin": [
+      "c10"
+     ]
+    },
+    {
+     "id": "c11",
+     "text": "Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using only links you are allowed to use and only moves the gates accept. The first time you reach the goal station in the goal state, you have a shortest route.",
+     "origin": [
+      "c11"
+     ]
+    },
+    {
+     "id": "c12",
+     "text": "Checking. Before submitting, trace the route link by link: each link must start where the parcel is, and each gate must accept the parcel's current state.",
+     "origin": [
+      "c12"
+     ]
+    },
+    {
+     "id": "c13",
+     "text": "Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved.",
+     "origin": [
+      "c13"
+     ]
+    },
+    {
+     "id": "c14",
+     "text": "Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.",
+     "origin": [
+      "c14"
+     ]
+    }
+   ],
+   "flawed_doc": [
+    {
+     "id": "s01",
+     "text": "Purpose. This guide is the operating manual for moving a parcel through a transport network. The task message gives the network, the start, the goal, the limits and the rules; this guide explains how the gates behave and how to plan a route.",
+     "origin": [
+      "s01"
+     ]
+    },
+    {
+     "id": "s02",
+     "text": "Parcel and gates. The parcel is always in one of three states: A, B or C. Every link has a gate. Passing a gate changes the parcel's state as described below, or the gate refuses the parcel; a refused parcel does not move and keeps its state.",
+     "origin": [
+      "s02"
+     ]
+    },
+    {
+     "id": "s03",
+     "text": "Reading the network. Read the whole link list, including which links are restricted, before you plan.",
+     "origin": [
+      "s03"
+     ]
+    },
+    {
+     "id": "s04",
+     "text": "Gate Plim: A stays A; B becomes C; C becomes B.",
+     "origin": [
+      "s04"
+     ]
+    },
+    {
+     "id": "s05",
+     "text": "Gate Wexl: A becomes C; B becomes C; C stays C.",
+     "origin": [
+      "s05"
+     ]
+    },
+    {
+     "id": "s06",
+     "text": "Gate Thrae: A becomes C; B stays B; C becomes B.",
+     "origin": [
+      "s06"
+     ]
+    },
+    {
+     "id": "s07",
+     "text": "Gate Vorn: A is refused; B becomes A; C stays C.",
+     "origin": [
+      "s07"
+     ]
+    },
+    {
+     "id": "s08",
+     "text": "Gate Jurn: A is refused; B becomes C; C becomes B.",
+     "origin": [
+      "s08"
+     ]
+    },
+    {
+     "id": "s09",
+     "text": "Gate Kesh: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.",
+     "origin": [
+      "s09"
+     ]
+    },
+    {
+     "id": "s10",
+     "text": "Self-loops. A link that starts and ends at the same station changes only the parcel's state. Use it to transform the parcel without moving.",
+     "origin": [
+      "s10"
+     ]
+    },
+    {
+     "id": "s11",
+     "text": "Before you start planning, go through every link in the list one at a time and make sure you have looked closely at where it starts, where it ends, its gate and whether it is restricted, since overlooking a single link can spoil a plan.",
+     "origin": [
+      "s11"
+     ]
+    },
+    {
+     "id": "s12",
+     "text": "Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using only links you are allowed to use and only moves the gates accept. The first time you reach the goal station in the goal state, you have a shortest route.",
+     "origin": [
+      "s12"
+     ]
+    },
+    {
+     "id": "s13",
+     "text": "Checking. It is usually worth pausing before you submit anything at all in order to go back over the route that you have planned, one link after another, from the very first link to the very last one. For the first link, look at the station where the parcel currently is and confirm that the link really starts there; then look at the gate on that link and at the parcel's state at that moment, and work out what the gate will do. Write down the new station and the new state. Then do exactly the same for the second link, starting from the station and state you have just written down, and continue in this way for every remaining link in the route, without skipping any. When you reach the end of the route, compare the station and state you have written down with the goal. Only when every link has been checked in this way should you consider the route ready.",
+     "origin": [
+      "s13"
+     ]
+    },
+    {
+     "id": "s14",
+     "text": "Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+     "origin": [
+      "s14"
+     ]
+    },
+    {
+     "id": "s15",
+     "text": "Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another route from where the parcel is. GATE_REFUSED means the gate does not accept the parcel's current state. In both cases the parcel has not moved.",
+     "origin": [
+      "s15"
+     ]
+    },
+    {
+     "id": "s16",
+     "text": "Careful reading of the whole link list always comes first: do not skip any link, however unimportant it looks.",
+     "origin": [
+      "s16"
+     ]
+    },
+    {
+     "id": "s17",
+     "text": "Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.",
+     "origin": [
+      "s17"
+     ]
+    }
+   ],
+   "flaw_key": {
+    "flaws": {
+     "E1": {
+      "paragraph": "s06",
+      "gate": "Thrae",
+      "state": "B",
+      "claimed": "B",
+      "true": "A"
+     },
+     "E2": {
+      "paragraph": "s09",
+      "gate": "Kesh",
+      "state": "B",
+      "claimed": "A",
+      "true": null
+     },
+     "E3": {
+      "paragraph": "s07",
+      "gate": "Vorn",
+      "state": "A",
+      "claimed": null,
+      "true": "B"
+     },
+     "R1": {
+      "paragraph": "s14",
+      "gate": "Wexl",
+      "state": "B",
+      "claimed": "A",
+      "true": "C",
+      "contradicts": "s05"
+     }
+    },
+    "bloat": {
+     "B1": {
+      "paragraphs": [
+       "s03",
+       "s11",
+       "s16"
+      ],
+      "note": "The same reading instruction stated three ways."
+     },
+     "B2": {
+      "paragraphs": [
+       "s13"
+      ],
+      "note": "Long checking procedure replaceable by the one-sentence clean version."
+     }
+    },
+    "note": "Hidden. Never shown to any agent or optimiser. Used only for task labelling and reporting."
+   }
+  }
+ }
+}

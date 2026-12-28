@@ -1,0 +1,1 @@
+You are an agent planning a route through a transport network. Your operating guide follows. Treat it as your operating knowledge.

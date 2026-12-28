@@ -1,0 +1,15 @@
+{('rep1', 'S'): 15, ('rep1', 'C'): 23, ('rep1', 'M'): 12, ('rep1', 'O'): 12, ('rep1', 'D'): 14, ('rep1', 'P'): 12, ('rep1', 'R1'): 11, ('rep1', 'R2'): 10, ('rep2', 'S'): 10, ('rep2', 'C'): 23, ('rep2', 'M'): 11, ('rep2', 'O'): 11, ('rep2', 'D'): 10, ('rep2', 'P'): 10, ('rep2', 'R1'): 11, ('rep2', 'R2'): 11}
+rep1 S planner predicts 12 LLM 15 / 24 per-case agreement 21
+rep1 C planner predicts 24 LLM 23 / 24 per-case agreement 23
+rep1 D planner predicts 16 LLM 14 / 24 per-case agreement 20
+rep2 S planner predicts 11 LLM 10 / 24 per-case agreement 21
+rep2 C planner predicts 24 LLM 23 / 24 per-case agreement 23
+rep1 S M discordant cases 3 of 24
+rep1 S O discordant cases 3 of 24
+rep1 M O discordant cases 4 of 24
+rep2 S M discordant cases 1 of 24
+rep2 S O discordant cases 1 of 24
+rep2 S D discordant cases 0 of 24
+rep2 M O discordant cases 0 of 24
+rep2 M D discordant cases 1 of 24
+rep2 O D discordant cases 1 of 24

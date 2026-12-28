@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "properties": {
+    "operation": {"type": "string", "enum": ["ADD", "MODIFY", "REMOVE", "VALIDATE", "ABSTAIN"]},
+    "rule_id": {"type": ["string", "null"]},
+    "expected_rule_revision": {"type": ["string", "null"]},
+    "replacement": {
+      "type": ["object", "null"],
+      "properties": {
+        "id": {"type": "string"},
+        "kind": {"type": "string", "enum": ["procedure"]},
+        "scope": {
+          "type": "object",
+          "properties": {
+            "include_tags": {"type": "array", "items": {"type": "string"}},
+            "exclude_tags": {"type": "array", "items": {"type": "string"}}
+          },
+          "required": ["include_tags", "exclude_tags"],
+          "additionalProperties": false
+        },
+        "instruction": {"type": "string"}
+      },
+      "required": ["id", "kind", "scope", "instruction"],
+      "additionalProperties": false
+    },
+    "effect": {"type": ["string", "null"]},
+    "evidence_ids": {"type": "array", "items": {"type": "string"}},
+    "inference": {"type": "string"},
+    "expected_benefit": {
+      "type": ["object", "null"],
+      "properties": {
+        "dimension": {
+          "type": "string",
+          "enum": ["accuracy", "quality", "reliability", "cost", "latency", "resources"]
+        },
+        "claim": {"type": "string"}
+      },
+      "required": ["dimension", "claim"],
+      "additionalProperties": false
+    },
+    "risks": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"type": ["number", "null"]}
+  },
+  "required": [
+    "operation", "rule_id", "expected_rule_revision", "replacement", "effect",
+    "evidence_ids", "inference", "expected_benefit", "risks", "confidence"
+  ],
+  "additionalProperties": false
+}

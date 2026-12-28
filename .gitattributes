@@ -1,0 +1,2 @@
+# Preserve exact bytes on every platform, including the frozen input manifests.
+* -text

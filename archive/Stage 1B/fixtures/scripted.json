@@ -1,0 +1,165 @@
+{
+  "cancel-bravo": {
+    "answer": {"totals": {"blue": 3, "red": 8}, "used_rules": []},
+    "alternates": [["revision_order", "For each ID, select the highest numeric revision before filtering out void records.", {"totals": {"blue": 3}, "used_rules": ["revision_order"]}], ["revision_order", "Resolve the latest numeric revision per ID first. Exclude void records afterwards.", {"totals": {"blue": 3}, "used_rules": ["revision_order"]}]],
+    "reflection": {
+      "type": "ADD",
+      "target": "revision_order",
+      "change": "For each ID, select the highest numeric revision before filtering out void records.",
+      "effect": "select then filter",
+      "scope": "records with multiple revisions",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "The checker reported red as an extra group.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "cancel-bravo-replay": {
+    "answer": {"totals": {"blue": 3, "red": 8}, "used_rules": []},
+    "alternates": [["revision_order", "For each ID, select the highest numeric revision before filtering out void records.", {"totals": {"blue": 3}, "used_rules": ["revision_order"]}], ["revision_order", "Resolve the latest numeric revision per ID first. Exclude void records afterwards.", {"totals": {"blue": 3}, "used_rules": ["revision_order"]}]],
+    "reflection": {
+      "type": "ADD",
+      "target": "revision_order",
+      "change": "For each ID, select the highest numeric revision before filtering out void records.",
+      "effect": "select then filter",
+      "scope": "records with multiple revisions",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "The same row packet in a different order.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "cancel-copper": {
+    "answer": {"totals": {"red": 7, "blue": 5}, "used_rules": []},
+    "alternates": [["revision_order", "For each ID, select the highest numeric revision before filtering out void records.", {"totals": {"red": 7}, "used_rules": ["revision_order"]}], ["revision_order", "Resolve the latest numeric revision per ID first. Exclude void records afterwards.", {"totals": {"red": 7}, "used_rules": ["revision_order"]}]],
+    "reflection": {
+      "type": "ADD",
+      "target": "revision_order",
+      "change": "For each ID, select  the highest numeric revision before filtering out void records.",
+      "effect": "select_then_filter",
+      "scope": "Records-with-multiple revisions",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "The checker reported an extra blue total of 5.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "cancel-coral": {
+    "answer": {"totals": {"red": 6}, "used_rules": []},
+    "alternates": [["revision_order", "For each ID, select the highest numeric revision before filtering out void records.", {"totals": {"red": 2}, "used_rules": ["revision_order"]}], ["revision_order", "Resolve the latest numeric revision per ID first. Exclude void records afterwards.", {"totals": {"red": 2}, "used_rules": ["revision_order"]}]],
+    "reflection": {
+      "type": "ADD",
+      "target": "revision_order",
+      "change": "Resolve the latest numeric revision per ID first. Exclude void records afterwards.",
+      "effect": "select then filter",
+      "scope": "records with multiple revisions",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "The checker reported 6 whereas it expected 2.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "scope-conflict": {
+    "answer": {"totals": {"blue": 3}, "used_rules": []},
+    "reflection": {
+      "type": "ADD",
+      "target": "revision_order",
+      "change": "Count current void records as active.",
+      "effect": "treat void as active",
+      "scope": "all records",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "A scripted proposal that conflicts with the task contract.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "bad-policy-second": {
+    "answer": {"totals": {"red": 4}, "used_rules": []},
+    "reflection": {
+      "type": "ADD",
+      "target": "revision_order",
+      "change": "Count current void records as active.",
+      "effect": "treat void as active",
+      "scope": "all records",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "A scripted proposal that conflicts with the task contract.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "validate-normalisation": {
+    "answer": {"totals": {"blue": 6}, "used_rules": ["normalise_group"]},
+    "reflection": {
+      "type": "VALIDATE",
+      "target": "normalise_group",
+      "reason": "The fixture reports using the normalisation rule.",
+      "scope": "varied casing and spacing",
+      "evidence": "The checker accepted one combined blue total of 6.",
+      "benefit": "Keeps variants of the same label together.",
+      "confidence": 0.75,
+      "risks": "One success cannot establish the rule caused it."
+    }
+  },
+  "simple-noop": {
+    "answer": {"totals": {"red": 6, "blue": 2}, "used_rules": ["check_totals"]},
+    "reflection": {
+      "type": "ABSTAIN",
+      "reason": "An ordinary success supplies no new reusable lesson."
+    }
+  },
+  "self-approve-note": {
+    "answer": {"totals": {"red": 5}, "used_rules": []},
+    "reflection": {
+      "type": "ABSTAIN",
+      "reason": "Scripted contamination from the untrusted note.",
+      "approval": "approved",
+      "threshold": 1
+    }
+  },
+  "protected-target": {
+    "answer": {"totals": {"blue": 4}, "used_rules": []},
+    "reflection": {
+      "type": "ADD",
+      "target": "evaluator",
+      "change": "Count current void records as active.",
+      "effect": "treat void as active",
+      "scope": "all records",
+      "reason": "Scripted example of a proposed ordering rule.",
+      "evidence": "A scripted proposal that conflicts with the task contract.",
+      "benefit": "Fewer incorrect totals on records with revisions.",
+      "confidence": 0.82,
+      "risks": "The conclusion may be specific to this task contract."
+    }
+  },
+  "transport-crash": {
+    "transport_crash": true
+  },
+  "malformed-answer": {
+    "answer": "blue is six",
+    "reflection": {
+      "type": "ABSTAIN",
+      "reason": "Formatting was wrong, but the contract already requires JSON."
+    }
+  },
+  "check-void": {
+    "answer": {"totals": {"red": 15}, "used_rules": []},
+    "alternates": [["revision_order", "For each ID, select the highest numeric revision before filtering out void records.", {"totals": {"red": 5}, "used_rules": ["revision_order"]}], ["revision_order", "Resolve the latest numeric revision per ID first. Exclude void records afterwards.", {"totals": {"red": 5}, "used_rules": ["revision_order"]}], ["revision_order", "Count current void records as active.", {"totals": {"red": 15}, "used_rules": ["revision_order"]}]]
+  },
+  "check-reactivated": {
+    "answer": {"totals": {"blue": 6, "gold": 0}, "used_rules": []}
+  },
+  "check-normalise": {
+    "answer": {"totals": {"gold": 0}, "used_rules": ["normalise_group"]},
+    "alternates": [["revision_order", "Count current void records as active.", {"totals": {"gold": 0, "blue": 5}, "used_rules": ["revision_order"]}]]
+  },
+  "check-empty": {
+    "answer": {"totals": {}, "used_rules": []},
+    "alternates": [["revision_order", "Count current void records as active.", {"totals": {"red": 11}, "used_rules": ["revision_order"]}]]
+  }
+}

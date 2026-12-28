@@ -1,0 +1,29 @@
+Puzzles in check order: ['c01-74dc13b1', 'c02-638d2f13', 'c03-9255499e', 'c04-14fbc4ff', 'c05-745cfca4', 'c06-1edb5c8d', 'c07-4be09420', 'c08-a5f95c83']
+baseline M gen 0 11110001
+baseline O gen 0 11111001
+baseline M gen 1 11111101
+baseline O gen 1 11111001
+baseline O gen 2 11110001
+baseline O gen 3 11111101
+baseline O gen 4 11101111
+pooled pass rate per check puzzle: {'c01-74dc13b1': 1.0, 'c02-638d2f13': 0.92, 'c03-9255499e': 0.96, 'c04-14fbc4ff': 0.92, 'c05-745cfca4': 0.52, 'c06-1edb5c8d': 0.48, 'c07-4be09420': 0.28, 'c08-a5f95c83': 0.8}
+C1 M b0 base 11110001 cand 11110111 P(no-effect passes)=0.65 -> published
+C2 O b0 base 11111001 cand 11011000 P(no-effect passes)=0.34 -> regression
+C3 O b1 base 11111001 cand 11110101 P(no-effect passes)=0.34 -> regression
+C4 M b2 base 11111101 cand 11111001 P(no-effect passes)=0.16 -> regression
+C5 O b2 base 11111001 cand 11111101 P(no-effect passes)=0.34 -> published
+C6 M b3 base 11111101 cand 11100101 P(no-effect passes)=0.16 -> regression
+C7 O b3 base 11111001 cand 11111001 P(no-effect passes)=0.34 -> published
+C8 M b4 base 11111101 cand 11111000 P(no-effect passes)=0.16 -> regression
+C9 O b4 base 11110001 cand 11110111 P(no-effect passes)=0.65 -> published
+C10 M b6 base 11111101 cand 10110000 P(no-effect passes)=0.16 -> regression
+C11 O b6 base 11111101 cand 11111111 P(no-effect passes)=0.16 -> published
+C12 M b7 base 11111101 cand 11110001 P(no-effect passes)=0.16 -> regression
+C13 M b8 base 11111101 cand 11111110 P(no-effect passes)=0.16 -> regression
+C14 O b8 base 11101111 cand 11110001 P(no-effect passes)=0.05 -> regression
+C15 M b9 base 11111101 cand 11110101 P(no-effect passes)=0.16 -> regression
+C16 O b10 base 11101111 cand 11110011 P(no-effect passes)=0.05 -> regression
+C17 M b11 base 11111101 cand 11110100 P(no-effect passes)=0.16 -> regression
+C18 O b11 base 11101111 cand 10111011 P(no-effect passes)=0.05 -> regression
+expected passes if all 18 candidates had zero effect: 4.3; observed: 5
+P(all 8 M F3 fixes blocked | zero effect, P(pass)=0.16) = 0.25

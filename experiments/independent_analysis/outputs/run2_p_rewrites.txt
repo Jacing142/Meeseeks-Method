@@ -1,0 +1,2 @@
+rep1 rewrites 22 rewrites changing gate table 0 tasks exposing E1-E3 10 of 24
+rep2 rewrites 5 rewrites changing gate table 0 tasks exposing E1-E3 7 of 24

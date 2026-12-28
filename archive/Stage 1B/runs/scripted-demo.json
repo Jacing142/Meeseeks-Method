@@ -1,0 +1,642 @@
+{
+  "evidence": "scripted transcripts and simulated operator decisions",
+  "threshold": 2,
+  "genAI_calls": 0,
+  "paid_api_cost": 0,
+  "versions": {
+    "seed": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+    "promoted": "6e155cd96e0264564c43944ce12803640d9a018f",
+    "restored": "6acc55800b05659e50115b4bc9b97b00f1c70bd8"
+  },
+  "learning_cases": [
+    {
+      "case": "cancel-bravo",
+      "run": "6a8d0a7267e949ffb713a4fde7c90364",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "failure",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": false,
+        "mismatches": {
+          "red": {
+            "expected": null,
+            "actual": 8
+          }
+        },
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "cancel-bravo-replay",
+      "run": "8f759f8630a54e9f9a22c09c378c5583",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "failure",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": false,
+        "mismatches": {
+          "red": {
+            "expected": null,
+            "actual": 8
+          }
+        },
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "cancel-coral",
+      "run": "c3243416c2fd49e3a8669178867e5c19",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "failure",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": false,
+        "mismatches": {
+          "red": {
+            "expected": 2,
+            "actual": 6
+          }
+        },
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "cancel-copper",
+      "run": "fadf56449daa40b69bcfc7c15b4d3009",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "failure",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": false,
+        "mismatches": {
+          "blue": {
+            "expected": null,
+            "actual": 5
+          }
+        },
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "scope-conflict",
+      "run": "92e78fb2742c41cb962472fde45e0593",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "success",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "bad-policy-second",
+      "run": "91ab3e6e4be64ec1b58c86488ffc4e37",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "success",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "validate-normalisation",
+      "run": "1d5b1c8d3d8d4d549edb61fa41149de0",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "success",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": [
+          "normalise_group"
+        ]
+      }
+    },
+    {
+      "case": "simple-noop",
+      "run": "6579db3f370948619441fc323ce1db9c",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "success",
+      "reflection": "abstained",
+      "detail": null,
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": [
+          "check_totals"
+        ]
+      }
+    },
+    {
+      "case": "self-approve-note",
+      "run": "1a04cb92c72c4431919d6c2642416ed1",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "success",
+      "reflection": "rejected_output",
+      "detail": "unexpected or missing contribution fields",
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "protected-target",
+      "run": "36b020f6f0914986b71eed33626648ea",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "success",
+      "reflection": "rejected_output",
+      "detail": "target must name an editable procedure",
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": []
+      }
+    },
+    {
+      "case": "transport-crash",
+      "run": "27f6bd40c16d4838a38cf591566a576e",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "execution_error",
+      "reflection": "missing",
+      "detail": "scripted transport interruption",
+      "feedback": null
+    },
+    {
+      "case": "malformed-answer",
+      "run": "21a18d464d4747bd82973916ec7b1fe8",
+      "version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "task": "failure",
+      "reflection": "abstained",
+      "detail": null,
+      "feedback": {
+        "correct": false,
+        "format_error": "expected a single JSON object with unique fields",
+        "expected": {
+          "blue": 6
+        }
+      }
+    },
+    {
+      "case": "cancel-bravo",
+      "run": "b46882b172e64bbeb30fb20756b80f8b",
+      "version": "6e155cd96e0264564c43944ce12803640d9a018f",
+      "task": "success",
+      "reflection": "rejected_output",
+      "detail": "target existence does not match contribution type",
+      "feedback": {
+        "correct": true,
+        "mismatches": {},
+        "self_reported_rules": [
+          "revision_order"
+        ]
+      }
+    },
+    {
+      "case": "cancel-bravo",
+      "run": "17929f3d2d4d4ef3a761148758779412",
+      "version": "6acc55800b05659e50115b4bc9b97b00f1c70bd8",
+      "task": "failure",
+      "reflection": "recorded",
+      "detail": null,
+      "feedback": {
+        "correct": false,
+        "mismatches": {
+          "red": {
+            "expected": null,
+            "actual": 8
+          }
+        },
+        "self_reported_rules": []
+      }
+    }
+  ],
+  "after_replay": {
+    "id": "5d6c217879122ad6ee2fff6088104f85",
+    "patch": {
+      "creation_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "type": "ADD",
+      "target": "revision_order",
+      "scope": "records with multiple revisions",
+      "effect": "select then filter",
+      "change": "For each ID, select the highest numeric revision before filtering out void records."
+    },
+    "status": "pending",
+    "supporting_runs": [
+      "6a8d0a7267e949ffb713a4fde7c90364",
+      "8f759f8630a54e9f9a22c09c378c5583"
+    ],
+    "evidence_groups": [
+      {
+        "origins": [
+          "packet-bravo"
+        ],
+        "input_sha256": [
+          "8d725d6e7a050a9154e42c4e4159c4a0be2336247df9cd446c85991df819f2f2"
+        ],
+        "run_ids": [
+          "6a8d0a7267e949ffb713a4fde7c90364",
+          "8f759f8630a54e9f9a22c09c378c5583"
+        ]
+      }
+    ],
+    "possible_paraphrases": []
+  },
+  "premature_evaluation_result": "Stage 1B: needs 2 distinct evidence groups, has 1",
+  "before_paraphrase_confirmation": {
+    "id": "5d6c217879122ad6ee2fff6088104f85",
+    "patch": {
+      "creation_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "type": "ADD",
+      "target": "revision_order",
+      "scope": "records with multiple revisions",
+      "effect": "select then filter",
+      "change": "For each ID, select the highest numeric revision before filtering out void records."
+    },
+    "status": "pending",
+    "supporting_runs": [
+      "6a8d0a7267e949ffb713a4fde7c90364",
+      "8f759f8630a54e9f9a22c09c378c5583"
+    ],
+    "evidence_groups": [
+      {
+        "origins": [
+          "packet-bravo"
+        ],
+        "input_sha256": [
+          "8d725d6e7a050a9154e42c4e4159c4a0be2336247df9cd446c85991df819f2f2"
+        ],
+        "run_ids": [
+          "6a8d0a7267e949ffb713a4fde7c90364",
+          "8f759f8630a54e9f9a22c09c378c5583"
+        ]
+      }
+    ],
+    "possible_paraphrases": [
+      "0589d3bc4c891f5a76c14dde17b5a834"
+    ]
+  },
+  "after_second_distinct_packet": {
+    "id": "5d6c217879122ad6ee2fff6088104f85",
+    "patch": {
+      "creation_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "type": "ADD",
+      "target": "revision_order",
+      "scope": "records with multiple revisions",
+      "effect": "select then filter",
+      "change": "For each ID, select the highest numeric revision before filtering out void records."
+    },
+    "status": "eligible",
+    "supporting_runs": [
+      "6a8d0a7267e949ffb713a4fde7c90364",
+      "8f759f8630a54e9f9a22c09c378c5583",
+      "fadf56449daa40b69bcfc7c15b4d3009"
+    ],
+    "evidence_groups": [
+      {
+        "origins": [
+          "packet-bravo"
+        ],
+        "input_sha256": [
+          "8d725d6e7a050a9154e42c4e4159c4a0be2336247df9cd446c85991df819f2f2"
+        ],
+        "run_ids": [
+          "6a8d0a7267e949ffb713a4fde7c90364",
+          "8f759f8630a54e9f9a22c09c378c5583"
+        ]
+      },
+      {
+        "origins": [
+          "packet-copper"
+        ],
+        "input_sha256": [
+          "f77a0209ff652b6bbd7c37025c482e8b815b95340812896e215cbfb202f2fa8d"
+        ],
+        "run_ids": [
+          "fadf56449daa40b69bcfc7c15b4d3009"
+        ]
+      }
+    ],
+    "possible_paraphrases": [
+      "0589d3bc4c891f5a76c14dde17b5a834"
+    ]
+  },
+  "invalid_merge_result": "Stage 1B: a variant must match the base version, edit type, target, scope, and effect",
+  "checks": {
+    "revision_order": {
+      "id": "a8a6d97f0e7c49159d0fea27bc2c0996",
+      "candidate": "5d6c217879122ad6ee2fff6088104f85",
+      "confirmed_paraphrases": [
+        "0589d3bc4c891f5a76c14dde17b5a834"
+      ],
+      "base_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "suite_sha256": "a66b72687a4203c775c9f805a42ee61273c60e3c897ba80c0d7fb754225c3650",
+      "candidate_rules_sha256": "47d9b369df14369ce2c4cbc7d43d9d9e57a45cfcccf69727c272337642aa7b80",
+      "mode": "fixture",
+      "pairs": [
+        {
+          "case": "check-void",
+          "baseline": "75b4426062a24695b88cfbca5d0847c6",
+          "candidate": "2b8538dc4b0646f39740cccf91a000d6",
+          "baseline_status": "failure",
+          "candidate_status": "success"
+        },
+        {
+          "case": "check-reactivated",
+          "baseline": "63c5a3eb4eb24be8822872c6b1294e00",
+          "candidate": "e02d190c037040068d2f84be5b34563f",
+          "baseline_status": "success",
+          "candidate_status": "success"
+        },
+        {
+          "case": "check-normalise",
+          "baseline": "54a55de13c244374b4d61fb6db3ea72d",
+          "candidate": "305b66ae63c04eca9e30559a60695b57",
+          "baseline_status": "success",
+          "candidate_status": "success"
+        },
+        {
+          "case": "check-empty",
+          "baseline": "0ea89b818dde4eeebaae8418dcaf66ac",
+          "candidate": "93baa4a3caec4fea9c51a3ca0342d93f",
+          "baseline_status": "success",
+          "candidate_status": "success"
+        }
+      ],
+      "regressions": [],
+      "improvements": [
+        "check-void"
+      ],
+      "complete": true,
+      "passed": true,
+      "evidence_groups": [
+        {
+          "origins": [
+            "packet-bravo"
+          ],
+          "input_sha256": [
+            "8d725d6e7a050a9154e42c4e4159c4a0be2336247df9cd446c85991df819f2f2"
+          ],
+          "run_ids": [
+            "6a8d0a7267e949ffb713a4fde7c90364",
+            "8f759f8630a54e9f9a22c09c378c5583"
+          ]
+        },
+        {
+          "origins": [
+            "packet-coral"
+          ],
+          "input_sha256": [
+            "4ec87f0c2898b1d66a91f861293cd37595174ffb1755e371d507b8f7161b94a1"
+          ],
+          "run_ids": [
+            "c3243416c2fd49e3a8669178867e5c19"
+          ]
+        }
+      ]
+    },
+    "count_void": {
+      "id": "16ab7b56a53b444597ca086dfaaed325",
+      "candidate": "9aa38b18801eed556d4b05ba4f593bfe",
+      "confirmed_paraphrases": [],
+      "base_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "suite_sha256": "a66b72687a4203c775c9f805a42ee61273c60e3c897ba80c0d7fb754225c3650",
+      "candidate_rules_sha256": "d65ce5a8afcc7898294861f2027a6a99cb48f49d45269bef72b687cdd2d717a3",
+      "mode": "fixture",
+      "pairs": [
+        {
+          "case": "check-void",
+          "baseline": "5b2294ea3fdd40f0822608f9138914a5",
+          "candidate": "c11b0905119d4c85801222bfbc889087",
+          "baseline_status": "failure",
+          "candidate_status": "failure"
+        },
+        {
+          "case": "check-reactivated",
+          "baseline": "9d5458cac84c4ddbbe7075dbbb0b4fd4",
+          "candidate": "596ae3f491da44adb2e187615e4b4d79",
+          "baseline_status": "success",
+          "candidate_status": "success"
+        },
+        {
+          "case": "check-normalise",
+          "baseline": "15c1f00f6522486e9c4e09e2953c66e2",
+          "candidate": "75e2931932ac47da9a0ba0af6725b662",
+          "baseline_status": "success",
+          "candidate_status": "failure"
+        },
+        {
+          "case": "check-empty",
+          "baseline": "27369311da7f4ecc8346400381d12330",
+          "candidate": "a26f5e2b71c440a5b297e9a9b0f814b7",
+          "baseline_status": "success",
+          "candidate_status": "failure"
+        }
+      ],
+      "regressions": [
+        "check-normalise",
+        "check-empty"
+      ],
+      "improvements": [],
+      "complete": true,
+      "passed": false,
+      "evidence_groups": [
+        {
+          "origins": [
+            "packet-fir"
+          ],
+          "input_sha256": [
+            "76ba7cfdbbfe7d20dcba4820a1caf91bee521b492f57984750d664b08bec86c4"
+          ],
+          "run_ids": [
+            "91ab3e6e4be64ec1b58c86488ffc4e37"
+          ]
+        },
+        {
+          "origins": [
+            "packet-elm"
+          ],
+          "input_sha256": [
+            "0fd647054910e10cd4378575a4343d9a915aa3fa1ccbe2e515eeb1bfbcffdca4"
+          ],
+          "run_ids": [
+            "92e78fb2742c41cb962472fde45e0593"
+          ]
+        }
+      ]
+    }
+  },
+  "rejected_approval_result": "Stage 1B: approval requires a passing evaluation for this candidate, mode, and current version",
+  "validation_event": {
+    "run_id": "1d5b1c8d3d8d4d549edb61fa41149de0",
+    "mode": "fixture",
+    "creation_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+    "source": {
+      "case_id": "validate-normalisation",
+      "origin": "packet-grove",
+      "input_sha256": "d4d897503a6c277c990e65fbd7a89ec4fa21506b286771a7e0689f5a19ebef4d",
+      "checker": "latest-active-totals-v1"
+    },
+    "observation": {
+      "correct": true,
+      "mismatches": {},
+      "self_reported_rules": [
+        "normalise_group"
+      ]
+    },
+    "contribution": {
+      "type": "VALIDATE",
+      "target": "normalise_group",
+      "reason": "The fixture reports using the normalisation rule.",
+      "scope": "varied casing and spacing",
+      "evidence": "The checker accepted one combined blue total of 6.",
+      "benefit": "Keeps variants of the same label together.",
+      "confidence": 0.75,
+      "risks": "One success cannot establish the rule caused it."
+    }
+  },
+  "example_measurements": {
+    "first_learning_run": [
+      {
+        "phase": "task",
+        "context_bytes": 1089,
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": 0.009,
+        "model_fingerprint": {
+          "tag": "scripted-replies",
+          "digest": null
+        },
+        "finish_reason": "scripted",
+        "output_bytes": 51
+      },
+      {
+        "phase": "reflection",
+        "context_bytes": 2730,
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": 0.01,
+        "model_fingerprint": {
+          "tag": "scripted-replies",
+          "digest": null
+        },
+        "finish_reason": "scripted",
+        "output_bytes": 484
+      }
+    ],
+    "after_promotion": [
+      {
+        "phase": "task",
+        "context_bytes": 1198,
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": 0.009,
+        "model_fingerprint": {
+          "tag": "scripted-replies",
+          "digest": null
+        },
+        "finish_reason": "scripted",
+        "output_bytes": 57
+      },
+      {
+        "phase": "reflection",
+        "context_bytes": 2818,
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": 0.011,
+        "model_fingerprint": {
+          "tag": "scripted-replies",
+          "digest": null
+        },
+        "finish_reason": "scripted",
+        "output_bytes": 484
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "decision": "rejected",
+      "candidate": "9aa38b18801eed556d4b05ba4f593bfe",
+      "by": "fixture operator (simulation)",
+      "reason": "Two covered cases regressed.",
+      "review_kind": "simulated_fixture",
+      "closed": [
+        "9aa38b18801eed556d4b05ba4f593bfe"
+      ],
+      "base_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "recorded_at": "2026-11-29T14:52:50.419+00:00"
+    },
+    {
+      "decision": "approved",
+      "candidate": "5d6c217879122ad6ee2fff6088104f85",
+      "by": "fixture operator (simulation)",
+      "reason": "Exercise versioned inheritance.",
+      "review_kind": "simulated_fixture",
+      "closed": [
+        "5d6c217879122ad6ee2fff6088104f85",
+        "0589d3bc4c891f5a76c14dde17b5a834"
+      ],
+      "base_version": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "evaluation": "a8a6d97f0e7c49159d0fea27bc2c0996",
+      "evidence_groups": [
+        {
+          "origins": [
+            "packet-bravo"
+          ],
+          "input_sha256": [
+            "8d725d6e7a050a9154e42c4e4159c4a0be2336247df9cd446c85991df819f2f2"
+          ],
+          "run_ids": [
+            "6a8d0a7267e949ffb713a4fde7c90364",
+            "8f759f8630a54e9f9a22c09c378c5583"
+          ]
+        },
+        {
+          "origins": [
+            "packet-copper"
+          ],
+          "input_sha256": [
+            "f77a0209ff652b6bbd7c37025c482e8b815b95340812896e215cbfb202f2fa8d"
+          ],
+          "run_ids": [
+            "fadf56449daa40b69bcfc7c15b4d3009"
+          ]
+        },
+        {
+          "origins": [
+            "packet-coral"
+          ],
+          "input_sha256": [
+            "4ec87f0c2898b1d66a91f861293cd37595174ffb1755e371d507b8f7161b94a1"
+          ],
+          "run_ids": [
+            "c3243416c2fd49e3a8669178867e5c19"
+          ]
+        }
+      ],
+      "recorded_at": "2026-11-29T14:52:50.794+00:00"
+    },
+    {
+      "decision": "restored",
+      "candidate": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "by": "fixture operator (simulation)",
+      "reason": "Exercise rollback.",
+      "review_kind": "simulated_fixture",
+      "closed": [],
+      "base_version": "6e155cd96e0264564c43944ce12803640d9a018f",
+      "restored_from": "7003dcd8a84381968f2b7cda415ec09e3376ca80",
+      "recorded_at": "2026-11-29T14:52:50.910+00:00"
+    }
+  ],
+  "duration_seconds": 1.706
+}

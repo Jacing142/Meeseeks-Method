@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+prices.local.json
+.pytest_cache/
+dry_run/**/*.sqlite
+dry_run/**/*.sqlite-wal
+dry_run/**/*.sqlite-shm
+tests_tmp/
+live/*.sqlite-wal
+live/*.sqlite-shm
+live/run.log
+live/p_rep*.sqlite

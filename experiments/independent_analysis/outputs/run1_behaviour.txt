@@ -1,0 +1,12 @@
+first attempt M-O: only M 4, only O 7, exact McNemar p=0.549, diff -6.2 pts, Wald 95% CI [-19.7, +7.2]
+first attempt M-P: only M 9, only P 3, exact McNemar p=0.146, diff +12.5 pts, Wald 95% CI [-1.2, +26.2]
+first attempt O-P: only O 14, only P 5, exact McNemar p=0.064, diff +18.8 pts, Wald 95% CI [+1.8, +35.7]
+verified M-O: only M 3, only O 7, exact McNemar p=0.344, diff -8.3 pts, Wald 95% CI [-21.0, +4.4]
+verified M-P: only M 3, only P 3, exact McNemar p=1.000, diff +0.0 pts, Wald 95% CI [-10.0, +10.0]
+verified O-P: only O 7, only P 3, exact McNemar p=0.344, diff +8.3 pts, Wald 95% CI [-4.4, +21.0]
+all first attempts M vs O, MH by puzzle: {'group1': '125/178', 'group0': '155/202', 'obs': 125, 'exp': 131.18, 'z': -1.74}
+stream reasoning tokens M-O Wilcoxon (n, W+, z): (48, 726.0, 1.42)
+contribution reasoning tokens M median 94 O median 146, Mann-Whitney z -3.52
+M confidence values (top): [(100, 157), (99, 18), (98, 2)]
+O confidence values (top): [(100, 173), (99, 28), (98, 1)]
+P confidence values (top): [(100, 52), (99, 3), (98, 2)]

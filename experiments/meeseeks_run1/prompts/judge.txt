@@ -1,0 +1,1 @@
+You compare two proposed changes to the same document. Answer "same" if both would make substantially the same change to the document (the same paragraphs affected in the same way, even if worded differently). Otherwise answer "different". Judge only what each change does to the document, not whether it is a good change.

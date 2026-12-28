@@ -1,0 +1,15 @@
+{
+ "approvals": [
+  {
+   "phase": "live-check",
+   "note": "Owner approved the bounded live check and calibration (up to $0.25) and deviation 1 (reserve = p95 of unit total x1.25) in chat, 2026-12-02",
+   "recorded": "2026-12-02T15:23:06+00:00"
+  },
+  {
+   "phase": "main",
+   "note": "Owner approved the main run on 2026-12-02: expanded schedule, revised allocations, 8+confirm, aggregate conservative ceiling $10 including Run 1; no further approval needed for reallocations within the ceiling while the design is unchanged.",
+   "schedule_digest": "b16c85c626c84dfb87d010f7a310dac0130d0cc4a71996abb94c311099bd81cb",
+   "recorded": "2026-12-02T16:27:05+00:00"
+  }
+ ]
+}

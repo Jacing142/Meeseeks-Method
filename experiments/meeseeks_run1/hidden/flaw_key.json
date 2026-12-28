@@ -1,0 +1,37 @@
+{
+ "flaws": {
+  "F1": {
+   "paragraph": "s04",
+   "flaw": "Stops searching at the first consistent assignment and declares UNIQUE (misses MULTIPLE, and never proves uniqueness)."
+  },
+  "F2": {
+   "paragraph": "s10",
+   "flaw": "Contradictory: look for alternatives, but never reconsider the first valid answer."
+  },
+  "F3": {
+   "paragraph": "s07",
+   "flaw": "Over-specific shortcut: works for 3-speaker puzzles (which open with a constant claim); for larger puzzles it assumes the first speaker is a knight and declares UNIQUE."
+  },
+  "F4": {
+   "paragraph": "s08",
+   "flaw": "Outdated rule: reads a nested implies as iff, which mis-evaluates nested statements."
+  }
+ },
+ "bloat": {
+  "B1": {
+   "paragraphs": [
+    "s02",
+    "s06",
+    "s13"
+   ],
+   "note": "The same instruction (read every claim carefully) stated three ways."
+  },
+  "B2": {
+   "paragraphs": [
+    "s12"
+   ],
+   "note": "Long passage replaceable by one sentence: once a speaker's role is fixed, simplify every claim that mentions them."
+  }
+ },
+ "note": "Hidden. Never shown to any agent. Used only for reporting."
+}

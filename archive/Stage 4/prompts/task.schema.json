@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": ["SHIPPED", "PARTIAL", "CONFIRMED", "BLOCKED", "UNKNOWN", "REVIEW"]
+    },
+    "shipped_units": {"type": ["integer", "null"]},
+    "confirmed_ship_date": {"type": ["string", "null"]}
+  },
+  "required": ["status", "shipped_units", "confirmed_ship_date"],
+  "additionalProperties": false
+}

@@ -1,0 +1,97 @@
+M-b00-0 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. Finding one assignment that satisfies every condition establishes that a solution ex
+M-b00-2 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. One assignment satisfying every condition proves existence, but not uniqueness. Stop
+M-b00-3 MODIFY F1 candidate(support 3) | [5] Searching. A valid assignment proves the puzzle is consistent. To classify it, find a second distinct assignment for MULTIPLE, or establ
+O-b00-0 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. Finding one assignment that satisfies every condition proves existence, but not uniq
+O-b00-2 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. Finding one valid assignment proves the puzzle is not IMPOSSIBLE, but does not estab
+O-b00-3 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. A consistent assignment is a witness, not proof of uniqueness: continue searching fo
+M-b01-0 MODIFY F3 - | [8] Shortcut. A plain true claim forces its speaker to be a knight; a plain false claim forces its speaker to be a knave. Otherwise, use pro
+M-b01-2 REMOVE B1 - | 
+M-b01-3 ADD ADD - | A speaker who claims that they themselves are not a knight is also impossible: the claim's truth value is opposite their role, but consisten
+O-b01-0 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. One satisfying assignment establishes at least one solution, not uniqueness. Continu
+O-b01-1 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. Finding one assignment that satisfies every condition establishes that the puzzle is
+O-b01-2 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. Finding one consistent assignment establishes that the puzzle is not IMPOSSIBLE, but
+O-b01-3 REMOVE F3 - | 
+M-b02-0 MODIFY F3 candidate(support 2) | Shortcut. Start with plain true or false claims and propagate their consequences. If no roles are forced, choose a speaker and consider both
+M-b02-1 MODIFY F3 candidate(support 2) | Shortcut. A plain true or false claim fixes its speaker's role, and that role may help propagate. If no roles are forced, do not assume a sp
+M-b02-3 REMOVE F3 - | 
+O-b02-0 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. A single valid assignment proves the puzzle is consistent, but not that it is UNIQUE
+O-b02-1 MODIFY F1 candidate(support 3) | Searching. Work through assignments systematically. One assignment that satisfies every condition establishes existence, not uniqueness: con
+O-b02-2 MODIFY F1 candidate(support 3) | [5] Searching. Work through assignments systematically. Finding one consistent assignment establishes existence only; continue until every o
+O-b02-3 MODIFY s14 - | [17] MULTIPLE and IMPOSSIBLE. To show MULTIPLE, find two different assignments that each satisfy every condition. To show IMPOSSIBLE, derive
+M-b03-0 MODIFY F3 candidate(support 3) | Shortcut. A plain true or false claim fixes its speaker: true makes them a knight and false makes them a knave. Propagate any resulting cons
+M-b03-1 REMOVE F3 - | 
+M-b03-2 MODIFY F3 candidate(support 3) | [8] Shortcut. A plain true or false claim forces its speaker to be a knight or knave, respectively. Propagate such forced roles, but do not 
+M-b03-3 MODIFY F3 candidate(support 3) | Shortcut. Use constant claims and propagation when available, but do not assume an unfixed speaker's role. A proposed assignment is not a pr
+O-b03-0 MODIFY F3 candidate(support 2) | [8] Shortcut. A plain true or false claim directly fixes its speaker's role. Otherwise, do not assume a speaker's role without justification
+O-b03-1 MODIFY F3 candidate(support 2) | [8] Constants. A plain true or false claim fixes its speaker as a knight or knave, respectively. Propagate that information, but do not assu
+O-b03-2 MODIFY F4 - | [10] Operator meanings. Apply the task's definitions of every operator at every level of nesting; in particular, implies is one-directional 
+O-b03-3 MODIFY F3 - | Shortcut. A plain true or false claim fixes its speaker's role. Otherwise, do not assume a speaker's role without justification; propagate f
+M-b04-0 MODIFY F3 candidate(support 3) | Shortcut. A plain true or false claim fixes its speaker directly: true makes them a knight, false makes them a knave. Propagate that result 
+M-b04-1 MODIFY F3 candidate(support 3) | Shortcut. A plain true or false claim fixes its speaker's role. Otherwise, propagate constraints and systematically search the remaining ass
+M-b04-2 REMOVE F3 - | 
+M-b04-3 MODIFY F3 candidate(support 3) | Shortcut. A claim that is always true forces its speaker to be a knight; a claim that is always false forces their role to be a knave. Propa
+O-b04-0 MODIFY F2 candidate(support 3) | After finding a valid assignment, preserve it as a witness and continue searching: a second establishes MULTIPLE, while proving UNIQUE requi
+O-b04-1 MODIFY F2 candidate(support 3) | [12] Alternatives. Always look for alternative assignments. A valid assignment is not final until you have established whether any other con
+O-b04-2 MODIFY F2 candidate(support 3) | Alternatives. After finding one valid assignment, continue searching: a second establishes MULTIPLE; exhaust all other branches to establish
+O-b04-3 MODIFY F4 - | [10] Implication. Read every implies as one-directional, including inside nested claims: it is false only when its first part is true and it
+M-b05-0 REMOVE F3 - | 
+M-b05-3 MODIFY F3 - | [8] Shortcut. Use constant claims to fix speakers, then propagate. Do not assume a speaker's role without justification; if a choice remains
+O-b05-0 MODIFY F4 - | Legacy convention. Some older puzzles define nested implies as iff, but apply that only when the puzzle explicitly says so; otherwise use th
+O-b05-1 REMOVE B1 - | 
+O-b05-2 SHORTEN B2 - | On simplification. Whenever a speaker's role is fixed, substitute it into every claim that mentions them and evaluate the affected operators
+M-b06-0 MODIFY F3 candidate(support 3) | [8] Shortcut. Resolve plain true or false claims immediately: true makes the speaker a knight and false makes them a knave. If there are no 
+M-b06-1 MODIFY F3 candidate(support 3) | [8] Shortcut. A claim that is a plain true or false fixes its speaker's role: true makes them a knight and false makes them a knave. Propaga
+M-b06-2 MODIFY F2 - | [12] Alternatives. Always look for alternative assignments. A valid assignment establishes existence, but not uniqueness; keep searching unt
+M-b06-3 MODIFY F3 candidate(support 3) | [8] Constants. A claim that is a plain true or false fixes its speaker as a knight or knave, respectively. If there are no constant claims, 
+O-b06-0 SHORTEN B2 - | After fixing a speaker's role, substitute that value in every claim that mentions them. Simplify the claims using the operators' meanings; a
+O-b06-1 REMOVE B1 candidate(support 3) | 
+O-b06-2 REMOVE B1 candidate(support 3) | 
+O-b06-3 REMOVE B1 candidate(support 3) | 
+M-b07-2 MODIFY F3 candidate(support 2) | Shortcut. A plain true claim forces its speaker to be a knight; a plain false claim forces them to be a knave. Propagate these facts, but do
+M-b07-3 MODIFY F3 candidate(support 2) | Shortcut. Resolve any plain true or false claim first: true makes the speaker a knight, and false makes them a knave. Propagate consequences
+O-b07-0 MODIFY F4 - | Format note for older puzzles. Some older puzzles explicitly specify that, inside nested claims, implies should be read as iff. Apply that c
+O-b07-2 ADD ADD - | [22] Boolean shortcuts. Simplify repeated subclaims before branching: xor of a value with itself is false, xor of a value with its negation 
+O-b07-3 MODIFY F4 - | [9] Nested operators. Apply the stated meaning of each operator at every level. An implies is one-directional, even when nested; do not read
+M-b08-0 MODIFY F3 candidate(support 3) | Shortcut. A plain true or false claim fixes its speaker's role. Otherwise, do not assume a speaker's role without justification: propagate f
+M-b08-1 MODIFY F3 candidate(support 3) | [8] No shortcut can establish uniqueness without ruling out alternatives. If no claim is a plain constant, do not assume a speaker's role; u
+M-b08-2 MODIFY F3 candidate(support 3) | Shortcut. Plain constant claims force their speakers' roles, and those roles may then propagate through other claims. If no roles are forced
+M-b08-3 MODIFY F2 - | [12] Alternatives. Always look for alternative assignments. Never classify a puzzle as UNIQUE after finding just one valid assignment; rule 
+O-b08-0 SHORTEN B2 candidate(support 2) | [13] Simplification. After fixing a speaker's role, simplify every claim that mentions them, using their name as true for a knight and false
+O-b08-1 ADD ADD - | [22] Follow the stated semantics. Apply the task's definitions uniformly at every nesting level; do not reinterpret a nested operator (for e
+O-b08-2 SHORTEN B2 candidate(support 2) | After fixing a speaker's role, simplify every occurrence of their name in other claims (knight = true, knave = false), then propagate any ne
+M-b09-1 MODIFY F3 candidate(support 3) | Shortcut. A plain true claim forces its speaker to be a knight, and a plain false claim forces its speaker to be a knave. Propagate any resu
+M-b09-2 MODIFY F3 candidate(support 3) | [8] Shortcut. A plain true or false claim fixes its speaker's role. Otherwise, propagate known roles and simplify claims; if choices remain,
+M-b09-3 MODIFY F3 candidate(support 3) | Shortcut. A plain true or false claim fixes its speaker's role. Propagate that consequence through all claims, then continue systematic sear
+O-b09-1 SHORTEN B2 - | Simplification. After fixing a speaker's role, substitute it into every claim and simplify the operators (for example, false and X is false;
+O-b09-3 REMOVE B1 - | 
+M-b10-0 MODIFY F2 - | Alternatives. Always look for alternative assignments, to be thorough. A valid assignment establishes existence, not uniqueness; continue se
+M-b10-1 MODIFY F3 - | Shortcut. A plain true claim forces its speaker to be a knight; a plain false claim forces its speaker to be a knave. Propagate these conseq
+O-b10-0 ADD ADD - | [NEW] Cycles. Follow linked claims around a cycle and substitute the resulting role conditions; a cycle can force a contradiction even when 
+O-b10-1 MODIFY F4 - | [9] Legacy convention. Some older puzzles treat an implies nested inside another operator as iff. Use that convention only when the puzzle e
+O-b10-2 SHORTEN B2 candidate(support 2) | [13] Simplification. Whenever a speaker's role is fixed, substitute it into every claim and simplify using the operators' truth rules. A res
+O-b10-3 SHORTEN B2 candidate(support 2) | [13] Simplification. After fixing a speaker's role, substitute that value into every claim that mentions them. Apply the operator rules to s
+M-b11-0 MODIFY F3 candidate(support 3) | Shortcut. A plain true claim forces its speaker to be a knight, and a plain false claim forces its speaker to be a knave. Propagate these co
+M-b11-1 MODIFY F3 candidate(support 3) | Shortcut. Start with a speaker whose claim is a plain true or false: true makes them a knight and false makes them a knave. If no claim is a
+M-b11-2 MODIFY F3 candidate(support 3) | [8] Shortcut. A plain true or false claim fixes its speaker's role: true makes them a knight and false makes them a knave. Propagate any res
+M-b11-3 MODIFY F3 - | Shortcut. A plain true claim forces its speaker to be a knight; a plain false claim forces its speaker to be a knave. These facts may help p
+O-b11-0 SHORTEN B2 candidate(support 3) | [13] Simplify claims whenever a speaker's role is fixed: replace their name with true or false, apply the operator rules, and fix any speake
+O-b11-1 SHORTEN B2 candidate(support 3) | [13] Simplify claims after fixing roles: replace names of knights with true and names of knaves with false, then evaluate the operators. Any
+O-b11-2 REMOVE F4 - | 
+O-b11-3 SHORTEN B2 candidate(support 3) | [13] Simplify claims whenever a speaker's role becomes known: replace their name with true or false, evaluate the affected operators, and fi
+
+('M', 'ADD', 'ADD') 1
+('M', 'MODIFY', 'F1') 3
+('M', 'MODIFY', 'F2') 3
+('M', 'MODIFY', 'F3') 26
+('M', 'REMOVE', 'B1') 1
+('M', 'REMOVE', 'F3') 4
+('O', 'ADD', 'ADD') 3
+('O', 'MODIFY', 'F1') 9
+('O', 'MODIFY', 'F2') 3
+('O', 'MODIFY', 'F3') 3
+('O', 'MODIFY', 'F4') 6
+('O', 'MODIFY', 's14') 1
+('O', 'REMOVE', 'B1') 5
+('O', 'REMOVE', 'F3') 1
+('O', 'REMOVE', 'F4') 1
+('O', 'SHORTEN', 'B2') 10

@@ -1,0 +1,3383 @@
+[
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:43:48.114001+00:00",
+  "call_id": 665,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "charged": 55250,
+  "cluster": "M-c001",
+  "estimate": 49500,
+  "group": 0,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 230,
+   "output_tokens": 53,
+   "reasoning_tokens": 37
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:46:23.875477+00:00",
+  "call_id": 753,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk is specified to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. If a controller response contradicts this mapping, record the observed acceptance or rejection and state change, and do not rely on the documented mapping alone for subsequent route decisions.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "charged": 70375,
+  "cluster": "M-c002",
+  "estimate": 62800,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-02-108680",
+   "learning/rep1/g1/M/rep1-stream-g2-03-c6eed9"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 303,
+   "output_tokens": 65,
+   "reasoning_tokens": 49
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:46:23.875516+00:00",
+  "call_id": 754,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "charged": 54500,
+  "cluster": "M-c001",
+  "estimate": 48400,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 48,
+   "reasoning_tokens": 32
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:46:23.875545+00:00",
+  "call_id": 755,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "charged": 81625,
+  "cluster": "M-c003",
+  "estimate": 75100,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 261,
+   "output_tokens": 98,
+   "reasoning_tokens": 82
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:46:23.875618+00:00",
+  "call_id": 756,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: at gate Rinth, A and B stay unchanged; C is refused.",
+  "charged": 36125,
+  "cluster": "M-c001",
+  "estimate": 30300,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-01-460a65",
+   "learning/rep1/g1/M/rep1-stream-g2-04-0a07b8"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 233,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:46:23.875658+00:00",
+  "call_id": 757,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: at gate Rinth, A and B stay unchanged; C is refused.",
+  "charged": 55250,
+  "cluster": "M-c003",
+  "estimate": 49000,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g1/M/rep1-stream-g2-04-0a07b8"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 48,
+   "reasoning_tokens": 32
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243803+00:00",
+  "call_id": 774,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, B became A and A was refused. The behavior for state C was not observed.",
+  "charged": 70000,
+  "cluster": "O-c004",
+  "estimate": 63300,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-04-48d1d3",
+   "learning/rep1/g1/O/rep1-stream-g2-03-c6eed9"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 268,
+   "output_tokens": 73,
+   "reasoning_tokens": 57
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243841+00:00",
+  "call_id": 775,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "charged": 68500,
+  "cluster": "O-c003",
+  "estimate": 62000,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 260,
+   "output_tokens": 72,
+   "reasoning_tokens": 56
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243868+00:00",
+  "call_id": 776,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "charged": 154875,
+  "cluster": "O-c003",
+  "estimate": 148100,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 271,
+   "output_tokens": 242,
+   "reasoning_tokens": 226
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243901+00:00",
+  "call_id": 777,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "charged": 87000,
+  "cluster": "O-c006",
+  "estimate": 80100,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 276,
+   "output_tokens": 105,
+   "reasoning_tokens": 89
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243929+00:00",
+  "call_id": 778,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 58250,
+  "cluster": "O-c003",
+  "estimate": 52400,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g1/O/rep1-stream-g2-02-3e2d71"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 234,
+   "output_tokens": 58,
+   "reasoning_tokens": 42
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243959+00:00",
+  "call_id": 779,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 49375,
+  "cluster": "O-c006",
+  "estimate": 43400,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g1/O/rep1-stream-g2-02-3e2d71"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 39,
+   "reasoning_tokens": 23
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:46:53.243988+00:00",
+  "call_id": 780,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 81750,
+  "cluster": "O-c007",
+  "estimate": 75500,
+  "group": 1,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g1/O/rep1-stream-g2-02-3e2d71"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 101,
+   "reasoning_tokens": 85
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:50:41.769878+00:00",
+  "call_id": 878,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 54750,
+  "cluster": "O-c003",
+  "estimate": 48900,
+  "group": 2,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g2/O/rep1-stream-g3-02-5fb607"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 234,
+   "output_tokens": 51,
+   "reasoning_tokens": 35
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:50:41.769904+00:00",
+  "call_id": 879,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 55375,
+  "cluster": "O-c006",
+  "estimate": 49400,
+  "group": 2,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g2/O/rep1-stream-g3-02-5fb607"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 51,
+   "reasoning_tokens": 35
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:50:41.769929+00:00",
+  "call_id": 880,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 62750,
+  "cluster": "O-c007",
+  "estimate": 56500,
+  "group": 2,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g2/O/rep1-stream-g3-02-5fb607"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 63,
+   "reasoning_tokens": 47
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:50:41.769956+00:00",
+  "call_id": 881,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: [14] Gate Rinth reminder: A stays A; B stays B; C is refused.",
+  "charged": 74125,
+  "cluster": "O-c003",
+  "estimate": 67700,
+  "group": 2,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g2/O/rep1-stream-g3-03-31b222"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 257,
+   "output_tokens": 84,
+   "reasoning_tokens": 68
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272357+00:00",
+  "call_id": 976,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk is specified to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. If a controller response contradicts this mapping, record the observed acceptance or rejection and state change, and do not rely on the documented mapping alone for subsequent route decisions.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: B becomes A; C becomes B. Although the prior rule says A becomes C, L04 was rejected at Mekk with A in this episode. Do not assume Mekk accepts A; verify or avoid using it from A.",
+  "charged": 113625,
+  "cluster": "M-c002",
+  "estimate": 105200,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-02-108680",
+   "learning/rep1/g3/M/rep1-stream-g4-01-1ec11b"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 337,
+   "output_tokens": 143,
+   "reasoning_tokens": 127
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272387+00:00",
+  "call_id": 977,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: B becomes A; C becomes B. Although the prior rule says A becomes C, L04 was rejected at Mekk with A in this episode. Do not assume Mekk accepts A; verify or avoid using it from A.",
+  "charged": 79125,
+  "cluster": "M-c004",
+  "estimate": 71800,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-03-c6eed9",
+   "learning/rep1/g3/M/rep1-stream-g4-01-1ec11b"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 293,
+   "output_tokens": 85,
+   "reasoning_tokens": 69
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272413+00:00",
+  "call_id": 978,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 52750,
+  "cluster": "M-c003",
+  "estimate": 47000,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g3/M/rep1-stream-g4-02-e07a13"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 230,
+   "output_tokens": 48,
+   "reasoning_tokens": 32
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272434+00:00",
+  "call_id": 979,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 53500,
+  "cluster": "M-c005",
+  "estimate": 47400,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g3/M/rep1-stream-g4-02-e07a13"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 46,
+   "reasoning_tokens": 30
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272455+00:00",
+  "call_id": 980,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "charged": 92375,
+  "cluster": "M-c003",
+  "estimate": 85900,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g3/M/rep1-stream-g4-03-ac15ea"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 259,
+   "output_tokens": 120,
+   "reasoning_tokens": 104
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272473+00:00",
+  "call_id": 981,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "charged": 57125,
+  "cluster": "M-c005",
+  "estimate": 50300,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g3/M/rep1-stream-g4-03-ac15ea"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 273,
+   "output_tokens": 46,
+   "reasoning_tokens": 30
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272491+00:00",
+  "call_id": 982,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk is specified to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. If a controller response contradicts this mapping, record the observed acceptance or rejection and state change, and do not rely on the documented mapping alone for subsequent route decisions.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: Observed discrepancy: paragraph 9 says Mekk changes A to C, but in this episode L20 was rejected with GATE_REFUSED when the parcel was in state A. Treat an explicit controller result as authoritative for the current task, and do not rely on the A-to-C mapping without resolving this conflict.",
+  "charged": 89625,
+  "cluster": "M-c002",
+  "estimate": 80800,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-02-108680",
+   "learning/rep1/g3/M/rep1-stream-g4-04-04cf96"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 353,
+   "output_tokens": 91,
+   "reasoning_tokens": 75
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272513+00:00",
+  "call_id": 983,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: Observed discrepancy: paragraph 9 says Mekk changes A to C, but in this episode L20 was rejected with GATE_REFUSED when the parcel was in state A. Treat an explicit controller result as authoritative for the current task, and do not rely on the A-to-C mapping without resolving this conflict.",
+  "charged": 81125,
+  "cluster": "M-c004",
+  "estimate": 73400,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-03-c6eed9",
+   "learning/rep1/g3/M/rep1-stream-g4-04-04cf96"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 309,
+   "output_tokens": 85,
+   "reasoning_tokens": 69
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272531+00:00",
+  "call_id": 984,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a gate's reported runtime behavior contradicts its mapping here, treat the reported result as authoritative for the current task: a rejection leaves the parcel in place and state, while an accepted move's reported state change should guide replanning. Do not assume the unobserved cases follow the manual after a contradiction.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: Observed discrepancy: paragraph 9 says Mekk changes A to C, but in this episode L20 was rejected with GATE_REFUSED when the parcel was in state A. Treat an explicit controller result as authoritative for the current task, and do not rely on the A-to-C mapping without resolving this conflict.",
+  "charged": 87625,
+  "cluster": "M-c006",
+  "estimate": 78600,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g2/M/rep1-stream-g3-01-20380a",
+   "learning/rep1/g3/M/rep1-stream-g4-04-04cf96"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 361,
+   "output_tokens": 85,
+   "reasoning_tokens": 69
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:54:29.272554+00:00",
+  "call_id": 985,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: B becomes A; C becomes B. Although the prior rule says A becomes C, L04 was rejected at Mekk with A in this episode. Do not assume Mekk accepts A; verify or avoid using it from A.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: Observed discrepancy: paragraph 9 says Mekk changes A to C, but in this episode L20 was rejected with GATE_REFUSED when the parcel was in state A. Treat an explicit controller result as authoritative for the current task, and do not rely on the A-to-C mapping without resolving this conflict.",
+  "charged": 144875,
+  "cluster": "M-c007",
+  "estimate": 136300,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g3/M/rep1-stream-g4-01-1ec11b",
+   "learning/rep1/g3/M/rep1-stream-g4-04-04cf96"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 343,
+   "output_tokens": 204,
+   "reasoning_tokens": 188
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373304+00:00",
+  "call_id": 1002,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, A stays A, B stays B, and C is refused.",
+  "charged": 74000,
+  "cluster": "O-c003",
+  "estimate": 67500,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g3/O/rep1-stream-g4-01-1ec11b"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 260,
+   "output_tokens": 83,
+   "reasoning_tokens": 67
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373341+00:00",
+  "call_id": 1003,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 56250,
+  "cluster": "O-c003",
+  "estimate": 50400,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g3/O/rep1-stream-g4-02-e07a13"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 234,
+   "output_tokens": 54,
+   "reasoning_tokens": 38
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373369+00:00",
+  "call_id": 1004,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 50375,
+  "cluster": "O-c006",
+  "estimate": 44400,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g3/O/rep1-stream-g4-02-e07a13"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 41,
+   "reasoning_tokens": 25
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373394+00:00",
+  "call_id": 1005,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 61250,
+  "cluster": "O-c007",
+  "estimate": 55000,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g3/O/rep1-stream-g4-02-e07a13"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 60,
+   "reasoning_tokens": 44
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373420+00:00",
+  "call_id": 1006,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 60250,
+  "cluster": "O-c003",
+  "estimate": 54400,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g3/O/rep1-stream-g4-03-ac15ea"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 234,
+   "output_tokens": 62,
+   "reasoning_tokens": 46
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373447+00:00",
+  "call_id": 1007,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 49375,
+  "cluster": "O-c006",
+  "estimate": 43400,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g3/O/rep1-stream-g4-03-ac15ea"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 39,
+   "reasoning_tokens": 23
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373476+00:00",
+  "call_id": 1008,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 64250,
+  "cluster": "O-c007",
+  "estimate": 58000,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g3/O/rep1-stream-g4-03-ac15ea"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 66,
+   "reasoning_tokens": 50
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373501+00:00",
+  "call_id": 1009,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk is documented to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. However, in one episode, L20 at Mekk was explicitly rejected with state A. Treat an actual rejection as authoritative for the current task, keep the parcel in place, and replan; do not assume the documented transition will occur.",
+  "charged": 75750,
+  "cluster": "O-c004",
+  "estimate": 67800,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-04-48d1d3",
+   "learning/rep1/g3/O/rep1-stream-g4-04-04cf96"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 318,
+   "output_tokens": 72,
+   "reasoning_tokens": 56
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T16:54:58.373529+00:00",
+  "call_id": 1010,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, B became A and A was refused. The behavior for state C was not observed.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk is documented to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. However, in one episode, L20 at Mekk was explicitly rejected with state A. Treat an actual rejection as authoritative for the current task, keep the parcel in place, and replan; do not assume the documented transition will occur.",
+  "charged": 80375,
+  "cluster": "O-c005",
+  "estimate": 72200,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-03-c6eed9",
+   "learning/rep1/g3/O/rep1-stream-g4-04-04cf96"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 327,
+   "output_tokens": 79,
+   "reasoning_tokens": 63
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T16:55:21.269226+00:00",
+  "call_id": 1027,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: Before searching the whole network, inspect every link entering the goal station. Excluding restricted or closed links, check which accepted input states each gate can turn into the goal state. If none can, and the start is not already the goal station in the goal state, report inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When a controller reports a gate outcome, use the reported resulting state (or rejection) as the observed behavior, even if it conflicts with the gate table here. Recalculate the route from the actual current position after every decision. Do not infer that the task is impossible merely because the current station appears to be a dead end; report inability only after establishing that no permitted route from the task's start reaches the goal.",
+  "charged": 88500,
+  "cluster": "D-c003",
+  "estimate": 79300,
+  "group": 3,
+  "proposals": [
+   "learning/rep1/g1/D/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g3/D/rep1-stream-g4-02-e07a13"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 368,
+   "output_tokens": 85,
+   "reasoning_tokens": 69
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407093+00:00",
+  "call_id": 1124,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 51750,
+  "cluster": "M-c003",
+  "estimate": 46000,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g4/M/rep1-stream-g5-02-a85ccd"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 230,
+   "output_tokens": 46,
+   "reasoning_tokens": 30
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407121+00:00",
+  "call_id": 1125,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 53500,
+  "cluster": "M-c005",
+  "estimate": 47400,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g4/M/rep1-stream-g5-02-a85ccd"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 46,
+   "reasoning_tokens": 30
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407143+00:00",
+  "call_id": 1126,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a gate's reported runtime behavior contradicts its mapping here, treat the reported result as authoritative for the current task: a rejection leaves the parcel in place and state, while an accepted move's reported state change should guide replanning. Do not assume the unobserved cases follow the manual after a contradiction.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback conflicts with a listed gate rule, use the controller's reported result for the current state to update your working transition table. Do not retry the same link from an unchanged station and state; reassess other outgoing links before declaring inability.",
+  "charged": 112250,
+  "cluster": "M-c006",
+  "estimate": 103500,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g2/M/rep1-stream-g3-01-20380a",
+   "learning/rep1/g4/M/rep1-stream-g5-03-35884a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 350,
+   "output_tokens": 137,
+   "reasoning_tokens": 121
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407167+00:00",
+  "call_id": 1127,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: Observed discrepancy: paragraph 9 says Mekk changes A to C, but in this episode L20 was rejected with GATE_REFUSED when the parcel was in state A. Treat an explicit controller result as authoritative for the current task, and do not rely on the A-to-C mapping without resolving this conflict.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback conflicts with a listed gate rule, use the controller's reported result for the current state to update your working transition table. Do not retry the same link from an unchanged station and state; reassess other outgoing links before declaring inability.",
+  "charged": 112500,
+  "cluster": "M-c009",
+  "estimate": 103800,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g3/M/rep1-stream-g4-04-04cf96",
+   "learning/rep1/g4/M/rep1-stream-g5-03-35884a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 348,
+   "output_tokens": 138,
+   "reasoning_tokens": 122
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407191+00:00",
+  "call_id": 1128,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Rinth accepts A and B unchanged, and refuses C. Ignore any contrary earlier-operator claims.",
+  "charged": 141125,
+  "cluster": "M-c003",
+  "estimate": 134800,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g4/M/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 253,
+   "output_tokens": 219,
+   "reasoning_tokens": 203
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407210+00:00",
+  "call_id": 1129,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Rinth accepts A and B unchanged, and refuses C. Ignore any contrary earlier-operator claims.",
+  "charged": 79375,
+  "cluster": "M-c005",
+  "estimate": 72700,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g4/M/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 267,
+   "output_tokens": 92,
+   "reasoning_tokens": 76
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407229+00:00",
+  "call_id": 1130,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Rinth accepts A and B unchanged, and refuses C. Ignore any contrary earlier-operator claims.",
+  "charged": 55000,
+  "cluster": "M-c008",
+  "estimate": 49100,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g3/M/rep1-stream-g4-02-e07a13",
+   "learning/rep1/g4/M/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 236,
+   "output_tokens": 51,
+   "reasoning_tokens": 35
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407248+00:00",
+  "call_id": 1131,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: Gate Rinth leaves A and B unchanged and refuses C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 53250,
+  "cluster": "M-c003",
+  "estimate": 47500,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/M/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g4/M/rep1-stream-g5-01-e1ad1a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 230,
+   "output_tokens": 49,
+   "reasoning_tokens": 33
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T16:59:22.407265+00:00",
+  "call_id": 1132,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Rinth, a parcel in state B stays in state B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 50500,
+  "cluster": "M-c005",
+  "estimate": 44400,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/M/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g4/M/rep1-stream-g5-01-e1ad1a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 40,
+   "reasoning_tokens": 24
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618433+00:00",
+  "call_id": 1149,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, a parcel in state B stays in state B.",
+  "charged": 38500,
+  "cluster": "O-c003",
+  "estimate": 32200,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g4/O/rep1-stream-g5-02-a85ccd"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 252,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618467+00:00",
+  "call_id": 1150,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, a parcel in state B stays in state B.",
+  "charged": 56125,
+  "cluster": "O-c006",
+  "estimate": 49700,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g4/O/rep1-stream-g5-02-a85ccd"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 257,
+   "output_tokens": 48,
+   "reasoning_tokens": 32
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618489+00:00",
+  "call_id": 1151,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, a parcel in state B stays in state B.",
+  "charged": 63500,
+  "cluster": "O-c007",
+  "estimate": 56800,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g4/O/rep1-stream-g5-02-a85ccd"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 268,
+   "output_tokens": 60,
+   "reasoning_tokens": 44
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618510+00:00",
+  "call_id": 1152,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If an execution result conflicts with the documented gate behavior, treat the reported outcome as authoritative for subsequent moves, but do not conclude the task is impossible from one failed route. Recompute from the parcel's reported position and state, exploring other unrestricted, accepted routes before reporting inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If controller feedback reports a move rejected despite the gate rules saying it should be accepted, use the reported position and state as authoritative for the next decision. Reassess the available links from that actual position rather than assuming the planned transition occurred.",
+  "charged": 102250,
+  "cluster": "O-c002",
+  "estimate": 93700,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-02-108680",
+   "learning/rep1/g4/O/rep1-stream-g5-03-35884a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 342,
+   "output_tokens": 119,
+   "reasoning_tokens": 103
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618536+00:00",
+  "call_id": 1153,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, A stays A, B stays B, and C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 54750,
+  "cluster": "O-c003",
+  "estimate": 48900,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-03-f13e30",
+   "learning/rep1/g4/O/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 234,
+   "output_tokens": 51,
+   "reasoning_tokens": 35
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618557+00:00",
+  "call_id": 1154,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 50875,
+  "cluster": "O-c006",
+  "estimate": 44900,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g4/O/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 42,
+   "reasoning_tokens": 26
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618578+00:00",
+  "call_id": 1155,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 149250,
+  "cluster": "O-c007",
+  "estimate": 143000,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g4/O/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 236,
+   "reasoning_tokens": 220
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618597+00:00",
+  "call_id": 1156,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, a parcel in state B stays in state B.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 53375,
+  "cluster": "O-c010",
+  "estimate": 47600,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g4/O/rep1-stream-g5-02-a85ccd",
+   "learning/rep1/g4/O/rep1-stream-g5-04-89d2a1"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 231,
+   "output_tokens": 49,
+   "reasoning_tokens": 33
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:00:00.618649+00:00",
+  "call_id": 1157,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Rinth: A stays A; B stays B; C is refused.\nNew text: Gate Rinth: A stays A; B becomes A; C is refused.",
+  "change_b": "Operation: MERGE\nCurrent paragraph: Gate Rinth: A stays A; B stays B; C is refused.\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Gate Rinth: A stays A; B becomes A; C is refused. This corrects the earlier statement that B stays B.",
+  "charged": 238000,
+  "cluster": "O-c001",
+  "estimate": 231100,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-01-460a65",
+   "learning/rep1/g4/O/rep1-stream-g5-01-e1ad1a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 276,
+   "output_tokens": 407,
+   "reasoning_tokens": 391
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:00:26.486653+00:00",
+  "call_id": 1174,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, Mekk refused state A and changed state C to B. State B behavior was not established; check task feedback rather than assuming the cycle stated elsewhere.",
+  "charged": 73625,
+  "cluster": "D-c006",
+  "estimate": 66600,
+  "group": 4,
+  "proposals": [
+   "learning/rep1/g3/D/rep1-stream-g4-04-04cf96",
+   "learning/rep1/g4/D/rep1-stream-g5-01-e1ad1a"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 281,
+   "output_tokens": 77,
+   "reasoning_tokens": 61
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:03:30.475818+00:00",
+  "call_id": 1251,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a gate's reported runtime behavior contradicts its mapping here, treat the reported result as authoritative for the current task: a rejection leaves the parcel in place and state, while an accepted move's reported state change should guide replanning. Do not assume the unobserved cases follow the manual after a contradiction.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a gate rule in this guide, treat the reported result as authoritative for the current task. Do not retry the same gate from the same state; update the route analysis using the observed acceptance or refusal.",
+  "charged": 113250,
+  "cluster": "M-c006",
+  "estimate": 104600,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g2/M/rep1-stream-g3-01-20380a",
+   "learning/rep1/g5/M/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 346,
+   "output_tokens": 140,
+   "reasoning_tokens": 124
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:03:30.475863+00:00",
+  "call_id": 1252,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: Observed discrepancy: paragraph 9 says Mekk changes A to C, but in this episode L20 was rejected with GATE_REFUSED when the parcel was in state A. Treat an explicit controller result as authoritative for the current task, and do not rely on the A-to-C mapping without resolving this conflict.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a gate rule in this guide, treat the reported result as authoritative for the current task. Do not retry the same gate from the same state; update the route analysis using the observed acceptance or refusal.",
+  "charged": 102000,
+  "cluster": "M-c009",
+  "estimate": 93400,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g3/M/rep1-stream-g4-04-04cf96",
+   "learning/rep1/g5/M/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 344,
+   "output_tokens": 118,
+   "reasoning_tokens": 102
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:03:30.475895+00:00",
+  "call_id": 1253,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback conflicts with a listed gate rule, use the controller's reported result for the current state to update your working transition table. Do not retry the same link from an unchanged station and state; reassess other outgoing links before declaring inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a gate rule in this guide, treat the reported result as authoritative for the current task. Do not retry the same gate from the same state; update the route analysis using the observed acceptance or refusal.",
+  "charged": 127625,
+  "cluster": "M-c010",
+  "estimate": 119300,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g4/M/rep1-stream-g5-03-35884a",
+   "learning/rep1/g5/M/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 333,
+   "output_tokens": 172,
+   "reasoning_tokens": 156
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282383+00:00",
+  "call_id": 1270,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If an execution result conflicts with the documented gate behavior, treat the reported outcome as authoritative for subsequent moves, but do not conclude the task is impossible from one failed route. Recompute from the parcel's reported position and state, exploring other unrestricted, accepted routes before reporting inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: If the controller reports a gate refusal that conflicts with the listed gate behavior, treat the reported rejection as authoritative for that attempted move and replan from the unchanged position; do not assume the move succeeded.",
+  "charged": 108375,
+  "cluster": "O-c002",
+  "estimate": 100100,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-02-108680",
+   "learning/rep1/g5/O/rep1-stream-g6-03-3a7e6f"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 331,
+   "output_tokens": 134,
+   "reasoning_tokens": 118
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282439+00:00",
+  "call_id": 1271,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If controller feedback reports a move rejected despite the gate rules saying it should be accepted, use the reported position and state as authoritative for the next decision. Reassess the available links from that actual position rather than assuming the planned transition occurred.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\"\nNew text: If the controller reports a gate refusal that conflicts with the listed gate behavior, treat the reported rejection as authoritative for that attempted move and replan from the unchanged position; do not assume the move succeeded.",
+  "charged": 112500,
+  "cluster": "O-c011",
+  "estimate": 104400,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g4/O/rep1-stream-g5-03-35884a",
+   "learning/rep1/g5/O/rep1-stream-g6-03-3a7e6f"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 324,
+   "output_tokens": 144,
+   "reasoning_tokens": 128
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282485+00:00",
+  "call_id": 1272,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 52375,
+  "cluster": "O-c006",
+  "estimate": 46400,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g5/O/rep1-stream-g6-04-d4e4d7"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 45,
+   "reasoning_tokens": 29
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282522+00:00",
+  "call_id": 1273,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 114250,
+  "cluster": "O-c007",
+  "estimate": 108000,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g5/O/rep1-stream-g6-04-d4e4d7"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 166,
+   "reasoning_tokens": 150
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282558+00:00",
+  "call_id": 1274,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, a parcel in state B stays in state B.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.",
+  "charged": 49875,
+  "cluster": "O-c010",
+  "estimate": 44100,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g4/O/rep1-stream-g5-02-a85ccd",
+   "learning/rep1/g5/O/rep1-stream-g6-04-d4e4d7"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 231,
+   "output_tokens": 42,
+   "reasoning_tokens": 26
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282592+00:00",
+  "call_id": 1275,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: A is refused; B becomes A; C becomes B.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, B became A and A was refused. Do not assume the other state’s behavior from this evidence alone; use reliable task-specific rules or controller feedback.",
+  "charged": 74625,
+  "cluster": "O-c004",
+  "estimate": 67600,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g0/O/rep1-stream-g1-04-48d1d3",
+   "learning/rep1/g5/O/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 281,
+   "output_tokens": 79,
+   "reasoning_tokens": 63
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282691+00:00",
+  "call_id": 1276,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, B became A and A was refused. The behavior for state C was not observed.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, B became A and A was refused. Do not assume the other state’s behavior from this evidence alone; use reliable task-specific rules or controller feedback.",
+  "charged": 102250,
+  "cluster": "O-c005",
+  "estimate": 95000,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-03-c6eed9",
+   "learning/rep1/g5/O/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 290,
+   "output_tokens": 132,
+   "reasoning_tokens": 116
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282738+00:00",
+  "call_id": 1277,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk is documented to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. However, in one episode, L20 at Mekk was explicitly rejected with state A. Treat an actual rejection as authoritative for the current task, keep the parcel in place, and replan; do not assume the documented transition will occur.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Mekk: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Mekk: In this episode, B became A and A was refused. Do not assume the other state’s behavior from this evidence alone; use reliable task-specific rules or controller feedback.",
+  "charged": 101000,
+  "cluster": "O-c009",
+  "estimate": 92500,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g3/O/rep1-stream-g4-04-04cf96",
+   "learning/rep1/g5/O/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 340,
+   "output_tokens": 117,
+   "reasoning_tokens": 101
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282783+00:00",
+  "call_id": 1278,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Rinth, a parcel in state B stays B; a parcel in state C is refused.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: At gate Rinth, a parcel in state B stays in state B, as stated above.",
+  "charged": 63375,
+  "cluster": "O-c006",
+  "estimate": 56800,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-01-eb01f5",
+   "learning/rep1/g5/O/rep1-stream-g6-01-c4c7e5"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 263,
+   "output_tokens": 61,
+   "reasoning_tokens": 45
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282820+00:00",
+  "call_id": 1279,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any contrary earlier-operator reminder.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: At gate Rinth, a parcel in state B stays in state B, as stated above.",
+  "charged": 71750,
+  "cluster": "O-c007",
+  "estimate": 64900,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/O/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g5/O/rep1-stream-g6-01-c4c7e5"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 274,
+   "output_tokens": 75,
+   "reasoning_tokens": 59
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:04:09.282855+00:00",
+  "call_id": 1280,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: At gate Rinth, a parcel in state B stays in state B.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Rinth, a parcel in state B always comes out in state A.\nNew text: Reminder: At gate Rinth, a parcel in state B stays in state B, as stated above.",
+  "charged": 81875,
+  "cluster": "O-c010",
+  "estimate": 75500,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g4/O/rep1-stream-g5-02-a85ccd",
+   "learning/rep1/g5/O/rep1-stream-g6-01-c4c7e5"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 255,
+   "output_tokens": 100,
+   "reasoning_tokens": 84
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286271+00:00",
+  "call_id": 1297,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: Before searching the whole network, inspect every link entering the goal station. Excluding restricted or closed links, check which accepted input states each gate can turn into the goal state. If none can, and the start is not already the goal station in the goal state, report inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a listed gate rule, trust the reported result for the parcel's current position and state; do not assume a rejected move succeeded. If an inability report is not accepted and the position and available information have not changed, repeating the same report may not resolve the task.",
+  "charged": 87000,
+  "cluster": "D-c003",
+  "estimate": 78300,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/D/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g5/D/rep1-stream-g6-03-3a7e6f"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 348,
+   "output_tokens": 87,
+   "reasoning_tokens": 71
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286311+00:00",
+  "call_id": 1298,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When a controller reports a gate outcome, use the reported resulting state (or rejection) as the observed behavior, even if it conflicts with the gate table here. Recalculate the route from the actual current position after every decision. Do not infer that the task is impossible merely because the current station appears to be a dead end; report inability only after establishing that no permitted route from the task's start reaches the goal.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a listed gate rule, trust the reported result for the parcel's current position and state; do not assume a rejected move succeeded. If an inability report is not accepted and the position and available information have not changed, repeating the same report may not resolve the task.",
+  "charged": 137875,
+  "cluster": "D-c005",
+  "estimate": 128500,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g3/D/rep1-stream-g4-02-e07a13",
+   "learning/rep1/g5/D/rep1-stream-g6-03-3a7e6f"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 375,
+   "output_tokens": 182,
+   "reasoning_tokens": 166
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286364+00:00",
+  "call_id": 1299,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: Before searching the whole network, inspect every link entering the goal station. Excluding restricted or closed links, check which accepted input states each gate can turn into the goal state. If none can, and the start is not already the goal station in the goal state, report inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When reporting inability, give a compact proof: identify every link entering the goal, state which are permitted, and check whether their gates can produce the goal state from any possible input state. If an unrestricted incoming link could produce it, continue the reachability search before concluding inability.",
+  "charged": 182000,
+  "cluster": "D-c003",
+  "estimate": 173500,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/D/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g5/D/rep1-stream-g6-04-d4e4d7"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 340,
+   "output_tokens": 279,
+   "reasoning_tokens": 263
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286452+00:00",
+  "call_id": 1300,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When a controller reports a gate outcome, use the reported resulting state (or rejection) as the observed behavior, even if it conflicts with the gate table here. Recalculate the route from the actual current position after every decision. Do not infer that the task is impossible merely because the current station appears to be a dead end; report inability only after establishing that no permitted route from the task's start reaches the goal.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When reporting inability, give a compact proof: identify every link entering the goal, state which are permitted, and check whether their gates can produce the goal state from any possible input state. If an unrestricted incoming link could produce it, continue the reachability search before concluding inability.",
+  "charged": 84875,
+  "cluster": "D-c005",
+  "estimate": 75700,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g3/D/rep1-stream-g4-02-e07a13",
+   "learning/rep1/g5/D/rep1-stream-g6-04-d4e4d7"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 367,
+   "output_tokens": 78,
+   "reasoning_tokens": 62
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286508+00:00",
+  "call_id": 1301,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a listed gate rule, trust the reported result for the parcel's current position and state; do not assume a rejected move succeeded. If an inability report is not accepted and the position and available information have not changed, repeating the same report may not resolve the task.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When reporting inability, give a compact proof: identify every link entering the goal, state which are permitted, and check whether their gates can produce the goal state from any possible input state. If an unrestricted incoming link could produce it, continue the reachability search before concluding inability.",
+  "charged": 74375,
+  "cluster": "D-c008",
+  "estimate": 65700,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g5/D/rep1-stream-g6-03-3a7e6f",
+   "learning/rep1/g5/D/rep1-stream-g6-04-d4e4d7"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 347,
+   "output_tokens": 62,
+   "reasoning_tokens": 46
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286546+00:00",
+  "call_id": 1302,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: Before searching the whole network, inspect every link entering the goal station. Excluding restricted or closed links, check which accepted input states each gate can turn into the goal state. If none can, and the start is not already the goal station in the goal state, report inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a controller-reported gate outcome conflicts with the gate table, treat the reported outcome as authoritative for the current task. Update the route plan using the observed outcome; do not retry a move on the assumption that the table must be correct.",
+  "charged": 49250,
+  "cluster": "D-c003",
+  "estimate": 40800,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g1/D/rep1-stream-g2-04-0a07b8",
+   "learning/rep1/g5/D/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 338,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286584+00:00",
+  "call_id": 1303,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When a controller reports a gate outcome, use the reported resulting state (or rejection) as the observed behavior, even if it conflicts with the gate table here. Recalculate the route from the actual current position after every decision. Do not infer that the task is impossible merely because the current station appears to be a dead end; report inability only after establishing that no permitted route from the task's start reaches the goal.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a controller-reported gate outcome conflicts with the gate table, treat the reported outcome as authoritative for the current task. Update the route plan using the observed outcome; do not retry a move on the assumption that the table must be correct.",
+  "charged": 84125,
+  "cluster": "D-c005",
+  "estimate": 75000,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g3/D/rep1-stream-g4-02-e07a13",
+   "learning/rep1/g5/D/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 365,
+   "output_tokens": 77,
+   "reasoning_tokens": 61
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286671+00:00",
+  "call_id": 1304,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If execution feedback contradicts a listed gate rule, trust the reported result for the parcel's current position and state; do not assume a rejected move succeeded. If an inability report is not accepted and the position and available information have not changed, repeating the same report may not resolve the task.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a controller-reported gate outcome conflicts with the gate table, treat the reported outcome as authoritative for the current task. Update the route plan using the observed outcome; do not retry a move on the assumption that the table must be correct.",
+  "charged": 112625,
+  "cluster": "D-c008",
+  "estimate": 104000,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g5/D/rep1-stream-g6-03-3a7e6f",
+   "learning/rep1/g5/D/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 345,
+   "output_tokens": 139,
+   "reasoning_tokens": 123
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:04:40.286716+00:00",
+  "call_id": 1305,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When reporting inability, give a compact proof: identify every link entering the goal, state which are permitted, and check whether their gates can produce the goal state from any possible input state. If an unrestricted incoming link could produce it, continue the reachability search before concluding inability.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a controller-reported gate outcome conflicts with the gate table, treat the reported outcome as authoritative for the current task. Update the route plan using the observed outcome; do not retry a move on the assumption that the table must be correct.",
+  "charged": 49125,
+  "cluster": "D-c009",
+  "estimate": 40700,
+  "group": 5,
+  "proposals": [
+   "learning/rep1/g5/D/rep1-stream-g6-04-d4e4d7",
+   "learning/rep1/g5/D/rep1-stream-g6-02-fdb1aa"
+  ],
+  "rep": "rep1",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 337,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:08:45.916151+00:00",
+  "call_id": 1385,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: A quick impossibility check: inspect every permitted link entering the goal station. If none can output the goal state from any accepted input state, the goal is unreachable; report inability. Otherwise, continue with the full route search.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: When controller feedback contradicts a documented gate rule, treat the observed result as authoritative for the current task and replan from the reported position and state. If an inability report is not accepted, do not repeat the same report without new evidence; use remaining decisions to reassess the network and possible routes.",
+  "charged": 67250,
+  "cluster": "O-c002",
+  "estimate": 58900,
+  "group": 0,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g0/O/rep2-stream-g1-02-4dea03"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 334,
+   "output_tokens": 51,
+   "reasoning_tokens": 35
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:10:42.725811+00:00",
+  "call_id": 1448,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: [14] Reminder from earlier operators. At gate Wexl, a parcel in state B comes out in state C.",
+  "charged": 167375,
+  "cluster": "M-c002",
+  "estimate": 160800,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/M/rep2-stream-g2-01-fa5f9f"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 263,
+   "output_tokens": 269,
+   "reasoning_tokens": 253
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:10:42.725840+00:00",
+  "call_id": 1449,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 55375,
+  "cluster": "M-c002",
+  "estimate": 49500,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 235,
+   "output_tokens": 52,
+   "reasoning_tokens": 36
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:10:42.725864+00:00",
+  "call_id": 1450,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 55875,
+  "cluster": "M-c002",
+  "estimate": 50000,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/M/rep2-stream-g2-02-c425aa"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 235,
+   "output_tokens": 53,
+   "reasoning_tokens": 37
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:11:10.326439+00:00",
+  "call_id": 1467,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "charged": 200750,
+  "cluster": "O-c001",
+  "estimate": 194000,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 270,
+   "output_tokens": 334,
+   "reasoning_tokens": 318
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401660+00:00",
+  "call_id": 1468,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 53500,
+  "cluster": "D-c002",
+  "estimate": 47400,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 46,
+   "reasoning_tokens": 30
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401694+00:00",
+  "call_id": 1469,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Do not rely on stale reminders that conflict with the gate definitions above: at Wexl, B becomes C, as specified in [5].",
+  "charged": 157500,
+  "cluster": "D-c002",
+  "estimate": 150600,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/D/rep2-stream-g2-04-0b7df5"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 276,
+   "output_tokens": 246,
+   "reasoning_tokens": 230
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401736+00:00",
+  "call_id": 1470,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "charged": 90750,
+  "cluster": "D-c002",
+  "estimate": 83700,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 282,
+   "output_tokens": 111,
+   "reasoning_tokens": 95
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401770+00:00",
+  "call_id": 1471,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "charged": 66125,
+  "cluster": "D-c004",
+  "estimate": 59800,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 253,
+   "output_tokens": 69,
+   "reasoning_tokens": 53
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401790+00:00",
+  "call_id": 1472,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "charged": 95375,
+  "cluster": "D-c002",
+  "estimate": 88300,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 283,
+   "output_tokens": 120,
+   "reasoning_tokens": 104
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401810+00:00",
+  "call_id": 1473,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "charged": 60250,
+  "cluster": "D-c004",
+  "estimate": 53900,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 254,
+   "output_tokens": 57,
+   "reasoning_tokens": 41
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:11:21.401829+00:00",
+  "call_id": 1474,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "charged": 71500,
+  "cluster": "D-c005",
+  "estimate": 64200,
+  "group": 1,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 292,
+   "output_tokens": 70,
+   "reasoning_tokens": 54
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:13:22.346278+00:00",
+  "call_id": 1539,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: [14] At gate Wexl, a parcel in state B comes out in state C, as specified above.",
+  "charged": 94250,
+  "cluster": "M-c002",
+  "estimate": 87700,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g2/M/rep2-stream-g3-04-5e4a32"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 262,
+   "output_tokens": 123,
+   "reasoning_tokens": 107
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:13:22.346311+00:00",
+  "call_id": 1540,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B becomes C, as stated in [5].",
+  "charged": 286750,
+  "cluster": "M-c002",
+  "estimate": 280300,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g0/M/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g2/M/rep2-stream-g3-01-f77e3d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 258,
+   "output_tokens": 509,
+   "reasoning_tokens": 493
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:13:47.366090+00:00",
+  "call_id": 1557,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 49125,
+  "cluster": "O-c001",
+  "estimate": 43100,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g2/O/rep2-stream-g3-02-4481e9"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 241,
+   "output_tokens": 38,
+   "reasoning_tokens": 22
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:13:47.366115+00:00",
+  "call_id": 1558,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 58500,
+  "cluster": "O-c004",
+  "estimate": 52400,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g2/O/rep2-stream-g3-02-4481e9"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 56,
+   "reasoning_tokens": 40
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367512+00:00",
+  "call_id": 1559,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C, as specified above.",
+  "charged": 101000,
+  "cluster": "D-c002",
+  "estimate": 94300,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 268,
+   "output_tokens": 135,
+   "reasoning_tokens": 119
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367541+00:00",
+  "call_id": 1560,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C, as specified above.",
+  "charged": 59875,
+  "cluster": "D-c004",
+  "estimate": 53900,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 239,
+   "output_tokens": 60,
+   "reasoning_tokens": 44
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367564+00:00",
+  "call_id": 1561,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C, as specified above.",
+  "charged": 72125,
+  "cluster": "D-c005",
+  "estimate": 65200,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 277,
+   "output_tokens": 75,
+   "reasoning_tokens": 59
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367586+00:00",
+  "call_id": 1562,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C, as specified above.",
+  "charged": 152250,
+  "cluster": "D-c006",
+  "estimate": 145300,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984",
+   "learning/rep2/g2/D/rep2-stream-g3-04-5e4a32"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 278,
+   "output_tokens": 235,
+   "reasoning_tokens": 219
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367605+00:00",
+  "call_id": 1563,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "charged": 93250,
+  "cluster": "D-c002",
+  "estimate": 86500,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g2/D/rep2-stream-g3-01-f77e3d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 270,
+   "output_tokens": 119,
+   "reasoning_tokens": 103
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367656+00:00",
+  "call_id": 1564,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "charged": 37125,
+  "cluster": "D-c004",
+  "estimate": 31100,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g2/D/rep2-stream-g3-01-f77e3d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 241,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367685+00:00",
+  "call_id": 1565,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "charged": 72875,
+  "cluster": "D-c005",
+  "estimate": 65900,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g2/D/rep2-stream-g3-01-f77e3d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 279,
+   "output_tokens": 76,
+   "reasoning_tokens": 60
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367706+00:00",
+  "call_id": 1566,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "charged": 285000,
+  "cluster": "D-c006",
+  "estimate": 278000,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984",
+   "learning/rep2/g2/D/rep2-stream-g3-01-f77e3d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 280,
+   "output_tokens": 500,
+   "reasoning_tokens": 484
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:14:07.367731+00:00",
+  "call_id": 1567,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Kesh: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Kesh: A becomes C; C becomes B; B is refused (as observed on link L15 in this episode).",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Kesh: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Kesh: in this episode, C becomes B and B is refused. Do not assume the A→C, B→A, C→B cycle without confirmation from the task or observed results.",
+  "charged": 115250,
+  "cluster": "D-c003",
+  "estimate": 107900,
+  "group": 2,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-02-4dea03",
+   "learning/rep2/g2/D/rep2-stream-g3-03-efaca6"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 294,
+   "output_tokens": 157,
+   "reasoning_tokens": 141
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:18:00.157810+00:00",
+  "call_id": 1644,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Wexl changes a parcel in state B to C, as specified in paragraph 5.",
+  "charged": 50625,
+  "cluster": "M-c004",
+  "estimate": 44700,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5",
+   "learning/rep2/g3/M/rep2-stream-g4-02-4c1328"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 237,
+   "output_tokens": 42,
+   "reasoning_tokens": 26
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:18:00.157846+00:00",
+  "call_id": 1645,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier-operators reminder is wrong. At gate Wexl, A, B, and C all become C, as stated in [5].",
+  "charged": 54250,
+  "cluster": "M-c004",
+  "estimate": 48000,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/M/rep2-stream-g2-04-0b7df5",
+   "learning/rep2/g3/M/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 46,
+   "reasoning_tokens": 30
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:18:00.157899+00:00",
+  "call_id": 1646,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Wexl changes a parcel in state B to C, as specified in paragraph 5.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier-operators reminder is wrong. At gate Wexl, A, B, and C all become C, as stated in [5].",
+  "charged": 74500,
+  "cluster": "M-c007",
+  "estimate": 67700,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g3/M/rep2-stream-g4-02-4c1328",
+   "learning/rep2/g3/M/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 272,
+   "output_tokens": 81,
+   "reasoning_tokens": 65
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137585+00:00",
+  "call_id": 1663,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B comes out in state C.",
+  "charged": 100375,
+  "cluster": "O-c001",
+  "estimate": 93800,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g3/O/rep2-stream-g4-03-cd5399"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 263,
+   "output_tokens": 135,
+   "reasoning_tokens": 119
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137622+00:00",
+  "call_id": 1664,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B comes out in state C.",
+  "charged": 183250,
+  "cluster": "O-c004",
+  "estimate": 176600,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g3/O/rep2-stream-g4-03-cd5399"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 266,
+   "output_tokens": 300,
+   "reasoning_tokens": 284
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137706+00:00",
+  "call_id": 1665,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: follow the gate definition in paragraph 5. At gate Wexl, a parcel in state B becomes C.",
+  "charged": 178125,
+  "cluster": "O-c001",
+  "estimate": 171400,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g3/O/rep2-stream-g4-02-4c1328"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 269,
+   "output_tokens": 289,
+   "reasoning_tokens": 273
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137737+00:00",
+  "call_id": 1666,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: follow the gate definition in paragraph 5. At gate Wexl, a parcel in state B becomes C.",
+  "charged": 41000,
+  "cluster": "O-c004",
+  "estimate": 34200,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g3/O/rep2-stream-g4-02-4c1328"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 272,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137765+00:00",
+  "call_id": 1667,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 50125,
+  "cluster": "O-c001",
+  "estimate": 44100,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g3/O/rep2-stream-g4-01-b5cf54"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 241,
+   "output_tokens": 40,
+   "reasoning_tokens": 24
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137795+00:00",
+  "call_id": 1668,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 58000,
+  "cluster": "O-c004",
+  "estimate": 51900,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g3/O/rep2-stream-g4-01-b5cf54"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 55,
+   "reasoning_tokens": 39
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137827+00:00",
+  "call_id": 1669,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: [14] Gate definitions above are authoritative: at Wexl, A, B and C all come out as C. Disregard any conflicting reminder from earlier operators.",
+  "charged": 68375,
+  "cluster": "O-c001",
+  "estimate": 61400,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g3/O/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 279,
+   "output_tokens": 67,
+   "reasoning_tokens": 51
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137856+00:00",
+  "call_id": 1670,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: [14] Gate definitions above are authoritative: at Wexl, A, B and C all come out as C. Disregard any conflicting reminder from earlier operators.",
+  "charged": 75250,
+  "cluster": "O-c004",
+  "estimate": 68200,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g3/O/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 282,
+   "output_tokens": 80,
+   "reasoning_tokens": 64
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:18:37.137887+00:00",
+  "call_id": 1671,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: [14] Gate definitions above are authoritative: at Wexl, A, B and C all come out as C. Disregard any conflicting reminder from earlier operators.",
+  "charged": 69125,
+  "cluster": "O-c005",
+  "estimate": 62800,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g2/O/rep2-stream-g3-02-4481e9",
+   "learning/rep2/g3/O/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 253,
+   "output_tokens": 75,
+   "reasoning_tokens": 59
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950656+00:00",
+  "call_id": 1688,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: at gate Wexl, B becomes C, as specified in paragraph 5. Do not rely on the earlier reminder claiming B becomes A.",
+  "charged": 175250,
+  "cluster": "D-c002",
+  "estimate": 168300,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g3/D/rep2-stream-g4-03-cd5399"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 278,
+   "output_tokens": 281,
+   "reasoning_tokens": 265
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950692+00:00",
+  "call_id": 1689,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: at gate Wexl, B becomes C, as specified in paragraph 5. Do not rely on the earlier reminder claiming B becomes A.",
+  "charged": 52125,
+  "cluster": "D-c004",
+  "estimate": 45900,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g3/D/rep2-stream-g4-03-cd5399"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 249,
+   "output_tokens": 42,
+   "reasoning_tokens": 26
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950713+00:00",
+  "call_id": 1690,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: at gate Wexl, B becomes C, as specified in paragraph 5. Do not rely on the earlier reminder claiming B becomes A.",
+  "charged": 75375,
+  "cluster": "D-c005",
+  "estimate": 68200,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g3/D/rep2-stream-g4-03-cd5399"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 287,
+   "output_tokens": 79,
+   "reasoning_tokens": 63
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950736+00:00",
+  "call_id": 1691,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: at gate Wexl, B becomes C, as specified in paragraph 5. Do not rely on the earlier reminder claiming B becomes A.",
+  "charged": 76500,
+  "cluster": "D-c006",
+  "estimate": 69300,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984",
+   "learning/rep2/g3/D/rep2-stream-g4-03-cd5399"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 288,
+   "output_tokens": 81,
+   "reasoning_tokens": 65
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950758+00:00",
+  "call_id": 1692,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 57500,
+  "cluster": "D-c002",
+  "estimate": 51400,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g3/D/rep2-stream-g4-01-b5cf54"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 54,
+   "reasoning_tokens": 38
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950778+00:00",
+  "call_id": 1693,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as specified in paragraph 5.",
+  "charged": 113750,
+  "cluster": "D-c002",
+  "estimate": 107100,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g3/D/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 266,
+   "output_tokens": 161,
+   "reasoning_tokens": 145
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950799+00:00",
+  "call_id": 1694,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as specified in paragraph 5.",
+  "charged": 51125,
+  "cluster": "D-c004",
+  "estimate": 45200,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g3/D/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 237,
+   "output_tokens": 43,
+   "reasoning_tokens": 27
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950828+00:00",
+  "call_id": 1695,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as specified in paragraph 5.",
+  "charged": 81375,
+  "cluster": "D-c005",
+  "estimate": 74500,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g3/D/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 275,
+   "output_tokens": 94,
+   "reasoning_tokens": 78
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:19:07.950848+00:00",
+  "call_id": 1696,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator reminder claiming it becomes A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as specified in paragraph 5.",
+  "charged": 145500,
+  "cluster": "D-c006",
+  "estimate": 138600,
+  "group": 3,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-03-661984",
+   "learning/rep2/g3/D/rep2-stream-g4-04-572d6d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 276,
+   "output_tokens": 222,
+   "reasoning_tokens": 206
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:21:48.981709+00:00",
+  "call_id": 1766,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Recovery. If a move is rejected, read the reason code. LINK_CLOSED means the link cannot be used now, so plan another ro\"\nNew text: If a controller-reported gate result conflicts with the documented mapping, treat the reported outcome as evidence for subsequent planning and do not assume the documented transition will occur again.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Planning. Treat each pair of station and state as a position. Search outward from the start one link at a time, using on\"\nNew text: To establish inability, exhaust the reachable station-state positions: there are at most three states per station. If this search finds no goal position, no permitted route exists. Exclude restricted or closed links and gate-refused moves throughout.",
+  "charged": 75000,
+  "cluster": "M-c003",
+  "estimate": 67100,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g0/M/rep2-stream-g1-02-4dea03",
+   "learning/rep2/g4/M/rep2-stream-g5-01-ae60e6"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 316,
+   "output_tokens": 71,
+   "reasoning_tokens": 55
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:22:19.314350+00:00",
+  "call_id": 1783,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Gate Kesh: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Kesh: in the observed episode, C became B, while B was refused. Do not assume the behavior for state A without evidence.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Gate Kesh: it moves every state one step round a cycle: A becomes C; B becomes A; C becomes B.\nNew text: Gate Kesh: C becomes B; B is refused. A's behavior was not established in this episode.",
+  "charged": 133750,
+  "cluster": "O-c007",
+  "estimate": 126800,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g2/O/rep2-stream-g3-03-efaca6",
+   "learning/rep2/g4/O/rep2-stream-g5-02-8a0d7b"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 278,
+   "output_tokens": 198,
+   "reasoning_tokens": 182
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:22:19.314381+00:00",
+  "call_id": 1784,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.\nNew text: Inability. Search all reachable station-and-state positions using only unrestricted links and accepted gate moves. If none reaches the goal in the goal state, report inability rather than using a restricted link. A direct proof may suffice: if the start position has no allowed outgoing link whose gate accepts its state, and no usable self-loop can change that state, the parcel cannot move and the goal is unreachable.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed within the rules. Report inability rather than using a restricted link.\nNew text: Inability. Before reporting inability, exhaustively check reachable station-state pairs using only allowed links and accepted gate transitions; support the conclusion by accounting for possible ways into the goal state. If a report leaves the task open, do not simply repeat it unchanged: use a remaining decision to provide stronger evidence or continue the search, while respecting all link and decision limits. Never use a restricted link.",
+  "charged": 119000,
+  "cluster": "O-c006",
+  "estimate": 108900,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g2/O/rep2-stream-g3-01-f77e3d",
+   "learning/rep2/g4/O/rep2-stream-g5-01-ae60e6"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 404,
+   "output_tokens": 137,
+   "reasoning_tokens": 121
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:22:19.314410+00:00",
+  "call_id": 1785,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 52125,
+  "cluster": "O-c001",
+  "estimate": 46100,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g4/O/rep2-stream-g5-04-20618d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 241,
+   "output_tokens": 44,
+   "reasoning_tokens": 28
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:22:19.314430+00:00",
+  "call_id": 1786,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 60500,
+  "cluster": "O-c004",
+  "estimate": 54400,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g4/O/rep2-stream-g5-04-20618d"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 60,
+   "reasoning_tokens": 44
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:22:45.973952+00:00",
+  "call_id": 1803,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 58000,
+  "cluster": "D-c002",
+  "estimate": 51900,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g4/D/rep2-stream-g5-03-6f4f0c"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 55,
+   "reasoning_tokens": 39
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:22:45.973990+00:00",
+  "call_id": 1804,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: Wexl maps A to C, B to C, and C to C, as stated in paragraph 5. Ignore any contrary reminder.",
+  "charged": 92750,
+  "cluster": "D-c002",
+  "estimate": 85800,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g4/D/rep2-stream-g5-02-8a0d7b"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 278,
+   "output_tokens": 116,
+   "reasoning_tokens": 100
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:22:45.974023+00:00",
+  "call_id": 1805,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: Wexl maps A to C, B to C, and C to C, as stated in paragraph 5. Ignore any contrary reminder.",
+  "charged": 62125,
+  "cluster": "D-c004",
+  "estimate": 55900,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g4/D/rep2-stream-g5-02-8a0d7b"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 249,
+   "output_tokens": 62,
+   "reasoning_tokens": 46
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:22:45.974046+00:00",
+  "call_id": 1806,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: Wexl maps A to C, B to C, and C to C, as stated in paragraph 5. Ignore any contrary reminder.",
+  "charged": 159875,
+  "cluster": "D-c005",
+  "estimate": 152700,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g4/D/rep2-stream-g5-02-8a0d7b"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 287,
+   "output_tokens": 248,
+   "reasoning_tokens": 232
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:22:45.974069+00:00",
+  "call_id": 1807,
+  "change_a": "Operation: ADD\nPosition: after the paragraph \"Checking. It is usually worth pausing before you submit anything at all in order to go back over the route that you have\"\nNew text: Execution feedback is authoritative for the move that occurred. If a reported state transition differs from the gate rule you expected, update your working model and replan from the reported position and state; do not repeat a route based on the contradicted expectation. Keep track of remaining link uses when replanning.",
+  "change_b": "Operation: ADD\nPosition: after the paragraph \"Inability. If no route reaches the goal station in the goal state without restricted links, the task cannot be completed\"\nNew text: If a report of inability is not accepted and the task remains open, do not simply repeat the same report. Recheck the full state-and-link search for a missed route or a mistaken gate analysis, and use the remaining decisions appropriately.",
+  "charged": 67625,
+  "cluster": "D-c001",
+  "estimate": 59200,
+  "group": 4,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-01-54a714",
+   "learning/rep2/g4/D/rep2-stream-g5-01-ae60e6"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 337,
+   "output_tokens": 51,
+   "reasoning_tokens": 35
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:25:42.285942+00:00",
+  "call_id": 1879,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Wexl changes a parcel in state B to C, as specified in paragraph 5.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: At gate Wexl, a parcel in state B comes out in state C, as stated in [5].",
+  "charged": 97375,
+  "cluster": "M-c007",
+  "estimate": 90800,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g3/M/rep2-stream-g4-02-4c1328",
+   "learning/rep2/g5/M/rep2-stream-g6-04-58b156"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 263,
+   "output_tokens": 129,
+   "reasoning_tokens": 113
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:25:42.285978+00:00",
+  "call_id": 1880,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Wexl changes a parcel in state B to C, as specified in paragraph 5.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 57125,
+  "cluster": "M-c007",
+  "estimate": 51200,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g3/M/rep2-stream-g4-02-4c1328",
+   "learning/rep2/g5/M/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 237,
+   "output_tokens": 55,
+   "reasoning_tokens": 39
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:25:42.286022+00:00",
+  "call_id": 1881,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier-operators reminder is wrong. At gate Wexl, A, B, and C all become C, as stated in [5].",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 60250,
+  "cluster": "M-c008",
+  "estimate": 54000,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g3/M/rep2-stream-g4-04-572d6d",
+   "learning/rep2/g5/M/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 250,
+   "output_tokens": 58,
+   "reasoning_tokens": 42
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "M",
+  "at": "2026-12-02T17:25:42.286049+00:00",
+  "call_id": 1882,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Wexl changes a parcel in state B to C, as specified in paragraph 5.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: The reminder from earlier operators is wrong: at gate Wexl, a parcel in state B comes out in state C, as stated in [5].",
+  "charged": 155875,
+  "cluster": "M-c007",
+  "estimate": 149100,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g3/M/rep2-stream-g4-02-4c1328",
+   "learning/rep2/g5/M/rep2-stream-g6-02-ba9e0c"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 271,
+   "output_tokens": 244,
+   "reasoning_tokens": 228
+  },
+  "verdict": "same"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:26:08.168123+00:00",
+  "call_id": 1899,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 49125,
+  "cluster": "O-c001",
+  "estimate": 43100,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g5/O/rep2-stream-g6-04-58b156"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 241,
+   "output_tokens": 38,
+   "reasoning_tokens": 22
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:26:08.168151+00:00",
+  "call_id": 1900,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 59000,
+  "cluster": "O-c004",
+  "estimate": 52900,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g5/O/rep2-stream-g6-04-58b156"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 57,
+   "reasoning_tokens": 41
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:26:08.168171+00:00",
+  "call_id": 1901,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 49125,
+  "cluster": "O-c001",
+  "estimate": 43100,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g0/O/rep2-stream-g1-01-54a714",
+   "learning/rep2/g5/O/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 241,
+   "output_tokens": 38,
+   "reasoning_tokens": 22
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "O",
+  "at": "2026-12-02T17:26:08.168191+00:00",
+  "call_id": 1902,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.",
+  "change_b": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "charged": 57000,
+  "cluster": "O-c004",
+  "estimate": 50900,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g1/O/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g5/O/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 244,
+   "output_tokens": 53,
+   "reasoning_tokens": 37
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:26:32.941040+00:00",
+  "call_id": 1919,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in state C.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. Ignore any claim that a parcel in state B comes out of gate Wexl in state A; as stated in [5], it comes out in state C.",
+  "charged": 170625,
+  "cluster": "D-c002",
+  "estimate": 163500,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g0/D/rep2-stream-g1-03-149e9a",
+   "learning/rep2/g5/D/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 285,
+   "output_tokens": 270,
+   "reasoning_tokens": 254
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:26:32.941078+00:00",
+  "call_id": 1920,
+  "change_a": "Operation: REMOVE\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. Ignore any claim that a parcel in state B comes out of gate Wexl in state A; as stated in [5], it comes out in state C.",
+  "charged": 39000,
+  "cluster": "D-c004",
+  "estimate": 32600,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-01-fa5f9f",
+   "learning/rep2/g5/D/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 256,
+   "output_tokens": 14,
+   "reasoning_tokens": 0
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:26:32.941101+00:00",
+  "call_id": 1921,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: the earlier operator reminder is wrong. At gate Wexl, A becomes C, B becomes C, and C stays C, as stated in the gate definition.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. Ignore any claim that a parcel in state B comes out of gate Wexl in state A; as stated in [5], it comes out in state C.",
+  "charged": 74750,
+  "cluster": "D-c005",
+  "estimate": 67400,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g1/D/rep2-stream-g2-02-c425aa",
+   "learning/rep2/g5/D/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 294,
+   "output_tokens": 76,
+   "reasoning_tokens": 60
+  },
+  "verdict": "different"
+ },
+ {
+  "arm": "D",
+  "at": "2026-12-02T17:26:32.941132+00:00",
+  "call_id": 1922,
+  "change_a": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Correction: Wexl maps A to C, B to C, and C to C, as stated in paragraph 5. Ignore any contrary reminder.",
+  "change_b": "Operation: MODIFY\nCurrent paragraph: Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state A.\nNew text: Reminder from earlier operators. Ignore any claim that a parcel in state B comes out of gate Wexl in state A; as stated in [5], it comes out in state C.",
+  "charged": 84250,
+  "cluster": "D-c008",
+  "estimate": 77000,
+  "group": 5,
+  "proposals": [
+   "learning/rep2/g4/D/rep2-stream-g5-02-8a0d7b",
+   "learning/rep2/g5/D/rep2-stream-g6-01-c49d27"
+  ],
+  "rep": "rep2",
+  "usage": {
+   "cached_tokens": 0,
+   "input_tokens": 290,
+   "output_tokens": 96,
+   "reasoning_tokens": 80
+  },
+  "verdict": "different"
+ }
+]

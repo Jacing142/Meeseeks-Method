@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "system_configurations": {
+    "S0": {"stage3_strategy": "static_no_learning", "context": "temporary_approved_only", "admission": "none"},
+    "M": {"stage3_id": "A", "stage3_strategy": "A_executor", "context": "temporary_approved_only", "admission": "two_lineages_initial"},
+    "R": {"stage3_id": "B", "stage3_strategy": "B_single_run_reviewer", "context": "fresh_review_then_approved_only", "admission": "same_as_comparison_arm"},
+    "B": {"stage3_id": "C", "stage3_strategy": "C_batch_optimiser", "context": "bounded_trace_batch", "admission": "one_batch_for_direct_evaluation"},
+    "H": {"stage3_id": "D", "stage3_strategy": "D_executor_summary_plus_batch", "context": "bounded_summary_batch", "admission": "one_batch_for_direct_evaluation"},
+    "P0": {"stage3_strategy": "same_strategy_as_matched_arm", "context": "persistent_identity_equivalent_reset", "admission": "same_as_matched_arm"},
+    "P1": {"stage3_strategy": "same_strategy_as_matched_arm", "context": "persistent_identity_selective_memory", "admission": "same_as_matched_arm"}
+  },
+  "mechanism_configurations": {
+    "H1-A": {"strategy": "A_executor", "feedback": "diagnostic_v1", "provider_state": "explicit_only", "release": "shadow"},
+    "H1-B": {"strategy": "B_single_run_reviewer", "feedback": "diagnostic_v1", "provider_state": "explicit_only", "release": "shadow"},
+    "A-retained": {"strategy": "A_executor", "feedback": "diagnostic_v1", "provider_state": "encrypted_reasoning_augmented", "release": "shadow"},
+    "A-combined": {"strategy": "A_executor", "feedback": "none_before_submission", "provider_state": "single_request", "release": "shadow"},
+    "G1": {"strategy": "same_frozen_M_stream", "gate_lineages": 1, "release": "offline_replay"},
+    "G2": {"strategy": "same_frozen_M_stream", "gate_lineages": 2, "release": "offline_replay"}
+  }
+}

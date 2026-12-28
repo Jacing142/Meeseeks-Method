@@ -1,0 +1,31 @@
+===== rep1
+# 1 rep1-stream-g1-02-1086 unsuc exp={'E2': 2} rewrite len=76w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+# 4 rep1-stream-g2-03-c6ee verif exp={'E2': 2, 'E3': 1} rewrite len=61w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+# 4 rep1-stream-g2-03-c6ee verif exp={'E2': 2, 'E3': 1} rewrite len=78w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+# 5 rep1-stream-g2-01-eb01 verif exp={'R1': 1} rewrite len=78w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+# 9 rep1-stream-g3-02-5fb6 verif exp={'R1': 1} rewrite len=78w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#10 rep1-stream-g3-03-31b2 verif exp={'R1': 1, 'E1': 3, 'E2': 1} rewrite len=64w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#11 rep1-stream-g3-01-2038 unsuc exp={'E2': 2} rewrite len=66w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#13 rep1-stream-g4-02-e07a unsuc exp={} rewrite len=66w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#15 rep1-stream-g4-04-04cf unsuc exp={'R1': 2, 'E2': 1, 'E3': 1} rewrite len=66w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#15 rep1-stream-g4-04-04cf unsuc exp={'R1': 2, 'E2': 1, 'E3': 1} rewrite len=66w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#15 rep1-stream-g4-04-04cf unsuc exp={'R1': 2, 'E2': 1, 'E3': 1} rewrite len=66w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#15 rep1-stream-g4-04-04cf unsuc exp={'R1': 2, 'E2': 1, 'E3': 1} rewrite len=66w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#15 rep1-stream-g4-04-04cf unsuc exp={'R1': 2, 'E2': 1, 'E3': 1} rewrite len=79w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#16 rep1-stream-g5-02-a85c verif exp={'E2': 3, 'R1': 1} rewrite len=79w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#16 rep1-stream-g5-02-a85c verif exp={'E2': 3, 'R1': 1} rewrite len=79w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#17 rep1-stream-g5-03-3588 unsuc exp={'E2': 3} rewrite len=79w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#17 rep1-stream-g5-03-3588 unsuc exp={'E2': 3} rewrite len=79w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#17 rep1-stream-g5-03-3588 unsuc exp={'E2': 3} rewrite len=79w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#17 rep1-stream-g5-03-3588 unsuc exp={'E2': 3} rewrite len=72w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#20 rep1-stream-g6-03-3a7e verif exp={'E2': 1, 'E3': 1} rewrite len=71w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#22 rep1-stream-g6-02-fdb1 unsuc exp={'E2': 2} rewrite len=76w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#23 rep1-stream-g6-01-c4c7 verif exp={} rewrite len=73w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+rewrites 22
+===== rep2
+# 0 rep2-stream-g1-01-54a7 unsuc exp={'E1': 2, 'R1': 3, 'E2': 2} rewrite len=225w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#14 rep2-stream-g4-01-b5cf unsuc exp={'R1': 1, 'E1': 4} rewrite len=139w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#14 rep2-stream-g4-01-b5cf unsuc exp={'R1': 1, 'E1': 4} rewrite len=113w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#14 rep2-stream-g4-01-b5cf unsuc exp={'R1': 1, 'E1': 4} rewrite len=139w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+#22 rep2-stream-g6-03-58a3 unsuc exp={'E1': 1, 'E2': 1} rewrite len=164w flaws={'E1': 'absent', 'E2': 'absent', 'E3': 'absent', 'R1': 'absent'} other_false={}
+rewrites 5

@@ -1,0 +1,4 @@
+{
+  "check_totals": "Before submitting, check that each included record contributes its units exactly once.",
+  "normalise_group": "Trim surrounding spaces and lowercase the group label before adding units to its total."
+}

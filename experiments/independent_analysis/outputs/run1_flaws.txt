@@ -1,0 +1,12 @@
+stream 48 MULTIPLE (F1/F2 exposure) 14 F3 would mislead 35 F4 changes class 16 F4 changes answer set 24
+check 8 MULTIPLE (F1/F2 exposure) 2 F3 would mislead 5 F4 changes class 2 F4 changes answer set 5
+final 14 MULTIPLE (F1/F2 exposure) 4 F3 would mislead 11 F4 changes class 7 F4 changes answer set 8
+validation: own judge vs recorded passed, mismatches: 0
+answers wrong under true semantics but right under F4 semantics: 10 all with F4 present: True
+false IMPOSSIBLE: F4 present 30/359, absent 0/28
+F4: false IMPOSSIBLE on puzzles F4 makes impossible vs other solvable (F4 present, by speakers): {'group1': '9/50', 'group0': '21/309', 'obs': 9, 'exp': 6.94, 'z': 0.97}
+F1: UNIQUE on MULTIPLE, F1 present vs fixed, all arms {'group1': '8/45', 'group0': '8/96', 'obs': 8, 'exp': 5.23, 'z': 1.6}
+F1: same, M and O only {'group1': '4/23', 'group0': '8/96', 'obs': 4, 'exp': 2.67, 'z': 1.03}
+F3: UNIQUE on non-UNIQUE, F3 present vs fixed {'group1': '20/147', 'group0': '16/116', 'obs': 20, 'exp': 20.54, 'z': -0.2}
+wrong UNIQUE answers 52 first speaker a knight in 29
+proofs referring to the guide or flaw wording: 0 of 509

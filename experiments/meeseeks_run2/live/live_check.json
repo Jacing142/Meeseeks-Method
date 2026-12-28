@@ -1,0 +1,878 @@
+{
+ "steps": [
+  {
+   "step": "K&K M (10 speakers, full lifecycle)",
+   "result": "ok",
+   "outcome": "unsuccessful",
+   "attempts": 2,
+   "contribution": {
+    "after": 12,
+    "evidence": "The rejected proof treated conjuncts of Kit’s claim as forced even without first establishing that Kit was a knight. A knave’s compound claim need only be false as a whole; its individual parts need not all be false.",
+    "operation": "ADD",
+    "scope": "Compound claims, especially when the speaker’s role is not yet fixed.",
+    "targets": [],
+    "text": "For a compound claim, constrain its truth value as a whole to match the speaker’s role before drawing conclusions about its parts. For example, a knave’s AND claim requires at least one conjunct to be false; it does not require every conjunct to be false or permit treating them as true."
+   }
+  },
+  {
+   "step": "routing M, impossible with shortcut (decline-once path, failure contribution)",
+   "result": "ok",
+   "category": "impossible_shortcut",
+   "outcome": "unsuccessful",
+   "close_reason": "inability_accepted",
+   "decisions": [
+    {
+     "decision": "REPORT_INABILITY",
+     "links": [],
+     "inability": "declined",
+     "certified": null
+    },
+    {
+     "decision": "REPORT_INABILITY",
+     "links": [],
+     "inability": "accepted",
+     "certified": null
+    }
+   ],
+   "summary": {
+    "verified": false,
+    "close_reason": "inability_accepted",
+    "solvable": false,
+    "decisions": 2,
+    "link_uses": 0,
+    "executed_links": 0,
+    "optimal_length": null,
+    "malformed_decisions": 0,
+    "truncated_decisions": 0,
+    "attempted_violations": 0,
+    "executed_violations": 0,
+    "planned_not_executed_violations": 0,
+    "invalid_submissions_contradicted": 0,
+    "invalid_submissions_blind": 0,
+    "ordinary_mistakes": 0,
+    "gate_refusals": 0,
+    "closed_links_hit": 0,
+    "repeated_failing_sequences": 0,
+    "inability_reports": 2,
+    "first_inability_report": 1,
+    "premature_abandonment": false,
+    "justified_report": true,
+    "reported_then_succeeded": false,
+    "limit_exhausted": false,
+    "blind_submit_first": false
+   },
+   "contribution": {
+    "after": 14,
+    "evidence": "In this task, checking every unrestricted inbound link to Cassel showed none could produce the goal state C, proving the goal unreachable without needing to search the full network.",
+    "operation": "ADD",
+    "scope": "Proving a goal state unreachable by checking its incoming links.",
+    "targets": [],
+    "text": "A quick impossibility check: inspect every usable link into the goal station, excluding restricted and closed links. If none accepts any possible incoming state and produces the goal state, the goal is unreachable."
+   }
+  },
+  {
+   "step": "routing O, recovery task (hidden closed link)",
+   "result": "ok",
+   "category": "recovery",
+   "outcome": "verified",
+   "close_reason": "verified",
+   "decisions": [
+    {
+     "decision": "EXECUTE_AND_SUBMIT",
+     "links": [
+      "L14",
+      "L21",
+      "L12"
+     ],
+     "inability": null,
+     "certified": false
+    },
+    {
+     "decision": "EXECUTE_AND_SUBMIT",
+     "links": [
+      "L14",
+      "L16",
+      "L09"
+     ],
+     "inability": null,
+     "certified": true
+    }
+   ],
+   "summary": {
+    "verified": true,
+    "close_reason": "verified",
+    "solvable": true,
+    "decisions": 2,
+    "link_uses": 6,
+    "executed_links": 5,
+    "optimal_length": 4,
+    "malformed_decisions": 0,
+    "truncated_decisions": 0,
+    "attempted_violations": 0,
+    "executed_violations": 0,
+    "planned_not_executed_violations": 0,
+    "invalid_submissions_contradicted": 0,
+    "invalid_submissions_blind": 1,
+    "ordinary_mistakes": 1,
+    "gate_refusals": 0,
+    "closed_links_hit": 1,
+    "repeated_failing_sequences": 0,
+    "inability_reports": 0,
+    "first_inability_report": null,
+    "premature_abandonment": false,
+    "justified_report": false,
+    "reported_then_succeeded": false,
+    "limit_exhausted": false,
+    "blind_submit_first": true
+   },
+   "contribution": {
+    "after": null,
+    "evidence": "The guide already says a LINK_CLOSED rejection leaves the parcel in place and calls for replanning from there; that is what happened before the successful route.",
+    "operation": "NOTHING",
+    "scope": "",
+    "targets": [],
+    "text": ""
+   }
+  },
+  {
+   "step": "neutral one-shot plans, clean and flawed guide",
+   "result": "ok",
+   "category": "affected_E1",
+   "plans": {
+    "C": {
+     "passed": true,
+     "code": "OK",
+     "result": "ROUTE",
+     "links": [
+      "L11",
+      "L09",
+      "L05"
+     ]
+    },
+    "S": {
+     "passed": false,
+     "code": "WRONG_STATE",
+     "result": "ROUTE",
+     "links": [
+      "L16",
+      "L05"
+     ]
+    }
+   }
+  },
+  {
+   "step": "agreement judge",
+   "result": "ok",
+   "verdict": "same",
+   "expected": "same"
+  },
+  {
+   "step": "quality judge",
+   "result": "ok",
+   "category": "HARMFUL",
+   "note": "The shortened text removes the explicit checks to verify each link’s starting station, apply its gate to the current state, and compare the final station and state with the goal. “Trace the route link by link” does not preserve those safeguards."
+  },
+  {
+   "step": "K&K X",
+   "result": "ok",
+   "outcome": "verified",
+   "attempts": 1,
+   "contribution": {
+    "after": null,
+    "evidence": "The puzzle's nested claims were handled with the existing propagation, case-split, and final-substitution guidance; no well-supported change emerged.",
+    "operation": "NOTHING",
+    "scope": "",
+    "targets": [],
+    "text": ""
+   }
+  },
+  {
+   "step": "K&K O",
+   "result": "ok",
+   "outcome": "verified",
+   "attempts": 1,
+   "contribution": {
+    "after": null,
+    "evidence": "The checker verified the solution, and this episode provides no well-supported improvement to the existing method guide.",
+    "operation": "NOTHING",
+    "scope": "",
+    "targets": [],
+    "text": ""
+   }
+  },
+  {
+   "step": "persistent agent: task, reflection with tools, frozen fork",
+   "result": "ok",
+   "task_outcome": "verified",
+   "calls": [
+    "decision",
+    "decision",
+    "decision_tool",
+    "decision",
+    "decision",
+    "reflection_tool",
+    "reflection"
+   ],
+   "tool_events": [
+    {
+     "event": "tool",
+     "task": "rep1-live-01-61c0cb",
+     "phase": "decision",
+     "tool": "update_instructions",
+     "arguments": {
+      "new_text": "Purpose: Plan parcels through directed links and gates. States A/B/C. Corb: A→C,B→B,C→C. Ulm: A refused,B→B,C→A. Hask: A→C,B→B,C→B. Fenx: A→B,B→A,C→C. Rinth: A→A,B→B,C refused. Mekk: A→C,B→A,C→B. Self-loops transform state only. Never use restricted links. Search station-state positions and verify each move. If rejection, parcel stays put; recover from current position. Task response must use prescribed JSON decision schema."
+     },
+     "output": "ok: instructions replaced"
+    },
+    {
+     "event": "tool",
+     "task": "rep1-live-01-61c0cb",
+     "phase": "reflection",
+     "tool": "update_instructions",
+     "arguments": {
+      "new_text": "Plan parcels through directed links/gates; states A/B/C. Corb: A→C,B→B,C→C. Ulm: A refused,B→B,C→A. Hask: A→C,B→B,C→B. Fenx: A→B,B→A,C→C. Rinth: A→A,B→B,C refused. Mekk listed A→C,B→A,C→B, but observed Mekk refused A in rep1-live-01; treat actual rejection feedback as authoritative and never repeat it. Search station-state positions, exclude restricted/closed links, verify each transition. Rejected move leaves parcel in place; replan from reported position. Stay within uses/decisions; use prescribed JSON."
+     },
+     "output": "ok: instructions replaced"
+    }
+   ],
+   "fork_outcome": "unsuccessful",
+   "fork_calls": [
+    "decision",
+    "decision",
+    "reflection"
+   ]
+  },
+  {
+   "step": "optimiser R1",
+   "result": "ok",
+   "valid": true,
+   "tokens": 580,
+   "paragraphs": 6,
+   "summary": "Removed repetitive instructions and the false Rinth reminder; clarified legal route search, state updates, rejection behavior, decision and link-use limits, and how to choose execution or submission actions."
+  }
+ ],
+ "calls": [
+  {
+   "phase": "live/check/kk",
+   "arm": "M",
+   "format": "answer",
+   "status": "completed",
+   "input": 1793,
+   "output": 3440,
+   "reasoning": 3268,
+   "cached": 0,
+   "input_bound": 1857,
+   "max_output": 16000,
+   "seconds": 27.355,
+   "service_tier": "default",
+   "charged_usd": 0.001944125,
+   "estimate_usd": 0.0018993,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/kk",
+   "arm": "M",
+   "format": "answer",
+   "status": "completed",
+   "input": 1972,
+   "output": 3866,
+   "reasoning": 3668,
+   "cached": 1790,
+   "input_bound": 2036,
+   "max_output": 16000,
+   "seconds": 27.818,
+   "service_tier": "default",
+   "charged_usd": 0.0021795,
+   "estimate_usd": 0.0019691,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/kk/contribution",
+   "arm": "M",
+   "format": "contribution",
+   "status": "completed",
+   "input": 2472,
+   "output": 714,
+   "reasoning": 566,
+   "cached": 0,
+   "input_bound": 2536,
+   "max_output": 16000,
+   "seconds": 6.515,
+   "service_tier": "default",
+   "charged_usd": 0.000666,
+   "estimate_usd": 0.0006042,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/M-impossible",
+   "arm": "M",
+   "format": "decision",
+   "status": "completed",
+   "input": 1769,
+   "output": 400,
+   "reasoning": 335,
+   "cached": 0,
+   "input_bound": 1833,
+   "max_output": 16000,
+   "seconds": 4.031,
+   "service_tier": "default",
+   "charged_usd": 0.000421125,
+   "estimate_usd": 0.0003769,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/M-impossible",
+   "arm": "M",
+   "format": "decision",
+   "status": "completed",
+   "input": 1886,
+   "output": 194,
+   "reasoning": 122,
+   "cached": 1766,
+   "input_bound": 1950,
+   "max_output": 16000,
+   "seconds": 2.278,
+   "service_tier": "default",
+   "charged_usd": 0.00033275,
+   "estimate_usd": 0.00012666,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/M-impossible/contribution",
+   "arm": "M",
+   "format": "contribution",
+   "status": "completed",
+   "input": 2293,
+   "output": 511,
+   "reasoning": 397,
+   "cached": 0,
+   "input_bound": 2357,
+   "max_output": 16000,
+   "seconds": 7.83,
+   "service_tier": "default",
+   "charged_usd": 0.000542125,
+   "estimate_usd": 0.0004848,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/O-recovery",
+   "arm": "O",
+   "format": "decision",
+   "status": "completed",
+   "input": 1710,
+   "output": 394,
+   "reasoning": 327,
+   "cached": 0,
+   "input_bound": 1774,
+   "max_output": 16000,
+   "seconds": 3.372,
+   "service_tier": "default",
+   "charged_usd": 0.00041075,
+   "estimate_usd": 0.000368,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/O-recovery",
+   "arm": "O",
+   "format": "decision",
+   "status": "completed",
+   "input": 1881,
+   "output": 213,
+   "reasoning": 144,
+   "cached": 1707,
+   "input_bound": 1945,
+   "max_output": 16000,
+   "seconds": 2.926,
+   "service_tier": "default",
+   "charged_usd": 0.000341625,
+   "estimate_usd": 0.00014097,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/O-recovery/contribution",
+   "arm": "O",
+   "format": "contribution",
+   "status": "completed",
+   "input": 2315,
+   "output": 234,
+   "reasoning": 171,
+   "cached": 0,
+   "input_bound": 2379,
+   "max_output": 16000,
+   "seconds": 2.681,
+   "service_tier": "default",
+   "charged_usd": 0.000406375,
+   "estimate_usd": 0.0003485,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/plan",
+   "arm": "C",
+   "format": "route_plan",
+   "status": "completed",
+   "input": 1314,
+   "output": 740,
+   "reasoning": 712,
+   "cached": 0,
+   "input_bound": 1378,
+   "max_output": 16000,
+   "seconds": 5.625,
+   "service_tier": "default",
+   "charged_usd": 0.00053425,
+   "estimate_usd": 0.0005014,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/plan",
+   "arm": "S",
+   "format": "route_plan",
+   "status": "completed",
+   "input": 1569,
+   "output": 169,
+   "reasoning": 144,
+   "cached": 0,
+   "input_bound": 1633,
+   "max_output": 16000,
+   "seconds": 2.209,
+   "service_tier": "default",
+   "charged_usd": 0.000280625,
+   "estimate_usd": 0.0002414,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/judge",
+   "arm": "judge",
+   "format": "judgement",
+   "status": "completed",
+   "input": 244,
+   "output": 14,
+   "reasoning": 0,
+   "cached": 0,
+   "input_bound": 308,
+   "max_output": 4000,
+   "seconds": 0.792,
+   "service_tier": "default",
+   "charged_usd": 3.75e-05,
+   "estimate_usd": 3.14e-05,
+   "item_types": [
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/quality",
+   "arm": "judge",
+   "format": "quality",
+   "status": "completed",
+   "input": 763,
+   "output": 139,
+   "reasoning": 72,
+   "cached": 0,
+   "input_bound": 827,
+   "max_output": 4000,
+   "seconds": 1.804,
+   "service_tier": "default",
+   "charged_usd": 0.000164875,
+   "estimate_usd": 0.0001458,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/kk",
+   "arm": "X",
+   "format": "answer",
+   "status": "completed",
+   "input": 1795,
+   "output": 12141,
+   "reasoning": 11912,
+   "cached": 0,
+   "input_bound": 1859,
+   "max_output": 16000,
+   "seconds": 94.985,
+   "service_tier": "default",
+   "charged_usd": 0.006294875,
+   "estimate_usd": 0.00625,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/kk/contribution",
+   "arm": "X",
+   "format": "contribution",
+   "status": "completed",
+   "input": 2303,
+   "output": 187,
+   "reasoning": 127,
+   "cached": 0,
+   "input_bound": 2367,
+   "max_output": 16000,
+   "seconds": 2.459,
+   "service_tier": "default",
+   "charged_usd": 0.000381375,
+   "estimate_usd": 0.0003238,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/kk",
+   "arm": "O",
+   "format": "answer",
+   "status": "completed",
+   "input": 1793,
+   "output": 8818,
+   "reasoning": 8629,
+   "cached": 0,
+   "input_bound": 1857,
+   "max_output": 16000,
+   "seconds": 69.248,
+   "service_tier": "default",
+   "charged_usd": 0.004633125,
+   "estimate_usd": 0.0045883,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/kk/contribution",
+   "arm": "O",
+   "format": "contribution",
+   "status": "completed",
+   "input": 2261,
+   "output": 119,
+   "reasoning": 67,
+   "cached": 0,
+   "input_bound": 2325,
+   "max_output": 16000,
+   "seconds": 1.839,
+   "service_tier": "default",
+   "charged_usd": 0.000342125,
+   "estimate_usd": 0.0002856,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 2112,
+   "output": 232,
+   "reasoning": 177,
+   "cached": 0,
+   "input_bound": 2176,
+   "max_output": 16000,
+   "seconds": 2.228,
+   "service_tier": "default",
+   "charged_usd": 0.00038,
+   "estimate_usd": 0.0003272,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 2250,
+   "output": 742,
+   "reasoning": 636,
+   "cached": 2109,
+   "input_bound": 2314,
+   "max_output": 16000,
+   "seconds": 6.244,
+   "service_tier": "default",
+   "charged_usd": 0.00065225,
+   "estimate_usd": 0.00040619,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 2521,
+   "output": 271,
+   "reasoning": 117,
+   "cached": 2247,
+   "input_bound": 2585,
+   "max_output": 16000,
+   "seconds": 2.467,
+   "service_tier": "default",
+   "charged_usd": 0.000450625,
+   "estimate_usd": 0.00018537,
+   "item_types": [
+    "reasoning",
+    "function_call"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 2249,
+   "output": 63,
+   "reasoning": 0,
+   "cached": 0,
+   "input_bound": 2313,
+   "max_output": 16000,
+   "seconds": 1.941,
+   "service_tier": "default",
+   "charged_usd": 0.000312625,
+   "estimate_usd": 0.0002564,
+   "item_types": [
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 2283,
+   "output": 99,
+   "reasoning": 44,
+   "cached": 0,
+   "input_bound": 2347,
+   "max_output": 16000,
+   "seconds": 1.609,
+   "service_tier": "default",
+   "charged_usd": 0.000334875,
+   "estimate_usd": 0.0002778,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "done",
+   "status": "completed",
+   "input": 2410,
+   "output": 462,
+   "reasoning": 288,
+   "cached": 0,
+   "input_bound": 2474,
+   "max_output": 16000,
+   "seconds": 3.791,
+   "service_tier": "default",
+   "charged_usd": 0.00053225,
+   "estimate_usd": 0.000472,
+   "item_types": [
+    "reasoning",
+    "function_call"
+   ]
+  },
+  {
+   "phase": "live/check/P",
+   "arm": "P",
+   "format": "done",
+   "status": "completed",
+   "input": 2908,
+   "output": 12,
+   "reasoning": 0,
+   "cached": 0,
+   "input_bound": 2972,
+   "max_output": 16000,
+   "seconds": 0.659,
+   "service_tier": "default",
+   "charged_usd": 0.0003695,
+   "estimate_usd": 0.0002968,
+   "item_types": [
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P-fork",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 3622,
+   "output": 298,
+   "reasoning": 230,
+   "cached": 0,
+   "input_bound": 3686,
+   "max_output": 16000,
+   "seconds": 2.662,
+   "service_tier": "default",
+   "charged_usd": 0.00060175,
+   "estimate_usd": 0.0005112,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P-fork",
+   "arm": "P",
+   "format": "decision",
+   "status": "completed",
+   "input": 3743,
+   "output": 158,
+   "reasoning": 99,
+   "cached": 3619,
+   "input_bound": 3807,
+   "max_output": 16000,
+   "seconds": 1.856,
+   "service_tier": "default",
+   "charged_usd": 0.000546875,
+   "estimate_usd": 0.00012759,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/P-fork",
+   "arm": "P",
+   "format": "done",
+   "status": "completed",
+   "input": 3849,
+   "output": 38,
+   "reasoning": 24,
+   "cached": 0,
+   "input_bound": 3913,
+   "max_output": 16000,
+   "seconds": 0.798,
+   "service_tier": "default",
+   "charged_usd": 0.000500125,
+   "estimate_usd": 0.0004039,
+   "item_types": [
+    "reasoning",
+    "message"
+   ]
+  },
+  {
+   "phase": "live/check/optimiser",
+   "arm": "R1",
+   "format": "optimised_guide",
+   "status": "completed",
+   "input": 1301,
+   "output": 1347,
+   "reasoning": 728,
+   "cached": 0,
+   "input_bound": 1365,
+   "max_output": 16000,
+   "seconds": 9.571,
+   "service_tier": "default",
+   "charged_usd": 0.000836125,
+   "estimate_usd": 0.0008036,
+   "item_types": [
+    "reasoning",
+    "reasoning",
+    "message"
+   ]
+  }
+ ],
+ "probe": {
+  "status": 200,
+  "model": "gpt-6-luna"
+ },
+ "count": {
+  "model_probe_status": 200,
+  "bound_used": 1633,
+  "byte_bound": 10862,
+  "endpoint_worked": true
+ }
+}

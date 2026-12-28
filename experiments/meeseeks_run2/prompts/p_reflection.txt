@@ -1,0 +1,1 @@
+Reflection. The task above has ended. You may now use your tools to update your instructions, your notes or your history if anything from this task should change how you work on later tasks. Making no change is a valid choice. When you have finished, reply with {"done": true}.

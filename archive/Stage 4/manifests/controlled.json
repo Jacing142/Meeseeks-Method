@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "status": "planning_pre_registration_pending_calibration_approval_and_new_frozen_data",
+  "independence": {
+    "new_incident_per_source_slot": true,
+    "bank_shared_within_block_only": true,
+    "repeat_does_not_add_independent_sample": true,
+    "terminal_holdout_custodian_separate": true
+  },
+  "h1": {
+    "primary": "difference_in_useful_dispositions_per_assigned_trace",
+    "analysis_unit": "independent_block_mean_within_wording",
+    "analysis": "two_sided_t_test_on_block_means_in_each_wording_success_in_same_direction",
+    "alpha_per_wording": 0.05,
+    "target_joint_power_lower_bound": 0.80,
+    "planning_absolute_difference": 0.10,
+    "planning_discordance": 0.40,
+    "planning_icc": 0.02,
+    "planned_intact_blocks": 44,
+    "scheduled_blocks": 49,
+    "traces_per_block": 24,
+    "traces_per_wording_per_block": 12,
+    "development_cases_per_block": 12,
+    "regression_cases_per_block": 8,
+    "task_evaluation_repeats": 2,
+    "null_controls_per_block": 1,
+    "independent_terminal_cases_if_fixed_pair": 100
+  },
+  "h2": {
+    "primary": "g1_minus_g2_non_useful_screenings_per_100_assigned_traces",
+    "analysis_unit": "independent_frozen_24_slot_stream",
+    "analysis": "two_sided_t_test_on_paired_stream_differences",
+    "alpha": 0.05,
+    "target_power": 0.80,
+    "planning_stream_difference": 3,
+    "planning_stream_difference_sd": 6,
+    "planned_intact_streams": 34,
+    "scheduled_streams": 38,
+    "slots_per_stream": 24,
+    "development_cases_per_stream": 12,
+    "regression_cases_per_stream": 8,
+    "task_evaluation_repeats": 2,
+    "minimum_useful_retention": 0.80,
+    "maximum_median_delay_slots": 6
+  }
+}

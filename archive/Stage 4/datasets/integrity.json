@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "evaluator/development.jsonl": "9884a138f7d49decc3f05ae0e67be2ec0967fd8be6d91e118ee3cd66a863a7b9",
+    "evaluator/learning.jsonl": "82f7f4347c01025f8f89b7e77e78540dc9817b1865c5fc66aa46ed687e97a5ac",
+    "evaluator/pretest.jsonl": "6fe10f6de521dae4bb24135ec1c796a6a8a2bd060ab4edb1ceaf358ba17f9256",
+    "evaluator/regression.jsonl": "d75614462f2aede1c18c880e21d107d0109ae3c0ef098c0946a52f1fcc38102f",
+    "evaluator/shift.jsonl": "85f9a402e063da66c51b98cf8311eccfc9c2d896b99cd1fb5a5c94fbb9e1d20d",
+    "inputs/development.jsonl": "30b7c25e57c216cde19de5f45d181a399a2ef6251601f26742dc02a9f2ab84a9",
+    "inputs/learning.jsonl": "f546c49d92777f32a7494d87d2987c0033a264ac11a6021a9cf2360d4ca4bf5e",
+    "inputs/pretest.jsonl": "988774830c753c0aae968acc6dbaba1f5a2f2a11d0beedf66a349ff1ff502a60",
+    "inputs/regression.jsonl": "5b1805606cd75d19a423454c3718852f9ffd102763bba0536fffb3fc5f1404c1",
+    "inputs/shift.jsonl": "611003c4dc9c436d848b08db45069d9dbc91f276792359090cb067790fc4f4c0",
+    "lineage.jsonl": "db97be04868b4f2f806122b51a0062145d0f1d64d16c4b1d49a504bac124c2ed",
+    "scoring_spec.json": "29fdba6341a0e6329efbd114a3c853cab3b7623e2c77535d1e66656aa203e035",
+    "sequestered/inputs.jsonl": "f96d85809367e245a5020d682430a4b6974de758da1df333be3e0db863dff482",
+    "sequestered/lineage.jsonl": "c9a30a3777c2eb33f08f6c774767e28c9c3b3983420db05cb501eb3fb47d4136",
+    "sequestered/reference.jsonl": "cc62d71ebc6330de0a28295980a1b9474ad7d76fe885767e8e6840dc4a468438"
+  },
+  "version": "1.0.0"
+}

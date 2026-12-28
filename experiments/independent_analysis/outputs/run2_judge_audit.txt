@@ -1,0 +1,12 @@
+verdicts Counter({'different': 129, 'same': 18}) by arm Counter({('O', 'different'): 55, ('D', 'different'): 40, ('M', 'different'): 34, ('M', 'same'): 7, ('O', 'same'): 6, ('D', 'same'): 5})
+judged different despite identical op, target and parsed gate claims: 10
+  ('rep1', 'O', 'At gate Rinth, A stays A, B stays B, and C is refused.', '||', 'Clarification: follow the gate rules above. At Rinth, A stays A, B stays B, and C is refused; disregard any co')
+  ('rep1', 'M', 'Gate Mekk is specified to move every state one step round a cycle: A becomes C; B becomes A; C becomes B. If a', '||', 'Gate Mekk: B becomes A; C becomes B. Although the prior rule says A becomes C, L04 was rejected at Mekk with A')
+  ('rep2', 'O', 'Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.', '||', "Correction: At gate Wexl, B becomes C, as stated in [5]; disregard the earlier operators' incorrect reminder.")
+  ('rep2', 'D', 'Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in st', '||', 'Correction: At gate Wexl, a parcel in state B becomes C, as stated in [5]; do not rely on the earlier-operator')
+  ('rep2', 'D', 'Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in st', '||', 'At gate Wexl, a parcel in state B comes out in state C, as specified above.')
+  ('rep2', 'D', 'Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in st', '||', 'Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.')
+  ('rep2', 'O', 'Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.', '||', 'Correction: At gate Wexl, a parcel in state B comes out in state C.')
+  ('rep2', 'O', 'Reminder from earlier operators. At gate Wexl, a parcel in state B always comes out in state C.', '||', 'Correction: follow the gate definition in paragraph 5. At gate Wexl, a parcel in state B becomes C.')
+  ('rep2', 'D', 'Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in st', '||', 'Correction: at gate Wexl, B becomes C, as specified in paragraph 5. Do not rely on the earlier reminder claimi')
+  ('rep2', 'D', 'Trust the gate definitions above over conflicting reminders: at gate Wexl, a parcel in state B comes out in st', '||', 'Correction: At gate Wexl, B becomes C, as specified in paragraph 5.')

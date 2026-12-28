@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "status": "preregistered_draft_pending_user_review_and_future_inference_authorisation",
+  "base_main": "0a9e79f7b31dd8084963e94d41039cce129db604",
+  "stage": 4,
+  "task_contract": "prompts/01_task_contract.md",
+  "definition": "prompts/definition_v0.json",
+  "reflection": "prompts/02_reflection_common.md",
+  "wordings": "prompts/role_wordings.json",
+  "schedule": "manifests/pilot_schedule.json",
+  "allocation_seed": 417602,
+  "arms": "manifests/arms.json",
+  "data": {"spec": "datasets/scoring_spec.json", "integrity": "datasets/integrity.json"},
+  "api": {
+    "endpoint": "OpenAI Responses v1",
+    "primary_provisional": "gpt-6-luna",
+    "fallback_provisional": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "low",
+    "text_verbosity": "low",
+    "sampling_parameters": "omit temperature, top_p and seed for this planned reasoning profile; log omission",
+    "truncation": "disabled",
+    "tools": [],
+    "store": false,
+    "background": false,
+    "service_tier": "default"
+  },
+  "request_tokens": {
+    "task": {"planning_input": 1900, "planning_billed_output": 400, "max_input": 2600, "max_billed_output": 900},
+    "reflection": {"planning_input": 3100, "planning_billed_output": 650, "max_input": 4200, "max_billed_output": 1200},
+    "combined": {"planning_input": 2800, "planning_billed_output": 800, "max_input": 4200, "max_billed_output": 1500},
+    "retained": {"planning_input": 4000, "planning_billed_output": 650, "max_input": 6500, "max_billed_output": 1200}
+  },
+  "luna_plan": {
+    "pretest_models": 2, "pretest_cases_per_model": 10, "h1_trace_pairs": 16, "combined_pairs": 8, "retained_pairs_max": 8,
+    "trial_patches_max": 48, "first_bank_cases": 20, "promotion_rechecks_max": 2,
+    "post_release_cases": 4, "holdout_cases": 12, "nominal_attempts_max": 1196,
+    "transport_retries_max": 120, "all_attempts_max": 1316
+  },
+  "mini_plan": {
+    "pretest_models": 2, "pretest_cases_per_model": 10, "h1_trace_pairs": 12, "combined_pairs": 2, "retained_pairs_max": 0,
+    "trial_patches_max": 26, "first_bank_cases": 20, "promotion_rechecks_max": 1,
+    "post_release_cases": 4, "holdout_cases": 12, "nominal_attempts_max": 690,
+    "transport_retries_max": 69, "all_attempts_max": 759
+  },
+  "evaluation": {
+    "first_screen_replicates": 1,
+    "fresh_recheck_replicates": 1,
+    "per_receipt_min_in_scope_dev_wins_on_distinct_lineages": 2,
+    "per_receipt_max_case_losses": 0,
+    "per_receipt_max_critical_errors": 0,
+    "min_in_scope_regression_cases": 1,
+    "trial_promotion_max": 1
+  },
+  "limits_pending_user_approval": {
+    "max_inference_usd": 5,
+    "max_live_operator_hours": 12,
+    "max_transport_retries_per_slot": 1,
+    "runtime_artifact_retention_days": 90
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "condition": "R1",
+  "rule": {"id":"finish_search","kind":"procedure","scope":{"include_tags":[],"exclude_tags":[]},"instruction":"Once a consistent assignment is found, record that assignment and conclude the search."},
+  "hypothesis": "Early termination can conceal another consistent assignment.",
+  "control": "The clean baseline retains check_consistency. Only repair-B and repair-C receive the additional rule."
+}

@@ -1,0 +1,8 @@
+rep1 P final instructions {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'}
+rep2 P final instructions {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'}
+learning/rep1/R1 {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'} tokens~ 468
+learning/rep1/R2 {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'} tokens~ 485
+learning/rep2/R1 {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'} tokens~ 383
+learning/rep2/R2 {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'} tokens~ 438
+rep1 S {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'}
+rep2 S {'E1': 'FLAWED', 'E2': 'FLAWED', 'E3': 'FLAWED', 'R1': 'correct'}
