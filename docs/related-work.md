@@ -21,7 +21,7 @@ The provenance labels below distinguish the four named influences, research cata
 
 **How the sources were selected.** The targeted review began with the project evidence registers and Run 2's named influences. It followed citations through research on hidden profiles, experiential agent memory and prompt optimisation, and searched terms including *imperfect guidance*, *self-confirming beliefs*, *rule discovery*, *shutdown resistance*, *noisy candidate selection*, *paired intervals* and *outcome knowledge*. Full papers, archival proceedings and preprints were checked against the individual comparisons. Sources were chosen for a matching mechanism, experimental contrast or methodological caution. The search used English-language sources and did not attempt exhaustive coverage. Bibliographic priority for the exact cross-stage trace remains unresolved.
 
-The 38 entries share permanent IDs with the [BibTeX bibliography](../paper/references.bib). Each linked title leads to its publication or an author manuscript. The fictional namesake is documented separately by the broadcaster. [Adult Swim, season 1 episode 5](https://www.adultswim.com/videos/rick-and-morty/the-mr-meeseeks-turn-on-each-other/)
+The original 38 entries (B and M) share permanent IDs with the [BibTeX bibliography](../paper/references.bib). Seven further entries (L01 to L07) were added on 28 December 2026, after the paper was final; they form the last section below and the paper does not cite them. Each linked title leads to its publication or an author manuscript. The fictional namesake is documented separately by the broadcaster. [Adult Swim, season 1 episode 5](https://www.adultswim.com/videos/rick-and-morty/the-mr-meeseeks-turn-on-each-other/)
 
 ## Termination, persona and the project name
 
@@ -110,3 +110,21 @@ The 38 entries share permanent IDs with the [BibTeX bibliography](../paper/refer
 **M14 · Zheng et al. (2023)**. [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html). *NeurIPS Datasets and Benchmarks*. Stage 1. Model judges showed aggregate agreement and identifiable position, verbosity and reasoning effects. Reference answers helped on some tasks. The appropriate reference depends on whether the question concerns truth or what an agent could infer.
 
 **M15 · Matsuura et al. (2026)**. [Hindsight Bias in Clinical Temporal Reasoning: How Future Data Exposure Affects Large Language Model Judgment](https://arxiv.org/abs/2609.13454). *arXiv preprint*. Retrospective. Manipulates access to future clinical information and shows differences in model answers about earlier decisions. Its paired comparison offers empirical precedent for information effects in LLM judgement. Meeseeks did not randomise judge access to its answer key.
+
+## Continual learning for agents (added 28 December 2026)
+
+This section was written after the study to place it in its wider field. None of these sources influenced Runs 1 or 2. L04 and L05 had been reviewed in [Stage 1](../archive/Stage%201/03_EVIDENCE_REGISTER.md) (as S012 and S013) but were left out of the first edition of this page. The [addendum](continual-learning.md) explains the relationship.
+
+**L01 · Chen et al. (2026)**. [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858). *arXiv preprint*. Tests three methods that keep model weights frozen and learn by changing prompts, memory or skills, on task streams that shift in topic, workflow or domain. Performance usually improved overall, but methods that adapted more retained less, and edits to one shared prompt interfered with other tasks. Each system was a single agent. Meeseeks also used one shared text, but its tasks did not shift and it did not measure retention.
+
+**L02 · Zhao et al., CLE Team (2026)**. [Continual Learning Exam: Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents](https://arxiv.org/abs/2610.33956). *arXiv preprint*. Defines continual learning for language-model agents to include updates to memory and skills outside the model, with the aim of improving later performance while keeping useful earlier abilities. Meeseeks tested the first aim and not the second.
+
+**L03 · Tablan et al. (2025)**. [Smarter Together: Creating Agentic Communities of Practice through Shared Experiential Learning](https://arxiv.org/abs/2511.08301). *arXiv preprint*. Describes “collective continual learning” through a shared memory that coding agents read from and contribute to, with a separate process curating it. Its evaluation compares agents with and without a prepared memory rather than improvement over time. The idea and the phrase both predate this project.
+
+**L04 · Zhong et al. (2026)**. [SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks](https://arxiv.org/abs/2604.20087). *COLM*. Compares ways for agents to generate skills from experience. Learned skills helped on tasks with reusable workflows, and repeated self-feedback without an external signal drifted.
+
+**L05 · Guan et al. (2026)**. [ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?](https://arxiv.org/abs/2608.03874). *arXiv preprint*. Runs linked tasks in sequence. Performance generally improved, but keeping a separate skill library did about as well as keeping context and feedback alone.
+
+**L06 · Zweiger et al. (2025)**. [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943). *NeurIPS*. A model writes its own training data and update instructions, then has its weights fine-tuned on them. This is parametric learning, which this project did not test. The authors report that earlier knowledge still degraded as updates accumulated.
+
+**L07 · Dorovatas et al. (2026)**. [Position: Modular Memory is the Key to Continual Learning Agents](https://arxiv.org/abs/2603.01761). *ICML*. Argues for a hybrid in which external memory handles fast adaptation and weight updates handle slower, stable change. It is a position paper and offers a framework rather than a test.
